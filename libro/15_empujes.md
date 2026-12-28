@@ -147,7 +147,7 @@ y la máxima, que ocurre bajo la pata, no debe superar la capacidad portante adm
 
 - {cite:t}`das_fundamentos_2001`, capítulo 11.
 - {cite:t}`das_principios_1999`, capítulos 7 y 8.
-- Título H de la NSR-10 {cite:p}`nsr10_titulo_h`, capítulo H.6.
+- Título H de la NSR-10 {cite:p}`nsr10_titulo_h`, capítulo H.6 (resumen en el capítulo {ref}`cap-normativo`).
 
 ## Ejercicios
 

@@ -131,7 +131,7 @@ donde $E_s$ es el módulo de elasticidad del suelo, $\nu$ la relación de Poisso
 
 - {cite:t}`das_principios_1999`, capítulos 3 a 5.
 - {cite:t}`das_fundamentos_2001`, capítulo 12.
-- Título H de la NSR-10 {cite:p}`nsr10_titulo_h`, capítulo H.4.
+- Título H de la NSR-10 {cite:p}`nsr10_titulo_h`, capítulo H.4 (resumen en el capítulo {ref}`cap-normativo`).
 
 ## Ejercicios
 

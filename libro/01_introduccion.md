@@ -7,7 +7,7 @@
 - Definir la geotecnia, la mecánica de suelos y la mecánica de rocas, y reconocer sus diferencias con la geología aplicada.
 - Reconocer las obras típicas en las que interviene la geotecnia.
 - Ubicar los aportes históricos que dieron origen a los conceptos que se estudian en el curso.
-- Comprender el papel del geólogo en el estudio geotécnico y el marco normativo colombiano (NSR-10, Título H).
+- Comprender el papel del geólogo en el estudio geotécnico y reconocer que la práctica está regulada por una normativa colombiana, que se estudia en el capítulo {ref}`cap-normativo`.
 :::
 
 ## Definiciones
@@ -71,22 +71,16 @@ El geólogo es responsable directo de la primera pregunta y contribuye de manera
 Un buen modelo geotécnico no es una columna estratigráfica con números. Es una interpretación que explica por qué los materiales están donde están y, en consecuencia, qué tan continuos, homogéneos y predecibles son entre los sondeos. Dos perforaciones con el mismo registro pueden corresponder a un estrato continuo o a dos bloques de un coluvión: el número de sondeos no resuelve esa ambigüedad, la geología sí.
 :::
 
-## Marco normativo en Colombia: Título H de la NSR-10
+## Marco normativo
 
-En Colombia los estudios geotécnicos para edificaciones están regulados por el Título H del Reglamento Colombiano de Construcción Sismo Resistente NSR-10. El reglamento define las etapas de los estudios, los requisitos de investigación del subsuelo según el grupo de uso de la edificación y la clasificación geotécnica del predio, la información mínima del registro de sondeos, los parámetros de muestreo y de ensayos de laboratorio, las metodologías de análisis de estabilidad con sus factores de seguridad mínimos, las recomendaciones de diseño y el contenido mínimo del informe.
-
-El Título H se organiza en los siguientes capítulos: H.1, objetivo y alcance; H.2, definiciones; H.3, caracterización geotécnica del subsuelo; H.4, cimentaciones; H.5, excavaciones y estabilidad de taludes; H.6, estructuras de contención; H.7, evaluación geotécnica de efectos sísmicos; H.8, sistema constructivo de cimentaciones, excavaciones y muros; H.9, condiciones geotécnicas especiales (suelos expansivos, dispersivos, colapsables y efectos de la vegetación); y H.10, rehabilitación sísmica de edificios.
-
-El reglamento distingue dos tipos de estudio. El **estudio geotécnico preliminar** busca una aproximación a las características del terreno para establecer las condiciones que limitan su aprovechamiento y los problemas potenciales. No es obligatorio, pero se recomienda en proyectos de magnitud considerable, y no reemplaza al estudio definitivo. El **estudio geotécnico definitivo** es obligatorio para todas las edificaciones urbanas y suburbanas, y precisa las condiciones físico-mecánicas del subsuelo y las recomendaciones de diseño y construcción para un proyecto específico.
+Todo estudio geotécnico en Colombia debe cumplir una norma: la NSR-10 para edificaciones (Títulos A, E y H), las normas de gestión del riesgo y ordenamiento territorial para los estudios de amenaza, y las especificaciones de INVIAS para carreteras. Estas normas se tratan al final de esta parte, en el capítulo {ref}`cap-normativo`, una vez estudiados los materiales (suelos, rocas y agua) sobre los que actúan.
 
 ## Lecturas recomendadas
 
 - {cite:t}`terzaghi_soil_1996`, capítulos introductorios sobre el papel de la geología en la ingeniería de suelos.
 - {cite:t}`gonzalez_de_vallejo_ingenieria_2002`, capítulo 1, sobre la ingeniería geológica y el modelo geológico-geotécnico.
-- Título H de la NSR-10 {cite:p}`nsr10_titulo_h`.
 
 ## Preguntas de repaso
 
 1. ¿Por qué la definición de mecánica de suelos de Terzaghi resulta relevante para un geólogo?
 2. Explique con un ejemplo cómo un error en el modelo geológico puede invalidar un cálculo geotécnico correcto.
-3. ¿Qué diferencias hay entre un estudio geotécnico preliminar y uno definitivo según la NSR-10?

@@ -178,7 +178,7 @@ Comparación de las hipótesis de los métodos de dovelas.
 
 ## Análisis sísmico pseudoestático
 
-En Colombia los sismos son, junto con la lluvia, el principal detonante de movimientos en masa, y la NSR-10 (capítulo H.5) exige evaluar la estabilidad de los taludes bajo condiciones sísmicas. El método más usado es el **pseudoestático**, que representa la acción del sismo con una fuerza horizontal constante aplicada en el centro de gravedad de la masa deslizante:
+En Colombia los sismos son, junto con la lluvia, el principal detonante de movimientos en masa, y la NSR-10 (capítulo H.5, resumido en el capítulo {ref}`cap-normativo`) exige evaluar la estabilidad de los taludes bajo condiciones sísmicas. El método más usado es el **pseudoestático**, que representa la acción del sismo con una fuerza horizontal constante aplicada en el centro de gravedad de la masa deslizante:
 
 $$
 F_h=k_h\,W

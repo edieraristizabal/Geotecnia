@@ -10,6 +10,7 @@ parts:
     - file: 02_suelos
     - file: 03_rocas
     - file: 04_agua
+    - file: 04b_marco_normativo
 - caption: "Parte II: Esfuerzos y deformaciones"
   chapters:
     - file: 05_esfuerzos

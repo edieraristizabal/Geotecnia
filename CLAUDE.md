@@ -67,7 +67,8 @@ Fuera del repo, en la carpeta del curso (`C:\Users\edier\Documents\CATEDRA\GEOTE
 
 | # | Tema | Diapositivas (pptx de CLASES) | Capítulo del libro |
 |---|---|---|---|
-| 1 | Introducción | 0_INTRODUCCION, NSR-10 | 01_introduccion |
+| 1 | Introducción | 0_INTRODUCCION | 01_introduccion |
+| 1b | Marco normativo colombiano | NSR-10 | 04b_marco_normativo (cierra la Parte I) |
 | 2 | Mecánica de suelos | 1A, 1B | 02_suelos |
 | 3 | Mecánica de rocas | 2A, 2B | 03_rocas |
 | 4 | Agua en suelo y macizo | 3A, 3B, 3C | 04_agua |
@@ -124,6 +125,10 @@ El Action compila con `--warningiserror` y, si hay advertencias, vuelve a compil
 
 Cada cambio al repositorio se anota aquí, el más reciente primero, con el formato `- **AAAA-MM-DD**: qué se cambió y por qué (archivos principales).` Esta sección es la memoria del curso entre sesiones: leerla antes de empezar a trabajar.
 
+- **2026-12-28**: Presentación: nuevo bloque horizontal "Marco normativo colombiano" (17 diapositivas, sin número) entre el tema 1 y el tema 2 en `html/Geotecnia.html`, con el contenido del capítulo `04b` (jerarquía legal, Títulos A, H y E, gestión del riesgo, INVIAS y fuentes con enlaces). La antigua diapositiva `NSR10:3` (Título H) se retiró del tema 1 y su contenido se reorganizó en el bloque nuevo. La lista "Contenido" indica que el tema 1 incluye el marco normativo. Revisado con capturas en Chrome.
+- **2026-12-28**: Marco normativo colombiano. Nuevo capítulo `libro/04b_marco_normativo.md` al final de la Parte I (`_toc.yml`), que saca de `01_introduccion.md` la sección del Título H y la amplía: jerarquía legal (Ley 400/1997, Ley 1229/2008, Decreto 926/2010 y modificaciones), Título A (amenaza sísmica, perfiles de suelo, Fa/Fv, espectro), Título H a fondo (tipos de estudio, categorías, sondeos, factores de seguridad, resumen H.4 a H.10), Título E (casas de 1 y 2 pisos), gestión del riesgo (Ley 1523, Decreto 1807/2014 en el 1077/2015, guía SGC), INVIAS, y una sección de fuentes originales con enlaces. Las cifras de las tablas salen de los PDF de `DOCUMENTOS DE REFERENCIA/` (Títulos A, E y H); el capítulo recuerda que la NSR-10 está en proceso de actualización y que hay que verificar la versión vigente. Se agregaron las entradas BibTeX correspondientes a `references.bib`. Pendiente: añadir enlace estable del Título E y verificar la adopción del Manual de Estabilidad de Taludes de INVIAS. El capítulo se numera "04b" para no renombrar los capítulos 05 a 15.
+- **2026-12-28**: Diapositiva de la torre de Pisa (`0:9`, `html/Geotecnia.html`): la foto de internet (manos sosteniendo la torre, `s09_0007.webp`) se reemplazó por una foto propia del autor en la torre (`images/0/s09_0008.webp`, desde `Downloads/IMG_7045.jpg`); se eliminó `html/images/0/s09_0007.webp`. El esquema técnico (`s09_0006.webp`) se conserva. El libro (`libro/01_introduccion.md`) sigue usando su propia copia de la foto anterior.
+- **2026-12-28**: Diapositiva de definición (`0:3`, `html/Geotecnia.html`): el término que abre cada uno de los tres párrafos (Geotecnia, Ingeniería geotécnica, Ingeniería geotécnica) quedó en negrilla con `<strong>`.
 - **2026-10-25**: `README.md` con la sección "Enlaces del curso" (página, presentación y libro publicados) y el enlace a la página personal https://edieraristizabal.github.io/.
 - **2026-10-24**: Interfaz en español: `_layouts/default.html` traducido ("Ver el proyecto en GitHub", "Este proyecto es mantenido por", `lang` = es), reemplaza el texto en inglés del tema minimal de Jekyll. Si git falla con `bad object refs/desktop.ini`, borrar los `desktop.ini` dentro de `.git/` (`find .git -name desktop.ini -delete`): los crea Windows/Google Drive.
 - **2026-10-24**: Revisión de idioma: la única diapositiva con texto en inglés (cita "Geotechnical Engineering is the art...", diapositiva `0:5`) se tradujo al español. Se mantienen en inglés los títulos de lecturas y referencias bibliográficas. Se agregaron a este archivo las secciones de pendientes y registro de cambios.

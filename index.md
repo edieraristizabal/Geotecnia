@@ -27,7 +27,8 @@ Por definir
 ### Parte I: Los materiales geológicos
 
 #### 1. Introducción a la geotecnia
-Lecturas recomendadas: [Capítulo del libro](https://edieraristizabal.github.io/Geotecnia/libro/01_introduccion.html)
+Lecturas recomendadas: [Capítulo del libro](https://edieraristizabal.github.io/Geotecnia/libro/01_introduccion.html)  
+Marco normativo colombiano (NSR-10): [Capítulo del libro](https://edieraristizabal.github.io/Geotecnia/libro/04b_marco_normativo.html)
 
 #### 2. Mecánica de suelos
 Lecturas recomendadas: [Tropical chemical weathering of hillslope deposits and bedrock source in the Aburrá Valley](https://www.researchgate.net/publication/222693356_Tropical_chemical_weathering_of_hillslope_deposits_and_bedrock_source_in_the_Aburra_Valley_northern_Colombian_Andes)  
