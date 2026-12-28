@@ -95,6 +95,11 @@
 			background: #e8eef5;
 		}
 
+		.reveal table.tabla tr:last-child td,
+		.reveal table.tabla tr:last-child th {
+			border-bottom: 1px solid #bbb;
+		}
+
 		.reveal section p,
 		.reveal section li {
 			text-align: left;
@@ -112,6 +117,15 @@
 		.reveal h2,
 		.reveal h3 {
 			color: #1f3b57;
+		}
+
+		.reveal section>h1~p {
+			text-align: center;
+		}
+
+		.reveal section>h1~p a {
+			color: #1f3b57;
+			text-decoration: underline;
 		}
 
 		.reveal img {
@@ -510,25 +524,31 @@
 
 			<!-- Marco normativo colombiano -->
 			<section>
-				<section data-background-color="#1f3b57">
-					<h1 style="color:#fff">Marco normativo colombiano</h1>
-					<p style="color:#dde">NSR-10 (Títulos A, E y H), gestión del riesgo e infraestructura vial</p>
-					<p style="color:#dde"><a style="color:#ffd27f"
+				<section>
+					<h1>Marco normativo colombiano</h1>
+					<p>NSR-10 (Títulos A, E y H), gestión del riesgo e infraestructura vial</p>
+					<p><a
 							href="https://edieraristizabal.github.io/Geotecnia/libro/04b_marco_normativo.html">Leer el
 							capítulo en el libro del curso</a></p>
 				</section>
 				<section>
 					<h3>Jerarquía legal</h3>
 					<div class="txt small">
-						<p><strong>Ley 400 de 1997</strong>: adopta las normas sobre construcciones sismo resistentes y crea la
-							Comisión Asesora Permanente. <strong>Ley 1229 de 2008</strong>: la modifica en las definiciones y
-							requisitos de los profesionales (constructor, interventor, director de construcción, supervisor
+						<p><strong>Ley 400 de 1997</strong>: adopta las normas sobre construcciones sismo resistentes y
+							crea la
+							Comisión Asesora Permanente. <strong>Ley 1229 de 2008</strong>: la modifica en las
+							definiciones y
+							requisitos de los profesionales (constructor, interventor, director de construcción,
+							supervisor
 							técnico).</p>
-						<p><strong>Decreto 926 de 2010</strong>: adopta la NSR-10. Modificaciones: Decretos 2525/2010, 92/2011,
+						<p><strong>Decreto 926 de 2010</strong>: adopta la NSR-10. Modificaciones: Decretos 2525/2010,
+							92/2011,
 							340/2012, 945/2017, 2113/2019, 1711/2021 y 1401/2023. Resolución 017/2017 de la Comisión
 							Asesora.</p>
-						<p><strong>Actualización en curso</strong>: la Comisión Asesora revisa la NSR-10 título por título. Al
-							preparar esta clase no se encontró un decreto que reemplace el Título H: verificar siempre el
+						<p><strong>Actualización en curso</strong>: la Comisión Asesora revisa la NSR-10 título por
+							título. Al
+							preparar esta clase no se encontró un decreto que reemplace el Título H: verificar siempre
+							el
 							texto vigente.</p>
 					</div>
 				</section>
@@ -560,8 +580,10 @@
 				<section>
 					<h3>Título A: amenaza sísmica</h3>
 					<div class="txt small">
-						<p>Movimientos de diseño: aceleración pico efectiva \(A_a\) y velocidad pico efectiva \(A_v\), con
-							10 % de probabilidad de ser excedidas en 50 años. Valores por municipio en el apéndice A-4.</p>
+						<p>Movimientos de diseño: aceleración pico efectiva \(A_a\) y velocidad pico efectiva \(A_v\),
+							con
+							10 % de probabilidad de ser excedidas en 50 años. Valores por municipio en el apéndice A-4.
+						</p>
 					</div>
 					<table class="tabla">
 						<tr>
@@ -637,7 +659,8 @@
 							<td colspan="3">Estudio sísmico particular de sitio (A.2.10)</td>
 						</tr>
 					</table>
-					<p class="nota">Arcilla blanda: \(s_u &lt; 50\) kPa, \(w > 40\) %, \(IP > 20\). Fuente: NSR-10, Título A, tabla A.2.4-1.</p>
+					<p class="nota">Arcilla blanda: \(s_u &lt; 50\) kPa, \(w > 40\) %, \(IP > 20\). Fuente: NSR-10,
+						Título A, tabla A.2.4-1.</p>
 				</section>
 				<section>
 					<h3>Título A: coeficientes de sitio y espectro</h3>
@@ -648,17 +671,87 @@
 							<th colspan="5">\(F_v\) según \(A_v\)</th>
 						</tr>
 						<tr>
-							<th>\(\le 0{,}1\)</th><th>0,2</th><th>0,3</th><th>0,4</th><th>\(\ge 0{,}5\)</th>
-							<th>\(\le 0{,}1\)</th><th>0,2</th><th>0,3</th><th>0,4</th><th>\(\ge 0{,}5\)</th>
+							<th>\(\le 0{,}1\)</th>
+							<th>0,2</th>
+							<th>0,3</th>
+							<th>0,4</th>
+							<th>\(\ge 0{,}5\)</th>
+							<th>\(\le 0{,}1\)</th>
+							<th>0,2</th>
+							<th>0,3</th>
+							<th>0,4</th>
+							<th>\(\ge 0{,}5\)</th>
 						</tr>
-						<tr><td>A</td><td>0,8</td><td>0,8</td><td>0,8</td><td>0,8</td><td>0,8</td><td>0,8</td><td>0,8</td><td>0,8</td><td>0,8</td><td>0,8</td></tr>
-						<tr><td>B</td><td>1,0</td><td>1,0</td><td>1,0</td><td>1,0</td><td>1,0</td><td>1,0</td><td>1,0</td><td>1,0</td><td>1,0</td><td>1,0</td></tr>
-						<tr><td>C</td><td>1,2</td><td>1,2</td><td>1,1</td><td>1,0</td><td>1,0</td><td>1,7</td><td>1,6</td><td>1,5</td><td>1,4</td><td>1,3</td></tr>
-						<tr><td>D</td><td>1,6</td><td>1,4</td><td>1,2</td><td>1,1</td><td>1,0</td><td>2,4</td><td>2,0</td><td>1,8</td><td>1,6</td><td>1,5</td></tr>
-						<tr><td>E</td><td>2,5</td><td>1,7</td><td>1,2</td><td>0,9</td><td>0,9</td><td>3,5</td><td>3,2</td><td>2,8</td><td>2,4</td><td>2,4</td></tr>
+						<tr>
+							<td>A</td>
+							<td>0,8</td>
+							<td>0,8</td>
+							<td>0,8</td>
+							<td>0,8</td>
+							<td>0,8</td>
+							<td>0,8</td>
+							<td>0,8</td>
+							<td>0,8</td>
+							<td>0,8</td>
+							<td>0,8</td>
+						</tr>
+						<tr>
+							<td>B</td>
+							<td>1,0</td>
+							<td>1,0</td>
+							<td>1,0</td>
+							<td>1,0</td>
+							<td>1,0</td>
+							<td>1,0</td>
+							<td>1,0</td>
+							<td>1,0</td>
+							<td>1,0</td>
+							<td>1,0</td>
+						</tr>
+						<tr>
+							<td>C</td>
+							<td>1,2</td>
+							<td>1,2</td>
+							<td>1,1</td>
+							<td>1,0</td>
+							<td>1,0</td>
+							<td>1,7</td>
+							<td>1,6</td>
+							<td>1,5</td>
+							<td>1,4</td>
+							<td>1,3</td>
+						</tr>
+						<tr>
+							<td>D</td>
+							<td>1,6</td>
+							<td>1,4</td>
+							<td>1,2</td>
+							<td>1,1</td>
+							<td>1,0</td>
+							<td>2,4</td>
+							<td>2,0</td>
+							<td>1,8</td>
+							<td>1,6</td>
+							<td>1,5</td>
+						</tr>
+						<tr>
+							<td>E</td>
+							<td>2,5</td>
+							<td>1,7</td>
+							<td>1,2</td>
+							<td>0,9</td>
+							<td>0,9</td>
+							<td>3,5</td>
+							<td>3,2</td>
+							<td>2,8</td>
+							<td>2,4</td>
+							<td>2,4</td>
+						</tr>
 					</table>
-					<p style="font-size:20px">$$S_a = 2{,}5\,A_a F_a I \;\; (T_0 \le T \le T_C), \qquad S_a = \frac{1{,}2\,A_v F_v I}{T} \;\; (T_C < T \le T_L)$$</p>
-					<p style="font-size:18px">\(T_C = 0{,}48\,\dfrac{A_v F_v}{A_a F_a}\), \(\;T_0 = 0{,}1\,\dfrac{A_v F_v}{A_a F_a}\), \(\;T_L = 2{,}4\,F_v\)</p>
+					<p style="font-size:20px">$$S_a = 2{,}5\,A_a F_a I \;\; (T_0 \le T \le T_C), \qquad S_a =
+						\frac{1{,}2\,A_v F_v I}{T} \;\; (T_C < T \le T_L)$$</p>
+							<p style="font-size:18px">\(T_C = 0{,}48\,\dfrac{A_v F_v}{A_a F_a}\), \(\;T_0 =
+								0{,}1\,\dfrac{A_v F_v}{A_a F_a}\), \(\;T_L = 2{,}4\,F_v\)</p>
 				</section>
 				<section>
 					<h3>Título A: grupos de uso y efectos de sitio</h3>
@@ -680,7 +773,8 @@
 						</tr>
 						<tr>
 							<td>II, ocupación especial</td>
-							<td>Más de 200 personas en un salón, centros comerciales grandes, edificios del gobierno</td>
+							<td>Más de 200 personas en un salón, centros comerciales grandes, edificios del gobierno
+							</td>
 							<td>1,10</td>
 						</tr>
 						<tr>
@@ -690,7 +784,8 @@
 						</tr>
 					</table>
 					<div class="txt small">
-						<p>Capitales de departamento y ciudades de más de 100 000 habitantes en amenaza intermedia o alta
+						<p>Capitales de departamento y ciudades de más de 100 000 habitantes en amenaza intermedia o
+							alta
 							deben tener <strong>microzonificación sísmica</strong> (A.2.9), que puede reemplazar los
 							efectos de sitio del reglamento. El <strong>estudio sísmico particular de sitio</strong> es
 							obligatorio para el perfil F.</p>
@@ -700,10 +795,13 @@
 					<h3>Título H: obligatoriedad y tipos de estudio</h3>
 					<div class="txt small">
 						<p><strong>Obligatoriedad:</strong> los estudios geotécnicos definitivos son obligatorios para
-							todas las edificaciones urbanas y suburbanas, y para las edificaciones de los grupos II, III y
+							todas las edificaciones urbanas y suburbanas, y para las edificaciones de los grupos II, III
+							y
 							IV en terrenos no aptos para el uso urbano.</p>
-						<p><strong>Firma:</strong> ingeniero civil con matrícula del COPNIA y más de 5 años de experiencia
-							en diseño geotécnico de cimentaciones, o estudios de posgrado en geotecnia. El cumplimiento de
+						<p><strong>Firma:</strong> ingeniero civil con matrícula del COPNIA y más de 5 años de
+							experiencia
+							en diseño geotécnico de cimentaciones, o estudios de posgrado en geotecnia. El cumplimiento
+							de
 							la norma no exime de investigar las amenazas geotécnicas del sitio.</p>
 						<p><strong>Estudio preliminar:</strong> aproximación a las características geotécnicas del
 							terreno, con el entorno geológico y geomorfológico, la zonificación y las amenazas de origen
@@ -718,14 +816,16 @@
 					<h3>Título H: contenido mínimo del estudio definitivo</h3>
 					<div class="txt small">
 						<ol>
-							<li>Del proyecto: localización, sistema estructural y evaluación de cargas (no vale con cargas
+							<li>Del proyecto: localización, sistema estructural y evaluación de cargas (no vale con
+								cargas
 								preliminares).</li>
 							<li>Del subsuelo: morfología, origen geológico, propiedades físico-mecánicas y agua
 								subterránea.</li>
 							<li>De cada unidad geológica o de suelo: espesor, distribución y parámetros de campo y
 								laboratorio; suelos expansivos, dispersivos y colapsables.</li>
 							<li>De los análisis geotécnicos y su justificación.</li>
-							<li>Recomendaciones de diseño: cimentación, presiones admisibles, asentamientos, contención y
+							<li>Recomendaciones de diseño: cimentación, presiones admisibles, asentamientos, contención
+								y
 								perfil de suelo sísmico.</li>
 							<li>Protección de edificaciones y predios vecinos.</li>
 							<li>Recomendaciones de construcción (sistema constructivo).</li>
@@ -746,12 +846,37 @@
 							<th>Sondeos mínimos</th>
 							<th>Profundidad mínima (m)</th>
 						</tr>
-						<tr><td>Baja</td><td>hasta 3</td><td>&lt; 800</td><td>3</td><td>6</td></tr>
-						<tr><td>Media</td><td>4 a 10</td><td>801 a 4000</td><td>4</td><td>15</td></tr>
-						<tr><td>Alta</td><td>11 a 20</td><td>4001 a 8000</td><td>4</td><td>25</td></tr>
-						<tr><td>Especial</td><td>&gt; 20</td><td>&gt; 8000</td><td>5</td><td>30</td></tr>
+						<tr>
+							<td>Baja</td>
+							<td>hasta 3</td>
+							<td>&lt; 800</td>
+							<td>3</td>
+							<td>6</td>
+						</tr>
+						<tr>
+							<td>Media</td>
+							<td>4 a 10</td>
+							<td>801 a 4000</td>
+							<td>4</td>
+							<td>15</td>
+						</tr>
+						<tr>
+							<td>Alta</td>
+							<td>11 a 20</td>
+							<td>4001 a 8000</td>
+							<td>4</td>
+							<td>25</td>
+						</tr>
+						<tr>
+							<td>Especial</td>
+							<td>&gt; 20</td>
+							<td>&gt; 8000</td>
+							<td>5</td>
+							<td>30</td>
+						</tr>
 					</table>
-					<p class="nota">Se toma la categoría más desfavorable entre niveles y cargas. Mínimo absoluto: 3 sondeos.
+					<p class="nota">Se toma la categoría más desfavorable entre niveles y cargas. Mínimo absoluto: 3
+						sondeos.
 						Desde la segunda unidad similar se cuenta el 50 % de los sondeos de la primera. Fuente: NSR-10,
 						Título H, tablas H.3.1-1 y H.3.2-1.</p>
 				</section>
@@ -759,12 +884,15 @@
 					<h3>Título H: reglas de exploración y ensayos</h3>
 					<div class="txt small">
 						<ul>
-							<li>Al menos 50 % de los sondeos con recuperación de muestras: cada metro en los primeros 5 m y
+							<li>Al menos 50 % de los sondeos con recuperación de muestras: cada metro en los primeros 5
+								m y
 								luego en cada cambio de material o cada 1,5 m.</li>
-							<li>Al menos 50 % de los sondeos dentro de la proyección de las construcciones y al menos 50 %
+							<li>Al menos 50 % de los sondeos dentro de la proyección de las construcciones y al menos 50
+								%
 								a la profundidad de la tabla.</li>
 							<li>La profundidad aumenta si el esfuerzo vertical inducido es mayor del 10 % del de la
-								cimentación, o si resulta mayor de 1,5 veces el ancho de la losa, 2,5 veces el ancho de la
+								cimentación, o si resulta mayor de 1,5 veces el ancho de la losa, 2,5 veces el ancho de
+								la
 								zapata, o 1,5 veces la profundidad de excavación (2,0 en suelos E y F).</li>
 							<li>Si aparece roca firme (perfiles A, B o C): penetrar 2 m (categoría media) o 4 m (alta y
 								especial).</li>
@@ -784,24 +912,59 @@
 							<th colspan="2">Resistencia no drenada</th>
 						</tr>
 						<tr>
-							<th>Diseño</th><th>Construcción</th><th>Diseño</th><th>Construcción</th>
+							<th>Diseño</th>
+							<th>Construcción</th>
+							<th>Diseño</th>
+							<th>Construcción</th>
 						</tr>
-						<tr><td>Carga muerta + viva normal</td><td>1,50</td><td>1,25</td><td>1,80</td><td>1,40</td></tr>
-						<tr><td>Carga muerta + viva máxima</td><td>1,25</td><td>1,10</td><td>1,40</td><td>1,15</td></tr>
-						<tr><td>Carga muerta + viva normal + sismo seudoestático</td><td>1,10</td><td>1,00</td><td colspan="2">no se permite</td></tr>
-						<tr><td>Taludes, estático, agua normal</td><td>1,50</td><td>1,25</td><td>1,80</td><td>1,40</td></tr>
-						<tr><td>Taludes, seudoestático, agua normal</td><td>1,05</td><td>1,00</td><td colspan="2">no se permite</td></tr>
+						<tr>
+							<td>Carga muerta + viva normal</td>
+							<td>1,50</td>
+							<td>1,25</td>
+							<td>1,80</td>
+							<td>1,40</td>
+						</tr>
+						<tr>
+							<td>Carga muerta + viva máxima</td>
+							<td>1,25</td>
+							<td>1,10</td>
+							<td>1,40</td>
+							<td>1,15</td>
+						</tr>
+						<tr>
+							<td>Carga muerta + viva normal + sismo seudoestático</td>
+							<td>1,10</td>
+							<td>1,00</td>
+							<td colspan="2">no se permite</td>
+						</tr>
+						<tr>
+							<td>Taludes, estático, agua normal</td>
+							<td>1,50</td>
+							<td>1,25</td>
+							<td>1,80</td>
+							<td>1,40</td>
+						</tr>
+						<tr>
+							<td>Taludes, seudoestático, agua normal</td>
+							<td>1,05</td>
+							<td>1,00</td>
+							<td colspan="2">no se permite</td>
+						</tr>
 					</table>
-					<p class="nota">Cargas nominales sin mayorar. Ningún factor puede ser menor de 1,00. La resistencia no
+					<p class="nota">Cargas nominales sin mayorar. Ningún factor puede ser menor de 1,00. La resistencia
+						no
 						drenada solo se permite en arcillas saturadas no fisuradas, y no en taludes permanentes. Fuente:
 						NSR-10, Título H, tabla H.2.4-1.</p>
 				</section>
 				<section>
 					<h3>Título H: laderas y mapa de capítulos</h3>
 					<div class="txt small">
-						<p><strong>H.5.2, laderas:</strong> el ingeniero geotecnista, con asesoría de un geólogo o ingeniero
-							geólogo, hace el inventario de procesos, define un modelo geológico-geotécnico con una sección
-							por zona homogénea y evalúa presiones de poros (mejor con red de flujo o nivel freático que con
+						<p><strong>H.5.2, laderas:</strong> el ingeniero geotecnista, con asesoría de un geólogo o
+							ingeniero
+							geólogo, hace el inventario de procesos, define un modelo geológico-geotécnico con una
+							sección
+							por zona homogénea y evalúa presiones de poros (mejor con red de flujo o nivel freático que
+							con
 							\(r_u\)). Análisis seudoestático con \(K_{ST}\,a_{max}\) mínimo de 0,80 en suelos y macizos
 							fracturados (\(RQD &lt; 50\) %) y de 1,00 en macizos con \(RQD > 50\) %, salvo análisis de
 							amplificación de onda.</p>
@@ -813,15 +976,21 @@
 				<section>
 					<h3>Título E: casas de uno y dos pisos</h3>
 					<div class="txt small">
-						<p>Vivienda del grupo I en mampostería confinada o bahareque encementado, en programas de hasta 15
+						<p>Vivienda del grupo I en mampostería confinada o bahareque encementado, en programas de hasta
+							15
 							viviendas y menos de 3000 m².</p>
-						<p><strong>Investigación mínima:</strong> comportamiento de casas similares, ausencia de procesos de
-							remoción en masa, minería, erosión o cuerpos de agua, y un apique de 2 m por cada tres unidades
+						<p><strong>Investigación mínima:</strong> comportamiento de casas similares, ausencia de
+							procesos de
+							remoción en masa, minería, erosión o cuerpos de agua, y un apique de 2 m por cada tres
+							unidades
 							o por cada 300 m².</p>
-						<p><strong>Se exige estudio completo del Título H si hay:</strong> inestabilidad lateral, pendiente
-							mayor de 30 %, compresibilidad excesiva, expansividad media a alta, colapsabilidad, o procesos
+						<p><strong>Se exige estudio completo del Título H si hay:</strong> inestabilidad lateral,
+							pendiente
+							mayor de 30 %, compresibilidad excesiva, expansividad media a alta, colapsabilidad, o
+							procesos
 							de remoción en masa, minería, erosión o cuerpos de agua.</p>
-						<p>Cimentación: malla de vigas de concreto, a 500 mm como mínimo bajo el acabado del primer piso. En
+						<p>Cimentación: malla de vigas de concreto, a 500 mm como mínimo bajo el acabado del primer
+							piso. En
 							pendientes mayores de 20 % se requieren pilares de anclaje.</p>
 					</div>
 					<p class="fuente">Fuente: NSR-10, Título E, E.1 y E.2</p>
@@ -830,8 +999,10 @@
 					<h3>Gestión del riesgo y ordenamiento territorial</h3>
 					<div class="txt small">
 						<p><strong>Ley 1523 de 2012:</strong> política nacional de gestión del riesgo de desastres.
-							<strong>Ley 388 de 1997:</strong> planes de ordenamiento territorial (POT).</p>
-						<p><strong>Decreto 1807 de 2014</strong> (hoy dentro del Decreto 1077 de 2015): incorpora la gestión
+							<strong>Ley 388 de 1997:</strong> planes de ordenamiento territorial (POT).
+						</p>
+						<p><strong>Decreto 1807 de 2014</strong> (hoy dentro del Decreto 1077 de 2015): incorpora la
+							gestión
 							del riesgo en los POT para inundación, avenidas torrenciales y movimientos en masa.</p>
 					</div>
 					<table class="tabla">
@@ -851,7 +1022,8 @@
 							<td>la fija el Decreto 1077 de 2015</td>
 						</tr>
 					</table>
-					<p class="nota">Guía metodológica del Servicio Geológico Colombiano para la zonificación de amenaza por
+					<p class="nota">Guía metodológica del Servicio Geológico Colombiano para la zonificación de amenaza
+						por
 						movimientos en masa, escala 1:25 000 (2017).</p>
 				</section>
 				<section>
@@ -870,17 +1042,32 @@
 					<h3>Fuentes originales</h3>
 					<div class="txt small">
 						<ul>
-							<li><a href="https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=336">Ley 400 de 1997</a>
-								y <a href="https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=31437">Ley 1229 de 2008</a></li>
-							<li><a href="https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=39255">Decreto 926 de 2010 (NSR-10)</a>
-								y <a href="https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=71292">Decreto 945 de 2017</a></li>
-							<li><a href="https://www.idrd.gov.co/sites/default/files/documentos/Construcciones/titulo-a-nsr-100.pdf">Título A</a>
-								y <a href="https://www.idrd.gov.co/sites/default/files/documentos/Construcciones/8titulo-h-nsr-100.pdf">Título H</a></li>
-							<li><a href="https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=47141">Ley 1523 de 2012</a>,
-								<a href="https://www1.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=59488">Decreto 1807 de 2014</a>
-								y <a href="https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=77216">Decreto 1077 de 2015</a></li>
-							<li><a href="https://www2.sgc.gov.co/Archivos/GM(2017).pdf">Guía del SGC para movimientos en masa 1:25 000</a></li>
-							<li>Lista completa en el <a href="https://edieraristizabal.github.io/Geotecnia/libro/04b_marco_normativo.html#fuentes-originales">capítulo del libro</a></li>
+							<li><a href="https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=336">Ley 400
+									de 1997</a>
+								y <a href="https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=31437">Ley
+									1229 de 2008</a></li>
+							<li><a href="https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=39255">Decreto
+									926 de 2010 (NSR-10)</a>
+								y <a href="https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=71292">Decreto
+									945 de 2017</a></li>
+							<li><a
+									href="https://www.idrd.gov.co/sites/default/files/documentos/Construcciones/titulo-a-nsr-100.pdf">Título
+									A</a>
+								y <a
+									href="https://www.idrd.gov.co/sites/default/files/documentos/Construcciones/8titulo-h-nsr-100.pdf">Título
+									H</a></li>
+							<li><a href="https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=47141">Ley
+									1523 de 2012</a>,
+								<a href="https://www1.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=59488">Decreto
+									1807 de 2014</a>
+								y <a href="https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=77216">Decreto
+									1077 de 2015</a>
+							</li>
+							<li><a href="https://www2.sgc.gov.co/Archivos/GM(2017).pdf">Guía del SGC para movimientos en
+									masa 1:25 000</a></li>
+							<li>Lista completa en el <a
+									href="https://edieraristizabal.github.io/Geotecnia/libro/04b_marco_normativo.html#fuentes-originales">capítulo
+									del libro</a></li>
 						</ul>
 					</div>
 				</section>
@@ -888,9 +1075,9 @@
 
 			<!-- 2. Mecánica de suelos -->
 			<section>
-				<section data-background-color="#1f3b57">
-					<h1 style="color:#fff">2. Mecánica de suelos</h1>
-					<p style="color:#dde"><a style="color:#ffd27f"
+				<section>
+					<h1>2. Mecánica de suelos</h1>
+					<p><a
 							href="https://edieraristizabal.github.io/Geotecnia/libro/02_suelos.html">Leer el capítulo en
 							el libro del curso</a></p>
 				</section>
@@ -1517,9 +1704,9 @@
 
 			<!-- 3. Mecánica de rocas -->
 			<section>
-				<section data-background-color="#1f3b57">
-					<h1 style="color:#fff">3. Mecánica de rocas</h1>
-					<p style="color:#dde"><a style="color:#ffd27f"
+				<section>
+					<h1>3. Mecánica de rocas</h1>
+					<p><a
 							href="https://edieraristizabal.github.io/Geotecnia/libro/03_rocas.html">Leer el capítulo en
 							el libro del curso</a></p>
 				</section>
@@ -1927,9 +2114,9 @@
 
 			<!-- 4. El agua en el suelo y el macizo rocoso -->
 			<section>
-				<section data-background-color="#1f3b57">
-					<h1 style="color:#fff">4. El agua en el suelo y el macizo rocoso</h1>
-					<p style="color:#dde"><a style="color:#ffd27f"
+				<section>
+					<h1>4. El agua en el suelo y el macizo rocoso</h1>
+					<p><a
 							href="https://edieraristizabal.github.io/Geotecnia/libro/04_agua.html">Leer el capítulo en
 							el libro del curso</a></p>
 				</section>
@@ -2367,9 +2554,9 @@
 
 			<!-- 5. Estado de esfuerzos -->
 			<section>
-				<section data-background-color="#1f3b57">
-					<h1 style="color:#fff">5. Estado de esfuerzos</h1>
-					<p style="color:#dde"><a style="color:#ffd27f"
+				<section>
+					<h1>5. Estado de esfuerzos</h1>
+					<p><a
 							href="https://edieraristizabal.github.io/Geotecnia/libro/05_esfuerzos.html">Leer el capítulo
 							en el libro del curso</a></p>
 				</section>
@@ -2721,9 +2908,9 @@
 
 			<!-- 6. Esfuerzos efectivos -->
 			<section>
-				<section data-background-color="#1f3b57">
-					<h1 style="color:#fff">6. Esfuerzos efectivos</h1>
-					<p style="color:#dde"><a style="color:#ffd27f"
+				<section>
+					<h1>6. Esfuerzos efectivos</h1>
+					<p><a
 							href="https://edieraristizabal.github.io/Geotecnia/libro/06_esfuerzos_efectivos.html">Leer
 							el capítulo en el libro del curso</a></p>
 				</section>
@@ -2989,9 +3176,9 @@
 
 			<!-- 7. Distribución de esfuerzos verticales -->
 			<section>
-				<section data-background-color="#1f3b57">
-					<h1 style="color:#fff">7. Distribución de esfuerzos verticales</h1>
-					<p style="color:#dde"><a style="color:#ffd27f"
+				<section>
+					<h1>7. Distribución de esfuerzos verticales</h1>
+					<p><a
 							href="https://edieraristizabal.github.io/Geotecnia/libro/07_distribucion.html">Leer el
 							capítulo en el libro del curso</a></p>
 				</section>
@@ -3188,9 +3375,9 @@
 
 			<!-- 8. Compactación -->
 			<section>
-				<section data-background-color="#1f3b57">
-					<h1 style="color:#fff">8. Compactación</h1>
-					<p style="color:#dde"><a style="color:#ffd27f"
+				<section>
+					<h1>8. Compactación</h1>
+					<p><a
 							href="https://edieraristizabal.github.io/Geotecnia/libro/08_compactacion.html">Leer el
 							capítulo en el libro del curso</a></p>
 				</section>
@@ -3377,9 +3564,9 @@
 
 			<!-- 9. Consolidación y asentamientos -->
 			<section>
-				<section data-background-color="#1f3b57">
-					<h1 style="color:#fff">9. Consolidación y asentamientos</h1>
-					<p style="color:#dde"><a style="color:#ffd27f"
+				<section>
+					<h1>9. Consolidación y asentamientos</h1>
+					<p><a
 							href="https://edieraristizabal.github.io/Geotecnia/libro/09_consolidacion.html">Leer el
 							capítulo en el libro del curso</a></p>
 				</section>
@@ -3610,9 +3797,9 @@
 
 			<!-- 10. Cimentaciones -->
 			<section>
-				<section data-background-color="#1f3b57">
-					<h1 style="color:#fff">10. Cimentaciones</h1>
-					<p style="color:#dde"><a style="color:#ffd27f"
+				<section>
+					<h1>10. Cimentaciones</h1>
+					<p><a
 							href="https://edieraristizabal.github.io/Geotecnia/libro/10_cimentaciones.html">Leer el
 							capítulo en el libro del curso</a></p>
 				</section>
@@ -4132,9 +4319,9 @@
 
 			<!-- 11. Resistencia al cortante -->
 			<section>
-				<section data-background-color="#1f3b57">
-					<h1 style="color:#fff">11. Resistencia al cortante</h1>
-					<p style="color:#dde"><a style="color:#ffd27f"
+				<section>
+					<h1>11. Resistencia al cortante</h1>
+					<p><a
 							href="https://edieraristizabal.github.io/Geotecnia/libro/11_resistencia_corte.html">Leer el
 							capítulo en el libro del curso</a></p>
 				</section>
@@ -4701,9 +4888,9 @@
 
 			<!-- 12. Resistencia de rocas -->
 			<section>
-				<section data-background-color="#1f3b57">
-					<h1 style="color:#fff">12. Resistencia de rocas</h1>
-					<p style="color:#dde"><a style="color:#ffd27f"
+				<section>
+					<h1>12. Resistencia de rocas</h1>
+					<p><a
 							href="https://edieraristizabal.github.io/Geotecnia/libro/12_resistencia_rocas.html">Leer el
 							capítulo en el libro del curso</a></p>
 				</section>
@@ -4965,9 +5152,9 @@
 
 			<!-- 13. Movimientos en masa -->
 			<section>
-				<section data-background-color="#1f3b57">
-					<h1 style="color:#fff">13. Movimientos en masa</h1>
-					<p style="color:#dde"><a style="color:#ffd27f"
+				<section>
+					<h1>13. Movimientos en masa</h1>
+					<p><a
 							href="https://edieraristizabal.github.io/Geotecnia/libro/13_movimientos_masa.html">Leer el
 							capítulo en el libro del curso</a></p>
 				</section>
@@ -5510,9 +5697,9 @@
 
 			<!-- 14. Estabilidad de laderas y taludes -->
 			<section>
-				<section data-background-color="#1f3b57">
-					<h1 style="color:#fff">14. Estabilidad de laderas y taludes</h1>
-					<p style="color:#dde"><a style="color:#ffd27f"
+				<section>
+					<h1>14. Estabilidad de laderas y taludes</h1>
+					<p><a
 							href="https://edieraristizabal.github.io/Geotecnia/libro/14_estabilidad.html">Leer el
 							capítulo en el libro del curso</a></p>
 				</section>
@@ -6642,9 +6829,9 @@
 
 			<!-- 15. Empujes de tierras y muros de contención -->
 			<section>
-				<section data-background-color="#1f3b57">
-					<h1 style="color:#fff">15. Empujes de tierras y muros de contención</h1>
-					<p style="color:#dde"><a style="color:#ffd27f"
+				<section>
+					<h1>15. Empujes de tierras y muros de contención</h1>
+					<p><a
 							href="https://edieraristizabal.github.io/Geotecnia/libro/15_empujes.html">Leer el capítulo
 							en el libro del curso</a></p>
 				</section>

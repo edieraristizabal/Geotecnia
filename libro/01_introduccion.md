@@ -71,10 +71,6 @@ El geólogo es responsable directo de la primera pregunta y contribuye de manera
 Un buen modelo geotécnico no es una columna estratigráfica con números. Es una interpretación que explica por qué los materiales están donde están y, en consecuencia, qué tan continuos, homogéneos y predecibles son entre los sondeos. Dos perforaciones con el mismo registro pueden corresponder a un estrato continuo o a dos bloques de un coluvión: el número de sondeos no resuelve esa ambigüedad, la geología sí.
 :::
 
-## Marco normativo
-
-Todo estudio geotécnico en Colombia debe cumplir una norma: la NSR-10 para edificaciones (Títulos A, E y H), las normas de gestión del riesgo y ordenamiento territorial para los estudios de amenaza, y las especificaciones de INVIAS para carreteras. Estas normas se tratan al final de esta parte, en el capítulo {ref}`cap-normativo`, una vez estudiados los materiales (suelos, rocas y agua) sobre los que actúan.
-
 ## Lecturas recomendadas
 
 - {cite:t}`terzaghi_soil_1996`, capítulos introductorios sobre el papel de la geología en la ingeniería de suelos.
