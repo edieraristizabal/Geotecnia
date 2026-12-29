@@ -52,6 +52,13 @@ El Título A es la puerta de entrada al diseño sismo resistente, y el estudio g
 
 Los movimientos sísmicos de diseño se expresan con la aceleración pico efectiva $A_a$ y la velocidad pico efectiva $A_v$, para una probabilidad de 10 % de ser excedidas en 50 años (periodo de retorno de 475 años). Los valores salen de los mapas de regiones y de la tabla A.2.2-1; para las capitales de departamento están en la tabla A.2.3-2 y para todos los municipios en el apéndice A-4. Según el mayor valor entre $A_a$ y $A_v$, el sitio queda en zona de amenaza sísmica baja ($\le 0{,}10$), intermedia (mayor de $0{,}10$ y hasta $0{,}20$) o alta (mayor de $0{,}20$). Medellín, por ejemplo, tiene $A_a=0{,}15$ y $A_v=0{,}20$ (amenaza intermedia); Cali, $0{,}25$ y $0{,}25$ (alta); Quibdó, $0{,}35$ y $0{,}35$ (alta).
 
+```{figure} images/1B/mapa_amenaza_sismica.webp
+:width: 60%
+:name: fig-amenaza-sismica
+
+Zonas de amenaza sísmica de Colombia para edificaciones según la NSR-10 en función de $A_a$ y $A_v$. La zona alta sigue el piedemonte y el eje andino occidental (Pacífico, Cauca, Eje Cafetero, Piedemonte Llanero), la intermedia ocupa las cordilleras interiores y la baja los llanos orientales, la Amazonia y buena parte del Caribe. Reproducido de {cite:t}`nsr10_titulo_a`, figura A.2.3-1, con las zonas coloreadas (verde, baja; amarillo, intermedia; rojo, alta).
+```
+
 ### Tipo de perfil de suelo
 
 El efecto del suelo se incorpora clasificando los 30 m superiores del perfil en uno de seis tipos (tabla A.2.4-1). El criterio preferido es la velocidad de onda de corte $v_s$; si no se cuenta con ella se puede usar el número de golpes del SPT, $N$, o la resistencia al corte no drenada $s_u$ en los estratos cohesivos.
