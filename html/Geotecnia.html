@@ -732,7 +732,8 @@
 					<h3>Título A: coeficientes de sitio (F) y espectro</h3>
 					<p style="font-size:18px;margin:4px 0">Los <strong>coeficientes de sitio</strong> amplifican el
 						movimiento de la roca por efecto del suelo: \(F_a\) amplifica las ordenadas del espectro en
-						periodos cortos (cerca de \(T_0\)) y \(F_v\) en periodos intermedios. Dependen del tipo de perfil
+						periodos cortos (cerca de \(T_0\)) y \(F_v\) en periodos intermedios. Dependen del tipo de
+						perfil
 						y de \(A_a\) o \(A_v\), con interpolación lineal entre columnas.</p>
 					<table class="tabla" style="font-size:14px">
 						<tr>
@@ -822,22 +823,27 @@
 						\frac{1{,}2\,A_v F_v I}{T} \;\; (T_C < T \le T_L)$$</p>
 							<p style="font-size:18px">\(T_C = 0{,}48\,\dfrac{A_v F_v}{A_a F_a}\), \(\;T_0 =
 								0{,}1\,\dfrac{A_v F_v}{A_a F_a}\), \(\;T_L = 2{,}4\,F_v\)</p>
-					<p style="font-size:15px;margin:2px 0"><strong>\(T_0\)</strong>: periodo donde empieza la meseta de
-						aceleración máxima (para \(T &lt; T_0\) el espectro crece desde 0,4 de la meseta).
-						<strong>\(T_C\)</strong>: fin de la meseta; después la aceleración cae como \(1/T\).
-						<strong>\(T_L\)</strong>: inicio de la zona de desplazamiento casi constante; después cae como
-						\(1/T^2\).</p>
+							<p style="font-size:15px;margin:2px 0"><strong>\(T_0\)</strong>: periodo donde empieza la
+								meseta de
+								aceleración máxima (para \(T &lt; T_0\) el espectro crece desde 0,4 de la meseta).
+								<strong>\(T_C\)</strong>: fin de la meseta; después la aceleración cae como \(1/T\).
+								<strong>\(T_L\)</strong>: inicio de la zona de desplazamiento casi constante; después
+								cae como
+								\(1/T^2\).
+							</p>
 				</section>
 				<section>
 					<h3>Ejemplo: espectro de diseño en Medellín</h3>
 					<div class="cols2" style="grid-template-columns:0.9fr 1.1fr">
 						<div class="txt small">
-							<p>Escuela (grupo III, \(I=1{,}25\)) en Medellín: \(A_a=0{,}15\), \(A_v=0{,}20\), perfil D.</p>
+							<p>Escuela (grupo III, \(I=1{,}25\)) en Medellín: \(A_a=0{,}15\), \(A_v=0{,}20\), perfil D.
+							</p>
 							<p>\(F_a=1{,}5\) (interpolado entre 1,6 y 1,4) y \(F_v=2{,}0\).</p>
 							<p>Meseta: \(S_a=2{,}5(0{,}15)(1{,}5)(1{,}25)=0{,}70\,g\).</p>
 							<p>\(T_0=0{,}18\) s, \(T_C=0{,}85\) s, \(T_L=4{,}8\) s.</p>
 							<p>Para \(T=1{,}0\) s: \(S_a=1{,}2(0{,}20)(2{,}0)(1{,}25)/1{,}0=0{,}60\,g\).</p>
-							<p>Perfil C: meseta \(0{,}56\,g\). Perfil E: \(0{,}98\,g\) y \(T_C=0{,}97\) s. Cuanto más blando
+							<p>Perfil C: meseta \(0{,}56\,g\). Perfil E: \(0{,}98\,g\) y \(T_C=0{,}97\) s. Cuanto más
+								blando
 								el suelo, mayor la ordenada y más ancha la meseta.</p>
 						</div>
 						<div class="figs"><img class="one" style="max-height:62vh;max-width:100%"
@@ -1131,8 +1137,11 @@
 				</section>
 				<section>
 					<h3>Cómo se usa la norma y dónde pesa el geólogo</h3>
-					<div class="figs"><img class="one" style="max-height:58vh;max-width:96%" src="images/1B/flujo_uso_norma.webp" alt="Flujo de uso de la norma y papel del geólogo"></div>
-					<p class="nota">Mayor peso del geólogo (★★★): reconocer el sitio, clasificar el perfil de suelo y planear la exploración.</p>
+					<div class="figs"><img class="one" style="max-height:58vh;max-width:96%"
+							src="images/1B/flujo_uso_norma.webp" alt="Flujo de uso de la norma y papel del geólogo">
+					</div>
+					<p class="nota">Mayor peso del geólogo (★★★): reconocer el sitio, clasificar el perfil de suelo y
+						planear la exploración.</p>
 				</section>
 				<section>
 					<h3>Fuentes originales</h3>
@@ -1561,87 +1570,180 @@
 				</section>
 				<section>
 					<h3>EJERCICIO RESUELTO (1/6): enunciado</h3>
-					<p class="txt small">Dos muestras de una ladera de la cuenca del río Aburrá. Se pide clasificarlas y calcular sus relaciones de fase.</p>
-					<div class="cols2"><div class="txt small">
-						<p><b>Muestra 1.</b> Arena aluvial con grava (terraza del río). Tamizado, % que pasa:</p>
-						<table class="tabla"><tr><th>Tamiz (mm)</th><td>19</td><td>9,5</td><td>4,75</td><td>2,0</td><td>0,85</td><td>0,425</td><td>0,25</td><td>0,15</td><td>0,075</td></tr>
-						<tr><th>% pasa</th><td>100</td><td>96</td><td>84</td><td>62</td><td>36</td><td>22</td><td>13</td><td>8</td><td>4</td></tr></table>
-						<p>\(G_s=2{,}67\), \(w=9\,\%\), \(\gamma=18{,}2\) kN/m³, \(e_{max}=0{,}82\), \(e_{min}=0{,}40\).</p>
-					</div><div class="txt small">
-						<p><b>Muestra 2.</b> Suelo residual fino (saprolito de anfibolita), inalterado:</p>
-						<p>72 % pasa el tamiz N° 200; 28 % menor a 2 µm. \(LL=58\), \(LP=29\), \(w=44\,\%\).<br>
-						\(G_s=2{,}74\), \(\gamma=17{,}0\) kN/m³. Ensayo de compresión inconfinada: \(q_u\) inalterado 90 kPa, remoldeado 30 kPa.</p>
-					</div></div>
-					<p class="nota">Pasos: (1) granulometría y \(C_u\), \(C_c\); (2) relaciones de fase y \(D_r\); (3) límites, Casagrande y USCS; (4) actividad, consistencia y sensibilidad; (5) fases de la muestra 2; (6) interpretación.</p>
+					<p class="txt small">Dos muestras de una ladera de la cuenca del río Aburrá. Se pide clasificarlas y
+						calcular sus relaciones de fase.</p>
+					<div class="cols2">
+						<div class="txt small">
+							<p><b>Muestra 1.</b> Arena aluvial con grava (terraza del río). Tamizado, % que pasa:</p>
+							<table class="tabla">
+								<tr>
+									<th>Tamiz (mm)</th>
+									<td>19</td>
+									<td>9,5</td>
+									<td>4,75</td>
+									<td>2,0</td>
+									<td>0,85</td>
+									<td>0,425</td>
+									<td>0,25</td>
+									<td>0,15</td>
+									<td>0,075</td>
+								</tr>
+								<tr>
+									<th>% pasa</th>
+									<td>100</td>
+									<td>96</td>
+									<td>84</td>
+									<td>62</td>
+									<td>36</td>
+									<td>22</td>
+									<td>13</td>
+									<td>8</td>
+									<td>4</td>
+								</tr>
+							</table>
+							<p>\(G_s=2{,}67\), \(w=9\,\%\), \(\gamma=18{,}2\) kN/m³, \(e_{max}=0{,}82\),
+								\(e_{min}=0{,}40\).</p>
+						</div>
+						<div class="txt small">
+							<p><b>Muestra 2.</b> Suelo residual fino (saprolito de anfibolita), inalterado:</p>
+							<p>72 % pasa el tamiz N° 200; 28 % menor a 2 µm. \(LL=58\), \(LP=29\), \(w=44\,\%\).<br>
+								\(G_s=2{,}74\), \(\gamma=17{,}0\) kN/m³. Ensayo de compresión inconfinada: \(q_u\)
+								inalterado 90 kPa, remoldeado 30 kPa.</p>
+						</div>
+					</div>
+					<p class="nota">Pasos: (1) granulometría y \(C_u\), \(C_c\); (2) relaciones de fase y \(D_r\); (3)
+						límites, Casagrande y USCS; (4) actividad, consistencia y sensibilidad; (5) fases de la muestra
+						2; (6) interpretación.</p>
 				</section>
 				<section>
 					<h3>EJERCICIO RESUELTO (2/6): granulometría de la muestra 1</h3>
-					<div class="cols2"><div class="txt small">
-						<p><b>Paso 1. Fracciones</b> (grava &gt; 4,75 mm; arena 4,75 a 0,075 mm; finos &lt; 0,075 mm):</p>
-						<p>Grava \(=100-84=16\,\%\); arena \(=84-4=80\,\%\); finos \(=4\,\%\).</p>
-						<p><b>Paso 2. Diámetros característicos</b>, interpolando en escala logarítmica sobre la curva:</p>
-						<p>\(D_{10}=0{,}18\) mm, \(D_{30}=0{,}63\) mm, \(D_{60}=1{,}87\) mm.</p>
-						<p><b>Paso 3. Coeficientes</b></p>
-						<p>\(C_u=\dfrac{D_{60}}{D_{10}}=\dfrac{1{,}87}{0{,}18}=10{,}2\)</p>
-						<p>\(C_c=\dfrac{D_{30}^2}{D_{10}\,D_{60}}=\dfrac{0{,}63^2}{0{,}18\times1{,}87}=1{,}16\)</p>
-						<p><b>Paso 4. Clasificación USCS.</b> Más de 50 % pasa el N° 4 en la fracción gruesa: arena. Finos \(4\,\%&lt;5\,\%\): símbolo simple. \(C_u&gt;6\) y \(1\le C_c\le3\): bien gradada. <b>SW</b>, arena bien gradada con grava.</p>
-					</div><div class="figs"><img class="one" style="max-height:62vh;max-width:100%" src="images/1B/curva_ej.webp" loading="lazy"></div></div>
+					<div class="cols2">
+						<div class="txt small">
+							<p><b>Paso 1. Fracciones</b> (grava &gt; 4,75 mm; arena 4,75 a 0,075 mm; finos &lt; 0,075
+								mm):</p>
+							<p>Grava \(=100-84=16\,\%\); arena \(=84-4=80\,\%\); finos \(=4\,\%\).</p>
+							<p><b>Paso 2. Diámetros característicos</b>, interpolando en escala logarítmica sobre la
+								curva:</p>
+							<p>\(D_{10}=0{,}18\) mm, \(D_{30}=0{,}63\) mm, \(D_{60}=1{,}87\) mm.</p>
+							<p><b>Paso 3. Coeficientes</b></p>
+							<p>\(C_u=\dfrac{D_{60}}{D_{10}}=\dfrac{1{,}87}{0{,}18}=10{,}2\)</p>
+							<p>\(C_c=\dfrac{D_{30}^2}{D_{10}\,D_{60}}=\dfrac{0{,}63^2}{0{,}18\times1{,}87}=1{,}16\)</p>
+							<p><b>Paso 4. Clasificación USCS.</b> Más de 50 % pasa el N° 4 en la fracción gruesa: arena.
+								Finos \(4\,\%&lt;5\,\%\): símbolo simple. \(C_u&gt;6\) y \(1\le C_c\le3\): bien gradada.
+								<b>SW</b>, arena bien gradada con grava.
+							</p>
+						</div>
+						<div class="figs"><img class="one" style="max-height:62vh;max-width:100%"
+								src="images/1B/curva_ej.webp" loading="lazy"></div>
+					</div>
 				</section>
 				<section>
 					<h3>EJERCICIO RESUELTO (3/6): fases de la muestra 1</h3>
 					<div class="txt small">
-						<p><b>Paso 1. Peso unitario seco:</b> \(\gamma_d=\dfrac{\gamma}{1+w}=\dfrac{18{,}2}{1{,}09}=16{,}7\) kN/m³</p>
-						<p><b>Paso 2. Relación de vacíos:</b> \(\gamma_d=\dfrac{G_s\gamma_w}{1+e}\Rightarrow e=\dfrac{2{,}67\times9{,}81}{16{,}7}-1=0{,}569\)</p>
+						<p><b>Paso 1. Peso unitario seco:</b>
+							\(\gamma_d=\dfrac{\gamma}{1+w}=\dfrac{18{,}2}{1{,}09}=16{,}7\) kN/m³</p>
+						<p><b>Paso 2. Relación de vacíos:</b> \(\gamma_d=\dfrac{G_s\gamma_w}{1+e}\Rightarrow
+							e=\dfrac{2{,}67\times9{,}81}{16{,}7}-1=0{,}569\)</p>
 						<p><b>Paso 3. Porosidad:</b> \(n=\dfrac{e}{1+e}=\dfrac{0{,}569}{1{,}569}=0{,}363\) (36 %)</p>
-						<p><b>Paso 4. Saturación:</b> \(S=\dfrac{w\,G_s}{e}=\dfrac{0{,}09\times2{,}67}{0{,}569}=0{,}423\) (42 %, suelo no saturado)</p>
-						<p><b>Paso 5. Peso unitario saturado</b> (si el nivel freático sube): \(\gamma_{sat}=\dfrac{(G_s+e)\gamma_w}{1+e}=\dfrac{(2{,}67+0{,}569)\times9{,}81}{1{,}569}=20{,}3\) kN/m³</p>
-						<p><b>Paso 6. Densidad relativa:</b> \(D_r=\dfrac{e_{max}-e}{e_{max}-e_{min}}=\dfrac{0{,}82-0{,}569}{0{,}82-0{,}40}=0{,}60\)</p>
-						<p>Con \(D_r=60\,\%\) la arena es <b>medianamente densa</b> (compacidad de 35 a 65 %). Al saturarse, el peso unitario aumenta cerca de 11 %.</p>
+						<p><b>Paso 4. Saturación:</b>
+							\(S=\dfrac{w\,G_s}{e}=\dfrac{0{,}09\times2{,}67}{0{,}569}=0{,}423\) (42 %, suelo no
+							saturado)</p>
+						<p><b>Paso 5. Peso unitario saturado</b> (si el nivel freático sube):
+							\(\gamma_{sat}=\dfrac{(G_s+e)\gamma_w}{1+e}=\dfrac{(2{,}67+0{,}569)\times9{,}81}{1{,}569}=20{,}3\)
+							kN/m³</p>
+						<p><b>Paso 6. Densidad relativa:</b>
+							\(D_r=\dfrac{e_{max}-e}{e_{max}-e_{min}}=\dfrac{0{,}82-0{,}569}{0{,}82-0{,}40}=0{,}60\)</p>
+						<p>Con \(D_r=60\,\%\) la arena es <b>medianamente densa</b> (compacidad de 35 a 65 %). Al
+							saturarse, el peso unitario aumenta cerca de 11 %.</p>
 					</div>
 				</section>
 				<section>
 					<h3>EJERCICIO RESUELTO (4/6): límites y clasificación de la muestra 2</h3>
-					<div class="cols2"><div class="txt small">
-						<p><b>Paso 1. Índice de plasticidad:</b> \(IP=LL-LP=58-29=29\)</p>
-						<p><b>Paso 2. Línea A:</b> \(IP_A=0{,}73\,(LL-20)=0{,}73\times38=27{,}7\). Como \(IP=29&gt;27{,}7\), el punto cae sobre la línea A.</p>
-						<p><b>Paso 3. USCS.</b> Pasa el N° 200 el 72 %: suelo fino. \(LL=58\ge50\): alta plasticidad. Sobre la línea A: arcilla. <b>CH</b>, arcilla de alta plasticidad.</p>
-						<p><b>Paso 4. Actividad:</b> \(A=\dfrac{IP}{\%\,&lt;2\,\mu m}=\dfrac{29}{28}=1{,}04\)</p>
-						<p>Actividad normal (0,75 a 1,25): arcilla de tipo illítico. No es una esmectita (\(A&gt;4\)) y no es caolinita (\(A\approx0{,}4\)); el potencial de expansión es moderado.</p>
-						<p class="nota">El punto está casi sobre la línea A: una pequeña variación del ensayo cambia CH por MH. Conviene repetir los límites.</p>
-					</div><div class="figs"><img class="one" style="max-height:62vh;max-width:100%" src="images/1B/carta_ej.webp" loading="lazy"></div></div>
+					<div class="cols2">
+						<div class="txt small">
+							<p><b>Paso 1. Índice de plasticidad:</b> \(IP=LL-LP=58-29=29\)</p>
+							<p><b>Paso 2. Línea A:</b> \(IP_A=0{,}73\,(LL-20)=0{,}73\times38=27{,}7\). Como
+								\(IP=29&gt;27{,}7\), el punto cae sobre la línea A.</p>
+							<p><b>Paso 3. USCS.</b> Pasa el N° 200 el 72 %: suelo fino. \(LL=58\ge50\): alta
+								plasticidad. Sobre la línea A: arcilla. <b>CH</b>, arcilla de alta plasticidad.</p>
+							<p><b>Paso 4. Actividad:</b> \(A=\dfrac{IP}{\%\,&lt;2\,\mu m}=\dfrac{29}{28}=1{,}04\)</p>
+							<p>Actividad normal (0,75 a 1,25): arcilla de tipo illítico. No es una esmectita
+								(\(A&gt;4\)) y no es caolinita (\(A\approx0{,}4\)); el potencial de expansión es
+								moderado.</p>
+							<p class="nota">El punto está casi sobre la línea A: una pequeña variación del ensayo cambia
+								CH por MH. Conviene repetir los límites.</p>
+						</div>
+						<div class="figs"><img class="one" style="max-height:62vh;max-width:100%"
+								src="images/1B/carta_ej.webp" loading="lazy"></div>
+					</div>
 				</section>
 				<section>
 					<h3>EJERCICIO RESUELTO (5/6): consistencia, sensibilidad y fases de la muestra 2</h3>
-					<div class="cols2"><div class="txt small">
-						<p><b>Paso 1. Índice de liquidez:</b> \(IL=\dfrac{w-LP}{IP}=\dfrac{44-29}{29}=0{,}52\)</p>
-						<p>Entre 0 y 1: consistencia plástica, cercana a la mitad del rango entre LP y LL.</p>
-						<p><b>Paso 2. Sensibilidad:</b> \(S_t=\dfrac{q_u\ \text{inalterado}}{q_u\ \text{remoldeado}}=\dfrac{90}{30}=3\)</p>
-						<p>Sensibilidad media (2 a 4): pierde dos tercios de su resistencia al ser removida (cortes, excavación, vibración).</p>
-						<p><b>Paso 3. Colapsabilidad.</b> Una arcilla CH con \(S\) alta no colapsa al mojarse: el riesgo es de consolidación y de pérdida de resistencia por remoldeo, no de colapso.</p>
-					</div><div class="txt small">
-						<p><b>Paso 4. Fases</b> (\(G_s=2{,}74\), \(w=0{,}44\), \(\gamma=17{,}0\))</p>
-						<p>\(\gamma_d=\dfrac{17{,}0}{1{,}44}=11{,}8\) kN/m³</p>
-						<p>\(e=\dfrac{G_s\gamma_w}{\gamma_d}-1=\dfrac{2{,}74\times9{,}81}{11{,}8}-1=1{,}28\)</p>
-						<p>\(n=\dfrac{1{,}28}{2{,}28}=0{,}56\)</p>
-						<p>\(S=\dfrac{wG_s}{e}=\dfrac{0{,}44\times2{,}74}{1{,}28}=0{,}94\)</p>
-						<p>\(\gamma_{sat}=\dfrac{(2{,}74+1{,}28)\times9{,}81}{2{,}28}=17{,}3\) kN/m³</p>
-						<p>Casi saturada (94 %): \(\gamma\) y \(\gamma_{sat}\) casi coinciden.</p>
-					</div></div>
+					<div class="cols2">
+						<div class="txt small">
+							<p><b>Paso 1. Índice de liquidez:</b> \(IL=\dfrac{w-LP}{IP}=\dfrac{44-29}{29}=0{,}52\)</p>
+							<p>Entre 0 y 1: consistencia plástica, cercana a la mitad del rango entre LP y LL.</p>
+							<p><b>Paso 2. Sensibilidad:</b> \(S_t=\dfrac{q_u\ \text{inalterado}}{q_u\
+								\text{remoldeado}}=\dfrac{90}{30}=3\)</p>
+							<p>Sensibilidad media (2 a 4): pierde dos tercios de su resistencia al ser removida (cortes,
+								excavación, vibración).</p>
+							<p><b>Paso 3. Colapsabilidad.</b> Una arcilla CH con \(S\) alta no colapsa al mojarse: el
+								riesgo es de consolidación y de pérdida de resistencia por remoldeo, no de colapso.</p>
+						</div>
+						<div class="txt small">
+							<p><b>Paso 4. Fases</b> (\(G_s=2{,}74\), \(w=0{,}44\), \(\gamma=17{,}0\))</p>
+							<p>\(\gamma_d=\dfrac{17{,}0}{1{,}44}=11{,}8\) kN/m³</p>
+							<p>\(e=\dfrac{G_s\gamma_w}{\gamma_d}-1=\dfrac{2{,}74\times9{,}81}{11{,}8}-1=1{,}28\)</p>
+							<p>\(n=\dfrac{1{,}28}{2{,}28}=0{,}56\)</p>
+							<p>\(S=\dfrac{wG_s}{e}=\dfrac{0{,}44\times2{,}74}{1{,}28}=0{,}94\)</p>
+							<p>\(\gamma_{sat}=\dfrac{(2{,}74+1{,}28)\times9{,}81}{2{,}28}=17{,}3\) kN/m³</p>
+							<p>Casi saturada (94 %): \(\gamma\) y \(\gamma_{sat}\) casi coinciden.</p>
+						</div>
+					</div>
 				</section>
 				<section>
 					<h3>EJERCICIO RESUELTO (6/6): interpretación geológica</h3>
 					<table class="tabla small">
-						<tr><th></th><th>Muestra 1</th><th>Muestra 2</th></tr>
-						<tr><td>USCS</td><td>SW</td><td>CH</td></tr>
-						<tr><td>\(e\) / \(n\)</td><td>0,57 / 0,36</td><td>1,28 / 0,56</td></tr>
-						<tr><td>\(\gamma_d\) (kN/m³)</td><td>16,7</td><td>11,8</td></tr>
-						<tr><td>\(S\)</td><td>42 %</td><td>94 %</td></tr>
-						<tr><td>Rasgo clave</td><td>\(D_r=60\,\%\), \(C_u=10\)</td><td>\(A=1{,}04\), \(IL=0{,}52\), \(S_t=3\)</td></tr>
+						<tr>
+							<th></th>
+							<th>Muestra 1</th>
+							<th>Muestra 2</th>
+						</tr>
+						<tr>
+							<td>USCS</td>
+							<td>SW</td>
+							<td>CH</td>
+						</tr>
+						<tr>
+							<td>\(e\) / \(n\)</td>
+							<td>0,57 / 0,36</td>
+							<td>1,28 / 0,56</td>
+						</tr>
+						<tr>
+							<td>\(\gamma_d\) (kN/m³)</td>
+							<td>16,7</td>
+							<td>11,8</td>
+						</tr>
+						<tr>
+							<td>\(S\)</td>
+							<td>42 %</td>
+							<td>94 %</td>
+						</tr>
+						<tr>
+							<td>Rasgo clave</td>
+							<td>\(D_r=60\,\%\), \(C_u=10\)</td>
+							<td>\(A=1{,}04\), \(IL=0{,}52\), \(S_t=3\)</td>
+						</tr>
 					</table>
 					<div class="txt small">
-						<p>Muestra 1: depósito aluvial bien gradado, permeable y medianamente denso; buena capacidad portante y drenaje, pero con nivel freático alto sería susceptible a licuación si está suelta (aquí \(D_r=60\,\%\), riesgo bajo a moderado).</p>
-						<p>Muestra 2: arcilla residual muy porosa, casi saturada y sensible. Es compresible y de baja permeabilidad: asentamientos lentos y pérdida de resistencia al remoldear. Las excavaciones y cortes de la ladera deben protegerse del flujo de agua.</p>
-						<p>El contraste entre ambos suelos depende del origen (aluvial frente a residual): por eso la descripción geológica va antes del ensayo.</p>
+						<p>Muestra 1: depósito aluvial bien gradado, permeable y medianamente denso; buena capacidad
+							portante y drenaje, pero con nivel freático alto sería susceptible a licuación si está
+							suelta (aquí \(D_r=60\,\%\), riesgo bajo a moderado).</p>
+						<p>Muestra 2: arcilla residual muy porosa, casi saturada y sensible. Es compresible y de baja
+							permeabilidad: asentamientos lentos y pérdida de resistencia al remoldear. Las excavaciones
+							y cortes de la ladera deben protegerse del flujo de agua.</p>
+						<p>El contraste entre ambos suelos depende del origen (aluvial frente a residual): por eso la
+							descripción geológica va antes del ensayo.</p>
 					</div>
 				</section>
 
@@ -2026,95 +2128,228 @@
 				</section>
 				<section>
 					<h3>EJEMPLO RESUELTO (1/8): macizo en el portal de un túnel</h3>
-					<div class="cols2"><div class="txt small">
-						<p><b>Contexto geológico.</b> Portal de un túnel vial de 10 m de luz y 100 m de cobertura máxima, en la granodiorita del Batolito Antioqueño. Bajo 4 m de saprolito (que se trata como suelo) aparece roca moderadamente meteorizada.</p>
-						<p><b>Roca.</b> \(\sigma_{ci}=90\) MPa. Testigo de 1,50 m de longitud con fragmentos de 28, 15, 6, 22, 9, 18, 12, 4, 20 y 8 cm.</p>
-					</div><div class="txt small">
-						<p><b>Discontinuidades.</b> Tres familias, espaciado de la más desfavorable 0,3 m. Persistencia de 3 a 10 m, abertura de 0,1 a 1 mm, superficies ligeramente rugosas y planas, relleno duro de cuarzo y epidota de menos de 5 mm, paredes moderadamente meteorizadas.</p>
-						<p><b>Agua y orientación.</b> Diaclasas húmedas, sin goteo. Rumbo perpendicular al eje; el avance es a favor del buzamiento (60°).</p>
-					</div></div>
-					<p class="nota">Se pide: RQD, RMR, Q con el soporte recomendado y GSI, y comparar los cuatro resultados.</p>
+					<div class="cols2">
+						<div class="txt small">
+							<p><b>Contexto geológico.</b> Portal de un túnel vial de 10 m de luz y 100 m de cobertura
+								máxima, en la granodiorita del Batolito Antioqueño. Bajo 4 m de saprolito (que se trata
+								como suelo) aparece roca moderadamente meteorizada.</p>
+							<p><b>Roca.</b> \(\sigma_{ci}=90\) MPa. Testigo de 1,50 m de longitud con fragmentos de 28,
+								15, 6, 22, 9, 18, 12, 4, 20 y 8 cm.</p>
+						</div>
+						<div class="txt small">
+							<p><b>Discontinuidades.</b> Tres familias, espaciado de la más desfavorable 0,3 m.
+								Persistencia de 3 a 10 m, abertura de 0,1 a 1 mm, superficies ligeramente rugosas y
+								planas, relleno duro de cuarzo y epidota de menos de 5 mm, paredes moderadamente
+								meteorizadas.</p>
+							<p><b>Agua y orientación.</b> Diaclasas húmedas, sin goteo. Rumbo perpendicular al eje; el
+								avance es a favor del buzamiento (60°).</p>
+						</div>
+					</div>
+					<p class="nota">Se pide: RQD, RMR, Q con el soporte recomendado y GSI, y comparar los cuatro
+						resultados.</p>
 				</section>
 				<section>
 					<h3>EJEMPLO RESUELTO (2/8): RQD</h3>
 					<div class="txt small">
-						<p><b>Paso 1. Fragmentos válidos.</b> Solo cuentan los de 10 cm o más: \(28+15+22+18+12+20=115\) cm. Los de 6, 9, 4 y 8 cm no cuentan; los 8 cm restantes del tramo son testigo no recuperado.</p>
-						<p><b>Paso 2. RQD</b> \(=\dfrac{115}{150}\times100=77\,\%\): calidad <b>buena</b> (75 a 90 %).</p>
-						<p><b>Paso 3. Verificación con el mapeo.</b> Con tres familias de espaciados 0,3, 0,6 y 1,0 m, \(J_v=\dfrac{1}{0{,}3}+\dfrac{1}{0{,}6}+\dfrac{1}{1{,}0}=6{,}0\) y \(RQD=115-3{,}3\times6=95\,\%\). La diferencia indica que el sondeo cruzó una zona más fracturada que el promedio del afloramiento.</p>
-						<p class="nota">Criterio del geólogo: se adopta el valor medido en el testigo (77 %), que es más conservador, y se confirma con más tramos.</p>
+						<p><b>Paso 1. Fragmentos válidos.</b> Solo cuentan los de 10 cm o más: \(28+15+22+18+12+20=115\)
+							cm. Los de 6, 9, 4 y 8 cm no cuentan; los 8 cm restantes del tramo son testigo no
+							recuperado.</p>
+						<p><b>Paso 2. RQD</b> \(=\dfrac{115}{150}\times100=77\,\%\): calidad <b>buena</b> (75 a 90 %).
+						</p>
+						<p><b>Paso 3. Verificación con el mapeo.</b> Con tres familias de espaciados 0,3, 0,6 y 1,0 m,
+							\(J_v=\dfrac{1}{0{,}3}+\dfrac{1}{0{,}6}+\dfrac{1}{1{,}0}=6{,}0\) y
+							\(RQD=115-3{,}3\times6=95\,\%\). La diferencia indica que el sondeo cruzó una zona más
+							fracturada que el promedio del afloramiento.</p>
+						<p class="nota">Criterio del geólogo: se adopta el valor medido en el testigo (77 %), que es más
+							conservador, y se confirma con más tramos.</p>
 					</div>
 				</section>
 				<section>
 					<h3>EJEMPLO RESUELTO (3/8): RMR</h3>
 					<table class="tabla small">
-						<tr><th>Parámetro</th><th>Dato</th><th>Puntos</th></tr>
-						<tr><td>A1. Resistencia de la roca</td><td>90 MPa (R4)</td><td>7</td></tr>
-						<tr><td>A2. RQD</td><td>77 %</td><td>17</td></tr>
-						<tr><td>A3. Espaciado</td><td>0,3 m</td><td>10</td></tr>
-						<tr><td>A4. Condición de discontinuidades</td><td>persistencia 2 + abertura 4 + rugosidad 3 + relleno 4 + meteorización 3</td><td>16</td></tr>
-						<tr><td>A5. Agua</td><td>húmedo</td><td>10</td></tr>
-						<tr><td>A6. Orientación (túnel)</td><td>perpendicular, a favor del buzamiento (60°): muy favorable</td><td>0</td></tr>
-						<tr><th colspan="2">RMR</th><th>60</th></tr>
+						<tr>
+							<th>Parámetro</th>
+							<th>Dato</th>
+							<th>Puntos</th>
+						</tr>
+						<tr>
+							<td>A1. Resistencia de la roca</td>
+							<td>90 MPa (R4)</td>
+							<td>7</td>
+						</tr>
+						<tr>
+							<td>A2. RQD</td>
+							<td>77 %</td>
+							<td>17</td>
+						</tr>
+						<tr>
+							<td>A3. Espaciado</td>
+							<td>0,3 m</td>
+							<td>10</td>
+						</tr>
+						<tr>
+							<td>A4. Condición de discontinuidades</td>
+							<td>persistencia 2 + abertura 4 + rugosidad 3 + relleno 4 + meteorización 3</td>
+							<td>16</td>
+						</tr>
+						<tr>
+							<td>A5. Agua</td>
+							<td>húmedo</td>
+							<td>10</td>
+						</tr>
+						<tr>
+							<td>A6. Orientación (túnel)</td>
+							<td>perpendicular, a favor del buzamiento (60°): muy favorable</td>
+							<td>0</td>
+						</tr>
+						<tr>
+							<th colspan="2">RMR</th>
+							<th>60</th>
+						</tr>
 					</table>
-					<div class="txt small"><p>\(RMR=7+17+10+16+10+0=60\): clase <b>III</b> (regular), en el límite con la clase II. Autosoporte de 1 semana para 5 m de luz; cohesión de 200 a 300 kPa y fricción de 25° a 35°. Soporte para túnel de 10 m: pernos de 4 m cada 1,5 a 2 m con malla en la clave, y concreto lanzado de 50 a 100 mm en la clave y 30 mm en los hastiales.</p></div>
+					<div class="txt small">
+						<p>\(RMR=7+17+10+16+10+0=60\): clase <b>III</b> (regular), en el límite con la clase II.
+							Autosoporte de 1 semana para 5 m de luz; cohesión de 200 a 300 kPa y fricción de 25° a 35°.
+							Soporte para túnel de 10 m: pernos de 4 m cada 1,5 a 2 m con malla en la clave, y concreto
+							lanzado de 50 a 100 mm en la clave y 30 mm en los hastiales.</p>
+					</div>
 				</section>
 				<section>
 					<h3>EJEMPLO RESUELTO (4/8): índice Q</h3>
-					<div class="cols2"><div class="txt small">
-						<table class="tabla small">
-							<tr><th>Factor</th><th>Criterio</th><th>Valor</th></tr>
-							<tr><td>RQD</td><td>testigo</td><td>77</td></tr>
-							<tr><td>\(J_n\)</td><td>tres familias</td><td>9</td></tr>
-							<tr><td>\(J_r\)</td><td>rugosa, plana</td><td>1,5</td></tr>
-							<tr><td>\(J_a\)</td><td>paredes ligeramente alteradas</td><td>2,0</td></tr>
-							<tr><td>\(J_w\)</td><td>excavación seca o húmeda</td><td>1,0</td></tr>
-							<tr><td>SRF</td><td>\(\sigma_c/\sigma_1=90/2{,}7=33\): esfuerzos medios</td><td>1,0</td></tr>
-						</table>
-					</div><div class="txt small">
-						<p>\(Q=\dfrac{77}{9}\cdot\dfrac{1{,}5}{2{,}0}\cdot\dfrac{1{,}0}{1{,}0}=6{,}4\)</p>
-						<p>Calidad <b>media</b> (4 a 10).</p>
-						<p>Contraste con el RMR: \(9\ln Q+44=60{,}7\), coherente con el 60 obtenido.</p>
-						<p class="nota">Criterio del geólogo: \(J_r\) y \(J_a\) se toman de la familia más débil, no de la más rugosa.</p>
-					</div></div>
+					<div class="cols2">
+						<div class="txt small">
+							<table class="tabla small">
+								<tr>
+									<th>Factor</th>
+									<th>Criterio</th>
+									<th>Valor</th>
+								</tr>
+								<tr>
+									<td>RQD</td>
+									<td>testigo</td>
+									<td>77</td>
+								</tr>
+								<tr>
+									<td>\(J_n\)</td>
+									<td>tres familias</td>
+									<td>9</td>
+								</tr>
+								<tr>
+									<td>\(J_r\)</td>
+									<td>rugosa, plana</td>
+									<td>1,5</td>
+								</tr>
+								<tr>
+									<td>\(J_a\)</td>
+									<td>paredes ligeramente alteradas</td>
+									<td>2,0</td>
+								</tr>
+								<tr>
+									<td>\(J_w\)</td>
+									<td>excavación seca o húmeda</td>
+									<td>1,0</td>
+								</tr>
+								<tr>
+									<td>SRF</td>
+									<td>\(\sigma_c/\sigma_1=90/2{,}7=33\): esfuerzos medios</td>
+									<td>1,0</td>
+								</tr>
+							</table>
+						</div>
+						<div class="txt small">
+							<p>\(Q=\dfrac{77}{9}\cdot\dfrac{1{,}5}{2{,}0}\cdot\dfrac{1{,}0}{1{,}0}=6{,}4\)</p>
+							<p>Calidad <b>media</b> (4 a 10).</p>
+							<p>Contraste con el RMR: \(9\ln Q+44=60{,}7\), coherente con el 60 obtenido.</p>
+							<p class="nota">Criterio del geólogo: \(J_r\) y \(J_a\) se toman de la familia más débil, no
+								de la más rugosa.</p>
+						</div>
+					</div>
 				</section>
 				<section>
 					<h3>EJEMPLO RESUELTO (5/8): soporte según Q</h3>
-					<div class="cols2"><div class="txt small">
-						<p><b>ESR.</b> Túnel vial mayor: categoría D, \(ESR=1{,}0\).</p>
-						<p><b>Dimensión equivalente.</b> \(D_e=\dfrac{10}{1{,}0}=10\)</p>
-						<p><b>Luz máxima sin soporte.</b> \(2\,ESR\,Q^{0{,}4}=2\times1{,}0\times6{,}4^{0{,}4}=4{,}2\) m \(&lt;10\) m: hace falta soporte.</p>
-						<p><b>Longitud de pernos.</b> \(L=2+0{,}15\,\dfrac{B}{ESR}=2+0{,}15\times10=3{,}5\) m</p>
-						<p><b>Ábaco.</b> Con \(Q=6{,}4\) y \(D_e=10\) se cae en las categorías 4 y 5: pernos sistemáticos con concreto lanzado de 40 a 100 mm (con fibras si se necesita más espesor).</p>
-					</div><div class="figs"><img class="one" style="max-height:60vh;max-width:100%" src="images/2B/s19_0406.webp" loading="lazy"></div></div>
+					<div class="cols2">
+						<div class="txt small">
+							<p><b>ESR.</b> Túnel vial mayor: categoría D, \(ESR=1{,}0\).</p>
+							<p><b>Dimensión equivalente.</b> \(D_e=\dfrac{10}{1{,}0}=10\)</p>
+							<p><b>Luz máxima sin soporte.</b>
+								\(2\,ESR\,Q^{0{,}4}=2\times1{,}0\times6{,}4^{0{,}4}=4{,}2\) m \(&lt;10\) m: hace falta
+								soporte.</p>
+							<p><b>Longitud de pernos.</b> \(L=2+0{,}15\,\dfrac{B}{ESR}=2+0{,}15\times10=3{,}5\) m</p>
+							<p><b>Ábaco.</b> Con \(Q=6{,}4\) y \(D_e=10\) se cae en las categorías 4 y 5: pernos
+								sistemáticos con concreto lanzado de 40 a 100 mm (con fibras si se necesita más
+								espesor).</p>
+						</div>
+						<div class="figs"><img class="one" style="max-height:60vh;max-width:100%"
+								src="images/2B/s19_0406.webp" loading="lazy"></div>
+					</div>
 				</section>
 				<section>
 					<h3>EJEMPLO RESUELTO (6/8): GSI</h3>
 					<div class="txt small">
-						<p><b>Paso 1. Lectura del ábaco.</b> Estructura: macizo en bloques, con tres familias y bloques bien trabados. Superficies: buenas (rugosas, moderadamente meteorizadas, con relleno duro). El ábaco da \(GSI\approx55\) a 63.</p>
-						<p><b>Paso 2. Cuantificación.</b> \(GSI=1{,}5\,J_{Cond89}+\dfrac{RQD}{2}=1{,}5\times16+\dfrac{77}{2}=62{,}5\). Con el RMR: \(GSI\approx RMR_{89}-5=55\).</p>
+						<p><b>Paso 1. Lectura del ábaco.</b> Estructura: macizo en bloques, con tres familias y bloques
+							bien trabados. Superficies: buenas (rugosas, moderadamente meteorizadas, con relleno duro).
+							El ábaco da \(GSI\approx55\) a 63.</p>
+						<p><b>Paso 2. Cuantificación.</b>
+							\(GSI=1{,}5\,J_{Cond89}+\dfrac{RQD}{2}=1{,}5\times16+\dfrac{77}{2}=62{,}5\). Con el RMR:
+							\(GSI\approx RMR_{89}-5=55\).</p>
 						<p><b>Paso 3. Valor adoptado.</b> \(GSI=58\) (rango 55 a 63).</p>
-						<p><b>Paso 4. Parámetros de Hoek y Brown</b> (\(m_i=32\) para granodiorita, \(D=0\)): \(m_b=32\,e^{(58-100)/28}=7{,}1\); \(s=e^{(58-100)/9}=0{,}0094\); \(a\approx0{,}50\).</p>
+						<p><b>Paso 4. Parámetros de Hoek y Brown</b> (\(m_i=32\) para granodiorita, \(D=0\)):
+							\(m_b=32\,e^{(58-100)/28}=7{,}1\); \(s=e^{(58-100)/9}=0{,}0094\); \(a\approx0{,}50\).</p>
 					</div>
 				</section>
 				<section>
 					<h3>EJEMPLO RESUELTO (7/8): comparación de los cuatro sistemas</h3>
 					<table class="tabla small">
-						<tr><th>Sistema</th><th>Resultado</th><th>Clase</th><th>Uso principal</th></tr>
-						<tr><td>RQD</td><td>77 %</td><td>Buena</td><td>Fracturación a partir de testigos</td></tr>
-						<tr><td>RMR</td><td>60</td><td>III, regular</td><td>Soporte y parámetros de resistencia</td></tr>
-						<tr><td>Q</td><td>6,4</td><td>Media</td><td>Soporte con ábaco (pernos y concreto lanzado)</td></tr>
-						<tr><td>GSI</td><td>58</td><td>Regular a buena</td><td>Parámetros de Hoek y Brown</td></tr>
+						<tr>
+							<th>Sistema</th>
+							<th>Resultado</th>
+							<th>Clase</th>
+							<th>Uso principal</th>
+						</tr>
+						<tr>
+							<td>RQD</td>
+							<td>77 %</td>
+							<td>Buena</td>
+							<td>Fracturación a partir de testigos</td>
+						</tr>
+						<tr>
+							<td>RMR</td>
+							<td>60</td>
+							<td>III, regular</td>
+							<td>Soporte y parámetros de resistencia</td>
+						</tr>
+						<tr>
+							<td>Q</td>
+							<td>6,4</td>
+							<td>Media</td>
+							<td>Soporte con ábaco (pernos y concreto lanzado)</td>
+						</tr>
+						<tr>
+							<td>GSI</td>
+							<td>58</td>
+							<td>Regular a buena</td>
+							<td>Parámetros de Hoek y Brown</td>
+						</tr>
 					</table>
-					<div class="txt small"><p>Los cuatro valores son coherentes entre sí: \(RMR\approx9\ln Q+44\) y \(GSI\approx RMR-5\) se cumplen dentro de la incertidumbre de la observación.</p></div>
+					<div class="txt small">
+						<p>Los cuatro valores son coherentes entre sí: \(RMR\approx9\ln Q+44\) y \(GSI\approx RMR-5\) se
+							cumplen dentro de la incertidumbre de la observación.</p>
+					</div>
 				</section>
 				<section>
 					<h3>EJEMPLO RESUELTO (8/8): criterio del geólogo</h3>
 					<div class="txt small">
-						<p><b>Unidades.</b> Cada clasificación se aplica a una unidad homogénea: el saprolito de los primeros 4 m no se clasifica con estos sistemas, y la roca más profunda, menos meteorizada, tendrá valores mayores.</p>
-						<p><b>Estructuras mayores.</b> Una falla o zona de cizalla en el túnel se califica por separado, con su propio Q y su propio soporte: un valor promedio ocultaría el problema.</p>
-						<p><b>Agua.</b> El RMR y el Q se calculan para la condición más crítica (época de lluvias), no la del día del mapeo.</p>
-						<p><b>Orientación.</b> El RMR la incluye en A6; el Q y el GSI no. Hay que revisar con proyección estereográfica si las familias forman cuñas en la clave del portal.</p>
-						<p><b>Verificación.</b> Si los sistemas dan resultados muy distintos entre sí, la observación de alguno es errónea: se vuelve al afloramiento.</p>
+						<p><b>Unidades.</b> Cada clasificación se aplica a una unidad homogénea: el saprolito de los
+							primeros 4 m no se clasifica con estos sistemas, y la roca más profunda, menos meteorizada,
+							tendrá valores mayores.</p>
+						<p><b>Estructuras mayores.</b> Una falla o zona de cizalla en el túnel se califica por separado,
+							con su propio Q y su propio soporte: un valor promedio ocultaría el problema.</p>
+						<p><b>Agua.</b> El RMR y el Q se calculan para la condición más crítica (época de lluvias), no
+							la del día del mapeo.</p>
+						<p><b>Orientación.</b> El RMR la incluye en A6; el Q y el GSI no. Hay que revisar con proyección
+							estereográfica si las familias forman cuñas en la clave del portal.</p>
+						<p><b>Verificación.</b> Si los sistemas dan resultados muy distintos entre sí, la observación de
+							alguno es errónea: se vuelve al afloramiento.</p>
 					</div>
 				</section>
 			</section>
@@ -2259,10 +2494,14 @@
 				</section>
 				<section data-src="3B:6">
 					<h3>CARGA HIDRÁULICA, PÉRDIDA DE ENERGÍA Y GRADIENTE</h3>
-					<div class="figs"><img class="one" style="max-height:58vh;max-width:98%" src="images/3B/carga_gradiente.webp" loading="lazy"></div>
-					<p style="font-size:0.6em;margin:0.2em 0">La pérdida de carga \(\Delta h = h_A-h_B\) es la energía que el agua pierde por fricción en el suelo. El <strong>gradiente hidráulico</strong> es esa pérdida por unidad de longitud recorrida:
+					<div class="figs"><img class="one" style="max-height:58vh;max-width:80%"
+							src="images/3B/carga_gradiente.webp" loading="lazy"></div>
+					<p style="font-size:0.6em;margin:0.2em 0">La pérdida de carga \(\Delta h = h_A-h_B\) es la energía
+						que el agua pierde por fricción en el suelo. El <strong>gradiente hidráulico</strong> es esa
+						pérdida por unidad de longitud recorrida:
 						\(\;i=\Delta h / L\;\); el <strong>gradiente de presión</strong> es \(\gamma_w\, i\).</p>
-					<p class="nota">El agua fluye hacia la menor carga total, no necesariamente hacia la menor presión.</p>
+					<p class="nota">El agua fluye hacia la menor carga total, no necesariamente hacia la menor presión.
+					</p>
 				</section>
 				<section data-src="3B:7">
 					<h3>FLUJO LAMINAR Y TURBULENTO</h3>
@@ -2306,31 +2545,6 @@
 						<li>Válida para flujo laminar en medio poroso, homogéneo, isotrópico y saturado</li>
 					</ul>
 
-				</section>
-				<section data-src="3B:11">
-					<h3>CONDUCTIVIDAD HIDRÁULICA (k)</h3>
-					<div class="cols2">
-						<div class="txt">
-							<ul>
-								<li>El valor de K está influenciado por:</li>
-								<li>La relación de vacíos</li>
-								<li>El tamaño y forma de los poros</li>
-								<li>El espacio de los poros interconectados</li>
-								<li>La distribución de tamaños de partículas</li>
-								<li>La homogeneidad de la masa de suelo</li>
-								<li>Grado de humedad</li>
-								<li>Composición de las partículas para suelos finos</li>
-								<li>Taylor (1948)</li>
-								<li>Muskat (1937)</li>
-							</ul>
-						</div>
-						<div>
-							<div class="figs"><img class="many" style="max-height:40vh;max-width:46%"
-									src="images/3B/s11_0444.webp" loading="lazy"><img class="many"
-									style="max-height:40vh;max-width:46%" src="images/3B/s11_0445.webp" loading="lazy">
-							</div>
-						</div>
-					</div>
 				</section>
 				<section data-src="3B:12">
 					<h3>CONDUCTIVIDAD HIDRÁULICA (k)</h3>
@@ -2390,9 +2604,21 @@
 							style="max-height:40vh;max-width:46%" src="images/3B/s18_0453.webp" loading="lazy"></div>
 				</section>
 				<section data-src="3B:19">
-					<h3>EJEMPLO 1</h3>
-					<div class="figs"><img class="one" style="max-height:58vh;max-width:92%"
-							src="images/3B/s19_0454.webp" loading="lazy"></div>
+					<h3>EJEMPLO 1: permeámetro de carga constante</h3>
+					<div class="cols2">
+						<div>
+							<div class="figs"><img class="one" style="max-height:34vh;max-width:98%" src="images/3B/permeametro_ejemplo1.webp" loading="lazy"></div>
+							<p style="font-size:0.5em;margin:0.3em 0">Muestra de arena de \(L=25\) cm y \(A=30\) cm². Con una carga \(h=40\) cm se recogen \(200\) cm³ en \(t=116\) s. Relación de vacíos \(e=0{,}506\). Calcule el gradiente, el caudal, la velocidad de descarga (Darcy), \(k\) y la velocidad de filtración.</p>
+						</div>
+						<div class="txt" style="font-size:0.52em">
+							<p>Gradiente hidráulico: \(i=\dfrac{h}{L}=\dfrac{40}{25}=1{,}6\)</p>
+							<p>Caudal: \(Q=\dfrac{V}{t}=\dfrac{200}{116}=1{,}72\ \text{cm}^3/\text{s}\)</p>
+							<p>Velocidad de descarga (Darcy): \(v=\dfrac{Q}{A}=\dfrac{1{,}72}{30}=0{,}0575\ \text{cm/s}\)</p>
+							<p>Conductividad hidráulica: \(k=\dfrac{v}{i}=\dfrac{0{,}0575}{1{,}6}=0{,}036\ \text{cm/s}=3{,}6\times10^{-4}\ \text{m/s}\)</p>
+							<p>Velocidad de filtración: \(n=\dfrac{e}{1+e}=0{,}336\), \(\;v_s=\dfrac{v}{n}=0{,}171\ \text{cm/s}\)</p>
+							<p class="nota">Valor típico de una arena limpia (\(k\sim10^{-2}\) a \(10^{-4}\) m/s).</p>
+						</div>
+					</div>
 				</section>
 				<section data-src="3C:4">
 
@@ -3080,14 +3306,36 @@
 				</section>
 				<section data-src="5:25b">
 					<h3>ESFUERZOS EFECTIVOS EN LA FRANJA CAPILAR</h3>
-					<div class="figs"><img class="one" style="max-height:50vh;max-width:98%" src="images/3A/capilar_esfuerzos.webp" loading="lazy"></div>
+					<div class="figs"><img class="one" style="max-height:50vh;max-width:98%"
+							src="images/3A/capilar_esfuerzos.webp" loading="lazy"></div>
 					<table class="tabla small">
-						<tr><th>Nivel</th><th>Esfuerzo total \(\sigma\)</th><th>Presión de poros \(u\)</th><th>Esfuerzo efectivo \(\sigma'=\sigma-u\)</th></tr>
-						<tr><td>A una profundidad \(h&lt;h_c\)</td><td>\(h\,\gamma_{sat}\)</td><td>\(-(h_c-h)\,\gamma_w\)</td><td>\(h\,\gamma'+h_c\,\gamma_w\)</td></tr>
-						<tr><td>Nivel freático (Q)</td><td>\(h_c\,\gamma_{sat}\)</td><td>\(0\)</td><td>\(h_c\,\gamma_{sat}\)</td></tr>
-						<tr><td>Nivel P, bajo el nivel freático</td><td>\((h_c+h_s)\,\gamma_{sat}\)</td><td>\(h_s\,\gamma_w\)</td><td>\(h_c\,\gamma_{sat}+h_s\,\gamma'\)</td></tr>
+						<tr>
+							<th>Nivel</th>
+							<th>Esfuerzo total \(\sigma\)</th>
+							<th>Presión de poros \(u\)</th>
+							<th>Esfuerzo efectivo \(\sigma'=\sigma-u\)</th>
+						</tr>
+						<tr>
+							<td>A una profundidad \(h&lt;h_c\)</td>
+							<td>\(h\,\gamma_{sat}\)</td>
+							<td>\(-(h_c-h)\,\gamma_w\)</td>
+							<td>\(h\,\gamma'+h_c\,\gamma_w\)</td>
+						</tr>
+						<tr>
+							<td>Nivel freático (Q)</td>
+							<td>\(h_c\,\gamma_{sat}\)</td>
+							<td>\(0\)</td>
+							<td>\(h_c\,\gamma_{sat}\)</td>
+						</tr>
+						<tr>
+							<td>Nivel P, bajo el nivel freático</td>
+							<td>\((h_c+h_s)\,\gamma_{sat}\)</td>
+							<td>\(h_s\,\gamma_w\)</td>
+							<td>\(h_c\,\gamma_{sat}+h_s\,\gamma'\)</td>
+						</tr>
 					</table>
-					<p class="nota">Sobre el nivel freático la presión de poros es negativa (succión), de modo que el esfuerzo efectivo aumenta. Adaptado de Venka (2006).</p>
+					<p class="nota">Sobre el nivel freático la presión de poros es negativa (succión), de modo que el
+						esfuerzo efectivo aumenta. Adaptado de Venka (2006).</p>
 				</section>
 				<section data-src="5:26">
 
