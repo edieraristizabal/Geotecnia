@@ -100,6 +100,29 @@
 			border-bottom: 1px solid #bbb;
 		}
 
+		.reveal table.tabla.nsr td,
+		.reveal table.tabla.nsr th {
+			padding: 2px 8px;
+			font-size: 15px;
+			line-height: 1.25;
+		}
+
+		.reveal table.tabla tr.clave td {
+			background: #fff2c2;
+			color: #1f3b57;
+			font-weight: bold;
+		}
+
+		.reveal table.tabla tr.clave td:first-child {
+			background: #1f3b57;
+			color: #fff;
+			text-align: center;
+		}
+
+		.reveal table.tabla tr.otro td {
+			color: #777;
+		}
+
 		.reveal section p,
 		.reveal section li {
 			text-align: left;
@@ -542,30 +565,23 @@
 							preparar esta clase sigue en vigencia la NSR-10.</p>
 					</div>
 				</section>
-				<section>
+								<section>
 					<h3>Estructura de la NSR-10 para el geólogo</h3>
-					<table class="tabla">
-						<tr>
-							<th>Título</th>
-							<th>Contenido</th>
-							<th>Qué le pide al estudio geotécnico</th>
-						</tr>
-						<tr>
-							<td>A</td>
-							<td>Requisitos generales de diseño sismo resistente</td>
-							<td>Tipo de perfil de suelo, efectos locales, parámetros del espectro</td>
-						</tr>
-						<tr>
-							<td>H</td>
-							<td>Estudios geotécnicos</td>
-							<td>Exploración, ensayos, análisis y recomendaciones de diseño y construcción</td>
-						</tr>
-						<tr>
-							<td>E</td>
-							<td>Casas de uno y dos pisos</td>
-							<td>Investigación mínima y casos que exigen el Título H</td>
-						</tr>
+					<table class="tabla nsr">
+						<tr><th>Título</th><th>Contenido</th><th>Qué le interesa al geólogo</th></tr>
+						<tr class="clave"><td>A</td><td>Requisitos generales de diseño y construcción sismo resistente</td><td>Amenaza sísmica, tipo de perfil de suelo, Fa y Fv, espectro de diseño</td></tr>
+						<tr class="clave"><td>B</td><td>Cargas</td><td>Empuje del suelo y presión hidrostática (B.4)</td></tr>
+						<tr class="otro"><td>C</td><td>Concreto estructural</td><td>Diseño estructural</td></tr>
+						<tr class="otro"><td>D</td><td>Mampostería estructural</td><td>Diseño estructural</td></tr>
+						<tr class="clave"><td>E</td><td>Casas de uno y dos pisos</td><td>Investigación mínima del suelo y casos que exigen el Título H</td></tr>
+						<tr class="otro"><td>F</td><td>Estructuras metálicas</td><td>Diseño estructural</td></tr>
+						<tr class="otro"><td>G</td><td>Estructuras de madera y de guadua</td><td>Diseño estructural</td></tr>
+						<tr class="clave"><td>H</td><td>Estudios geotécnicos</td><td>Exploración, ensayos, análisis, cimentaciones, taludes, licuación y recomendaciones</td></tr>
+						<tr class="otro"><td>I</td><td>Supervisión técnica</td><td>Control de la construcción</td></tr>
+						<tr class="otro"><td>J</td><td>Protección contra incendios en edificaciones</td><td>Sin relación directa</td></tr>
+						<tr class="otro"><td>K</td><td>Requisitos complementarios</td><td>Sin relación directa</td></tr>
 					</table>
+					<p class="nota" style="font-size:0.6em">En color, los títulos que usa el geólogo en un estudio geotécnico; el H es el central.</p>
 				</section>
 				<section>
 					<h3>Título A: amenaza sísmica</h3>

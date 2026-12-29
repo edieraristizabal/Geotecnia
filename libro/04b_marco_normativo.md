@@ -11,7 +11,7 @@
 - Distinguir qué parte del estudio geotécnico corresponde al geólogo y qué parte exige la firma de un ingeniero civil.
 :::
 
-Este capítulo cierra la Parte I. Los capítulos anteriores describen los materiales (suelos, rocas, agua); los siguientes los someten a esfuerzos y a obras. Entre una cosa y la otra hay un paso que en Colombia no es opcional: lo que el geólogo cartografía y mide termina en un informe que debe cumplir una norma, y esa norma define cuánto hay que explorar, qué se debe ensayar, con qué factores de seguridad se verifica y quién puede firmar. Conocerla permite planear la exploración con criterio y entender por qué un estudio se pide como se pide.
+Este capítulo sigue a la introducción de la Parte I y antes de los materiales (suelos, rocas, agua), que a su vez preceden a los capítulos que los someten a esfuerzos y a obras. Entre el material y la obra hay un paso que en Colombia no es opcional: lo que el geólogo cartografía y mide termina en un informe que debe cumplir una norma, y esa norma define cuánto hay que explorar, qué se debe ensayar, con qué factores de seguridad se verifica y quién puede firmar. Conocerla permite planear la exploración con criterio y entender por qué un estudio se pide como se pide.
 
 ## Jerarquía legal
 
@@ -24,11 +24,23 @@ El reglamento vigente es la **NSR-10**, adoptada por el **Decreto 926 de 2010** 
 La NSR-10 lleva más de quince años vigente y la Comisión Asesora Permanente adelanta su actualización, en bloque y luego título por título, con mesas técnicas {cite:p}`minvivienda_actualizacion_nsr`. Al momento de escribir este capítulo no encontré un decreto que reemplace el Título H, así que todo lo que sigue se refiere al texto vigente. Antes de usar una cifra en un trámite o en un informe real, hay que verificar en el sitio del Ministerio de Vivienda que no haya entrado en vigencia una versión nueva.
 :::
 
-La NSR-10 se organiza en títulos. Para un geólogo importan tres:
+La NSR-10 se organiza en once títulos, de la A a la K. Cuatro de ellos tocan el trabajo del geólogo, y el Título H es el central:
 
-- **Título A**, requisitos generales de diseño y construcción sismo resistente: define la amenaza sísmica, los efectos locales del suelo y el espectro de diseño.
-- **Título H**, estudios geotécnicos: es el reglamento de la geotecnia de edificaciones.
-- **Título E**, casas de uno y dos pisos: establece qué se exige a la vivienda pequeña, con una investigación mínima del suelo y las condiciones en que ese mínimo no basta.
+| Título | Contenido | Qué le interesa al geólogo |
+|---|---|---|
+| **A** | **Requisitos generales de diseño y construcción sismo resistente** | **Amenaza sísmica, tipo de perfil de suelo, Fa y Fv, espectro de diseño** |
+| **B** | **Cargas** | **Empuje del suelo y presión hidrostática (B.4)** |
+| C | Concreto estructural | Diseño estructural |
+| D | Mampostería estructural | Diseño estructural |
+| **E** | **Casas de uno y dos pisos** | **Investigación mínima del suelo y casos que exigen el Título H** |
+| F | Estructuras metálicas | Diseño estructural |
+| G | Estructuras de madera y de guadua | Diseño estructural |
+| **H** | **Estudios geotécnicos** | **Exploración, ensayos, análisis, cimentaciones, taludes, licuación y recomendaciones** |
+| I | Supervisión técnica | Control de la construcción |
+| J | Requisitos de protección contra incendios en edificaciones | Sin relación directa |
+| K | Requisitos complementarios | Sin relación directa |
+
+El **Título A** define la amenaza sísmica, los efectos locales del suelo y el espectro de diseño. El **Título B** da las cargas que el estudio geotécnico debe conocer para los muros de contención, en particular el empuje del suelo y la presión hidrostática. El **Título E** establece qué se exige a la vivienda pequeña, con una investigación mínima del suelo y las condiciones en que ese mínimo no basta. Y el **Título H** es el reglamento de la geotecnia de edificaciones. Los demás títulos corresponden al diseño estructural y a otros requisitos, y el geólogo solo los consulta cuando el estudio geotécnico interactúa con ellos.
 
 El reglamento exige además que los estudios geotécnicos de cimentaciones de edificaciones sean dirigidos y avalados por ingenieros civiles titulados, con matrícula del COPNIA y tarjeta profesional vigente, con más de cinco años de experiencia en diseño geotécnico de cimentaciones o con estudios de posgrado en geotecnia (H.1.1.2.1). Esto no excluye al geólogo del equipo, y el Título H lo reconoce explícitamente en laderas: el análisis de estabilidad lo hace el ingeniero geotecnista con la asesoría de un geólogo o ingeniero geólogo (H.5.2.1). Pero el informe lo firma el ingeniero civil, y el cumplimiento de la norma no lo exime de hacer todas las investigaciones necesarias para identificar las amenazas geotécnicas del sitio (H.1.1.2.2).
 
