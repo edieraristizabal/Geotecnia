@@ -68,7 +68,7 @@ Fuera del repo, en la carpeta del curso (`C:\Users\edier\Documents\CATEDRA\GEOTE
 | # | Tema | Diapositivas (pptx de CLASES) | Capítulo del libro |
 |---|---|---|---|
 | 1 | Introducción | 0_INTRODUCCION | 01_introduccion |
-| 1b | Marco normativo colombiano | NSR-10 | 04b_marco_normativo (cierra la Parte I) |
+| 1b | Marco normativo colombiano | NSR-10 | 04b_marco_normativo (segundo capítulo de la Parte I, tras la introducción) |
 | 2 | Mecánica de suelos | 1A, 1B | 02_suelos |
 | 3 | Mecánica de rocas | 2A, 2B | 03_rocas |
 | 4 | Agua en suelo y macizo | 3A, 3B, 3C | 04_agua |
@@ -125,6 +125,10 @@ El Action compila con `--warningiserror` y, si hay advertencias, vuelve a compil
 
 Cada cambio al repositorio se anota aquí, el más reciente primero, con el formato `- **AAAA-MM-DD**: qué se cambió y por qué (archivos principales).` Esta sección es la memoria del curso entre sesiones: leerla antes de empezar a trabajar.
 
+- **2026-12-29**: Libro: el capítulo `04b_marco_normativo` pasa de cerrar la Parte I a ir justo después de `01_introduccion` en `libro/_toc.yml` (el archivo conserva el nombre `04b`); se ajustó la descripción de la Parte I en `libro/intro.md`.
+- **2026-12-29**: Libro, capítulo de suelos (`libro/02_suelos.md`, sección "La catena"): la figura `s12_0327.webp` (esquema hidrológico) se reemplazó por una figura propia (matplotlib, `libro/images/1B/catena_perfiles.webp`) con cuatro perfiles de suelo según la posición en la ladera (divisoria, ladera media, pie, fondo de valle), con nivel freático; el texto remite a `fig-catena`. La diapositiva `1B:12` conserva la figura anterior.
+- **2026-12-28**: Diapositiva "Estado de esfuerzos en una masa de suelo" (`4:8`, `html/Geotecnia.html`): se agregó una figura propia (matplotlib, `html/images/4/s08_0600.webp`) con la sección de un terraplén largo, el elemento de suelo (σx, σz, τxz) y la condición ε_y ≈ 0 de deformación plana; texto a la izquierda y figura a la derecha (`cols2`). Wikimedia no respondió a la búsqueda, por eso no se usó figura externa; pendiente anclarla en el tablero de Pinterest si se desea.
+- **2026-12-28**: Diapositiva "Lluvia vs meteorización" (`1A:6`): la figura de Peltier (`html/images/1A/s06_0292.webp`) venía girada 90° a la derecha; se rotó el archivo 90° a la izquierda para que el texto se lea en horizontal.
 - **2026-12-28**: Presentación: las 20 tablas (`table.tabla`) cierran ahora con una línea horizontal en la última fila; el tema de Reveal quitaba el borde inferior de la última fila (`tr:last-child`) y se agregó una regla de CSS en `html/Geotecnia.html` que lo restituye.
 - **2026-12-28**: Presentación: las portadas de tema (14 temas más el bloque de marco normativo) pasan de fondo azul oscuro a fondo blanco; se quitaron los colores en línea blancos de su título, subtítulo y enlace para que se lean con los estilos por defecto (título en azul `#1f3b57`).
 - **2026-12-28**: Presentación: nuevo bloque horizontal "Marco normativo colombiano" (17 diapositivas, sin número) entre el tema 1 y el tema 2 en `html/Geotecnia.html`, con el contenido del capítulo `04b` (jerarquía legal, Títulos A, H y E, gestión del riesgo, INVIAS y fuentes con enlaces). La antigua diapositiva `NSR10:3` (Título H) se retiró del tema 1 y su contenido se reorganizó en el bloque nuevo. La lista "Contenido" indica que el tema 1 incluye el marco normativo. Revisado con capturas en Chrome.

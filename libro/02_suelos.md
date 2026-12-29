@@ -90,13 +90,13 @@ La zona de transición (grados IV y III, o IIA) es la más problemática: combin
 
 ### La catena
 
-La catena describe la variación lateral de los suelos a lo largo de una ladera, desde la divisoria hasta el fondo del valle, como resultado de la posición topográfica, el drenaje y el transporte de materiales. En la parte alta, bien drenada, predominan los suelos residuales delgados; en la ladera media actúan la erosión y los movimientos en masa; y en la base se acumulan los coluviones y los aluviones, con drenaje deficiente. La catena recuerda que el perfil de suelo no es una propiedad de un punto sino de un paisaje, y que su espesor y composición cambian sistemáticamente con la geomorfología.
+La catena describe la variación lateral de los suelos a lo largo de una ladera, desde la divisoria hasta el fondo del valle, como resultado de la posición topográfica, el drenaje y el transporte de materiales. En la parte alta, bien drenada, predominan los suelos residuales delgados; en la ladera media actúan la erosión y los movimientos en masa; y en la base se acumulan los coluviones y los aluviones, con drenaje deficiente ({numref}`fig-catena`). La catena recuerda que el perfil de suelo no es una propiedad de un punto sino de un paisaje, y que su espesor y composición cambian sistemáticamente con la geomorfología.
 
-```{figure} images/1B/s12_0327.webp
+```{figure} images/1B/catena_perfiles.webp
 :width: 75%
 :name: fig-catena
 
-Ladera con suelo sobre roca: flujos de agua y variación del perfil a lo largo de la pendiente (catena).
+Catena: perfiles de suelo en cuatro posiciones de una ladera (A divisoria, B ladera media, C pie de ladera, D fondo de valle). El suelo residual y el saprolito son delgados arriba, el coluvión se acumula al pie, el aluvión llena el fondo del valle y el nivel freático se acerca a la superficie hacia abajo.
 ```
 
 ## Los minerales de arcilla

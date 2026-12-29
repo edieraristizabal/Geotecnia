@@ -7,10 +7,10 @@ parts:
 - caption: "Parte I: Los materiales geológicos"
   chapters:
     - file: 01_introduccion
+    - file: 04b_marco_normativo
     - file: 02_suelos
     - file: 03_rocas
     - file: 04_agua
-    - file: 04b_marco_normativo
 - caption: "Parte II: Esfuerzos y deformaciones"
   chapters:
     - file: 05_esfuerzos
