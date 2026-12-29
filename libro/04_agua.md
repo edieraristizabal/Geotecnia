@@ -202,12 +202,29 @@ $$
 
 donde $H$ es la pérdida total de carga, $N_f$ el número de canales de flujo y $N_d$ el número de caídas equipotenciales. La red de flujo permite calcular además la presión de poros en cualquier punto y los gradientes de salida, que son críticos para la erosión interna.
 
-```{figure} images/3C/s05_0458.webp
+```{figure} images/3C/s06_0459.webp
 :width: 65%
 :name: fig-red-flujo
 
-Red de flujo bajo una estructura: líneas de flujo y líneas equipotenciales.
+Red de flujo completa en torno a una tablestaca hincada en un suelo isótropo ($k_x=k_z=k$), con $N_f=4$ canales de flujo y $N_d=6$ caídas equipotenciales. Las líneas continuas son las de flujo y las discontinuas las equipotenciales; ambas familias se cortan en ángulo recto. Adaptado de Das.
 ```
+
+### La carga total con y sin flujo: el caso de una tablestaca
+
+La {numref}`fig-tablestaca` compara tres situaciones con piezómetros cuyas puntas están a la misma profundidad. En todas, la lectura de cada piezómetro es la carga total $h=z+u/\gamma_w$ medida desde el plano de referencia, y la presión de poros se obtiene como $u=\gamma_w\,(h-z)$.
+
+```{figure} images/3C/tablestaca_con_sin_flujo.webp
+:width: 100%
+:name: fig-tablestaca
+
+Carga total en los piezómetros de una excavación con tablestaca. Izquierda: tablestaca hasta el estrato impermeable, sin flujo. Centro: tablestaca que no llega al estrato, con flujo por debajo de su punta. Derecha: con flujo, con las puntas de P1 y P2 sobre una misma línea equipotencial.
+```
+
+**Sin flujo.** Si la tablestaca llega hasta el estrato impermeable, el agua de cada lado queda aislada de la del otro y permanece en reposo. La carga total es constante en cada lado e igual al nivel libre: P1 y P2 marcan 8,0 m y P3 marca 6,8 m, y la presión de poros es hidrostática ($u/\gamma_w=8{,}0-3=5{,}0$ m en P1 y P2). Hay un salto de carga de 1,2 m a través de la tablestaca, pero no hay flujo, porque no existe un camino por el cual el agua pueda pasar.
+
+**Con flujo.** Si la tablestaca no llega al estrato impermeable, el agua pasa por debajo de su punta y pierde carga a lo largo del recorrido. Los piezómetros ya no marcan el nivel libre de su lado: P2, cerca de la punta, marca 7,45 m, menos que el nivel de aguas arriba porque ya ha perdido parte de la carga, y P3 marca 7,0 m, más que el nivel de aguas abajo porque al agua todavía le falta perder carga para salir. La presión de poros deja de ser hidrostática y por eso no puede calcularse multiplicando $\gamma_w$ por la profundidad bajo el nivel libre: hay que obtener la carga en el punto, con la red de flujo (cada caída equipotencial disipa $H/N_d$), y restarle la elevación.
+
+**Misma línea equipotencial.** Una línea equipotencial une puntos de igual carga total, no de igual presión ni de igual profundidad. En el panel derecho las puntas de P1 y P2 están sobre la misma equipotencial, a elevaciones y presiones distintas ($z=1{,}2$ m y $u/\gamma_w=6{,}4$ m en P1; $z=2{,}4$ m y $u/\gamma_w=5{,}2$ m en P2), pero la suma es la misma, 7,6 m, y el agua sube hasta el mismo nivel en los dos tubos. La forma de la línea sigue de las condiciones de frontera. El terreno bajo el agua es él mismo una equipotencial (8,0 y 6,8 m). Las equipotenciales interiores nacen en el estrato impermeable y terminan en la cara de la tablestaca (las de aguas arriba si su carga es mayor que la semisuma de los niveles, 7,4 m, y las de aguas abajo si es menor), y llegan a ambas en ángulo recto, porque ni el estrato ni la tablestaca dejan pasar el agua y las líneas de flujo corren paralelas a ellos. La equipotencial de 7,4 m pasa por la punta de la tablestaca. Las líneas de flujo cortan a todas las equipotenciales en ángulo recto y van de la zona de mayor a la de menor carga, es decir, de izquierda a derecha en la figura.
 
 :::{admonition} Ejemplo resuelto: caudal bajo una tablestaca
 :class: note
