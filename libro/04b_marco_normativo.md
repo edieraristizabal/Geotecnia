@@ -137,16 +137,35 @@ S_a = 2{,}5\,A_a F_a I \quad (T_0\le T\le T_C), \qquad
 S_a = \frac{1{,}2\,A_v F_v I}{T} \quad (T_C< T\le T_L)
 $$
 
-con $T_C=0{,}48\,\dfrac{A_v F_v}{A_a F_a}$, $T_0=0{,}1\,\dfrac{A_v F_v}{A_a F_a}$ y $T_L=2{,}4\,F_v$. Para periodos mayores que $T_L$, $S_a=1{,}2\,A_v F_v T_L I/T^2$. El **coeficiente de importancia** $I$ depende del grupo de uso de la edificación: 1,00 para el grupo I (ocupación normal), 1,10 para el grupo II (ocupación especial), 1,25 para el grupo III (atención a la comunidad: colegios, universidades, bomberos) y 1,50 para el grupo IV (edificaciones indispensables: hospitales con urgencias, aeropuertos, centrales de energía y telecomunicaciones).
+con $T_C=0{,}48\,\dfrac{A_v F_v}{A_a F_a}$, $T_0=0{,}1\,\dfrac{A_v F_v}{A_a F_a}$ y $T_L=2{,}4\,F_v$. Para periodos mayores que $T_L$, $S_a=1{,}2\,A_v F_v T_L I/T^2$.
+
+Los tres periodos que delimitan el espectro tienen un significado físico. $T_0$ es el periodo donde empieza la **meseta de aceleración máxima**; para $T<T_0$ el espectro crece linealmente desde $0{,}4$ de la meseta ($S_a=2{,}5A_aF_aI\,(0{,}4+0{,}6\,T/T_0)$), tramo que la norma permite usar solo en análisis dinámico para modos distintos del fundamental. $T_C$ marca la **transición** entre la zona de aceleración constante, propia de las estructuras rígidas de periodo corto, y la rama descendente, donde la aceleración cae como $1/T$. $T_L$ marca el **inicio de la zona de desplazamiento aproximadamente constante**, propia de las estructuras muy flexibles, donde el espectro cae como $1/T^2$. Como $T_C$ y $T_L$ dependen de $F_a$ y $F_v$, un suelo más blando no solo sube la ordenada del espectro: también alarga la meseta y desplaza la zona de desplazamiento constante hacia periodos mayores. El **coeficiente de importancia** $I$ depende del grupo de uso de la edificación: 1,00 para el grupo I (ocupación normal), 1,10 para el grupo II (ocupación especial), 1,25 para el grupo III (atención a la comunidad: colegios, universidades, bomberos) y 1,50 para el grupo IV (edificaciones indispensables: hospitales con urgencias, aeropuertos, centrales de energía y telecomunicaciones).
 
 ### Microzonificación y estudios de sitio
 
 Las capitales de departamento y las ciudades de más de 100 000 habitantes en zonas de amenaza intermedia y alta deben armonizar su ordenamiento territorial con un estudio de microzonificación sísmica (A.2.9). Cuando existe una microzonificación aprobada, la autoridad municipal puede expedir una reglamentación obligatoria que reemplaza los efectos locales y el espectro de los capítulos A.2.4 y A.2.6; Medellín y Bogotá, entre otras, tienen la suya. Además, el estudio sísmico particular de sitio (A.2.10) es obligatorio para los perfiles tipo F y se prevé para edificaciones cuya altura, grupo de uso o tamaño lo ameriten, o cuando los efectos de sitio tabulados no representen la situación local.
 
-:::{admonition} Ejemplo: del perfil al espectro
-:class: tip
-Una escuela de dos pisos (grupo III, $I=1{,}25$) se proyecta con $A_a=0{,}15$ y $A_v=0{,}20$, valores de Medellín en la tabla del Título A, sobre un perfil D. Interpolando entre $A_a=0{,}1$ ($F_a=1{,}6$) y $A_a=0{,}2$ ($F_a=1{,}4$) se obtiene $F_a=1{,}5$, y para $A_v=0{,}20$ la tabla da directamente $F_v=2{,}0$. La meseta del espectro vale $S_a=2{,}5(0{,}15)(1{,}5)(1{,}25)\approx0{,}70\,g$, el periodo de transición es $T_C=0{,}48\,(0{,}20\cdot2{,}0)/(0{,}15\cdot1{,}5)\approx0{,}85$ s y $T_L=2{,}4(2{,}0)=4{,}8$ s. Si el perfil fuera C en vez de D, $F_a=1{,}2$ y $F_v=1{,}6$ bajarían ambos y la meseta se reduciría a $0{,}56\,g$: la clasificación del suelo cambia las fuerzas con las que se diseña el edificio. (En Medellín rige además la microzonificación sísmica municipal, que reemplaza estos valores.)
-:::
+::::{admonition} Ejemplo resuelto: espectro de diseño de una escuela en Medellín
+:class: note
+Una escuela de dos pisos (grupo III, $I=1{,}25$) se proyecta en Medellín, con $A_a=0{,}15$ y $A_v=0{,}20$ (tabla del Título A), sobre un perfil D. Se pide construir el espectro y compararlo con el que resultaría si el perfil fuera C o E.
+
+**Coeficientes de sitio.** Para $A_a=0{,}15$, interpolando entre $A_a=0{,}1$ ($F_a=1{,}6$) y $A_a=0{,}2$ ($F_a=1{,}4$) se obtiene $F_a=1{,}5$. Para $A_v=0{,}20$ la tabla da directamente $F_v=2{,}0$.
+
+**Periodos característicos.** $A_aF_a=0{,}225$ y $A_vF_v=0{,}400$, de modo que $T_0=0{,}1\times0{,}400/0{,}225=0{,}18$ s, $T_C=0{,}48\times0{,}400/0{,}225=0{,}85$ s y $T_L=2{,}4\times2{,}0=4{,}8$ s.
+
+**Ordenadas.** La meseta vale $S_a=2{,}5\times0{,}15\times1{,}5\times1{,}25=0{,}70\,g$, entre $T_0$ y $T_C$. Para $T_C<T\le T_L$, $S_a=1{,}2\times0{,}20\times2{,}0\times1{,}25/T=0{,}60/T$; por ejemplo, para $T=1{,}0$ s, $S_a=0{,}60\,g$, y para $T=2{,}0$ s, $0{,}30\,g$. Para $T>T_L$, $S_a=0{,}60\times4{,}8/T^2=2{,}88/T^2$.
+
+**Comparación con otros perfiles.** Para un perfil C, $F_a=1{,}2$ y $F_v=1{,}6$, con meseta $0{,}56\,g$, $T_C=0{,}85$ s y $T_L=3{,}8$ s. Para un perfil E, $F_a=2{,}1$ y $F_v=3{,}2$ (interpolando en la fila E), con meseta $0{,}98\,g$, $T_C=0{,}97$ s y $T_L=7{,}7$ s. La {numref}`fig-espectro-ejemplo` muestra los tres espectros.
+
+```{figure} images/1B/espectro_ejemplo.webp
+:width: 80%
+:name: fig-espectro-ejemplo
+
+Espectro elástico de aceleraciones de diseño (5 % de amortiguamiento) para $A_a=0{,}15$, $A_v=0{,}20$ e $I=1{,}25$, en perfiles C, D y E.
+```
+
+**Lectura geológica.** El mismo edificio, con la misma amenaza sísmica y el mismo grupo de uso, se diseña con una fuerza lateral un 25 % mayor si el suelo es D en vez de C, y un 40 % mayor si es E en vez de D. El geólogo no calcula el espectro, pero sí decide el tipo de perfil: reconocer un depósito blando, medir su espesor y cartografiar su extensión cambia directamente las fuerzas con las que se dimensiona la estructura. Además, el suelo blando desplaza la meseta hacia periodos mayores, que son los de edificios más altos y flexibles, de modo que un perfil E afecta a más tipologías estructurales que un perfil C. (En Medellín rige además la microzonificación sísmica municipal, que reemplaza estos valores.)
+::::
 
 ## Título H: estudios geotécnicos
 
