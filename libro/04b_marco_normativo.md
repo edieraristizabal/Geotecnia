@@ -76,6 +76,46 @@ El perfil E también se asigna cuando hay 3 m o más de arcilla blanda, definida
 
 Este es uno de los puntos donde el criterio geológico pesa más. Asignar el perfil F o descartar un estrato de arcilla blanda depende de reconocer el depósito (una llanura de inundación, un coluvión con matriz arcillosa, un suelo volcánico alterado), y no de un número aislado de un sondeo.
 
+
+:::{admonition} Procedimiento normativo cuando el perfil tiene varios estratos
+:class: important
+Un perfil real rara vez es homogéneo, y la norma no se clasifica por el estrato más superficial ni por el más espeso, sino por un promedio de los 30 m superiores (A.2.4.2 a A.2.4.5). El procedimiento es:
+
+1. **Dividir el perfil.** Los 30 m superiores se subdividen en $n$ estratos claramente diferenciables, numerados de $i=1$ en la superficie a $i=n$ a los 30 m, con espesor $d_i$ y $\sum d_i = 30$ m. Los ensayos deben tener una muestra o un dato al menos cada 1,50 m.
+2. **Paso 1, perfil F.** Si algún estrato es susceptible a licuación, colapso, es una arcilla sensitiva o dispersiva, turba, arcilla muy plástica o hay un gran espesor de arcilla blanda a media (F1 a F4), el perfil es F y no se promedia: hace falta un estudio sísmico de sitio (A.2.10).
+3. **Paso 2, arcilla blanda.** Si el espesor acumulado de estratos con $s_u<50$ kPa, $w>40\,\%$ e $IP>20$ suma 3 m o más, el perfil es E, sin importar los promedios.
+4. **Paso 3, promedio de los 30 m.** Se calcula uno de estos criterios, en este orden de preferencia:
+   - Si hay $v_s$ medida en el sitio, esta prevalece: $\bar v_s=\dfrac{\sum d_i}{\sum d_i/v_{si}}$.
+   - Si no, el número de golpes del SPT con corrección de energía ($N_{60}$), usando todos los estratos: $\bar N=\dfrac{\sum d_i}{\sum d_i/N_i}$, con $N_i\le100$.
+   - O, de forma alternativa, por separado los estratos no cohesivos ($IP\le20$) con $\bar N_{ch}=\dfrac{d_s}{\sum_{m} d_i/N_i}$ y los cohesivos ($IP>20$) con $\bar s_u=\dfrac{d_c}{\sum_{k} d_i/s_{ui}}$, con $s_{ui}\le250$ kPa. Si los dos dan perfiles distintos se adopta el más blando.
+5. **Clasificar** con la tabla A.2.4-1 y, si los tres criterios no coinciden, regirse por el orden de prioridad anterior.
+
+El promedio es armónico, es decir, se pondera por el tiempo de viaje o el esfuerzo de penetración, de modo que un estrato delgado y blando pesa más que uno espeso y rígido. Esto es consistente con la física del problema: la onda de corte tarda más en atravesar el estrato lento.
+:::
+
+:::{admonition} Ejemplo resuelto: clasificación de un perfil estratificado
+:class: note
+Un sondeo de 30 m en la zona de piedemonte del Valle de Aburrá, con SPT cada 1,5 m y ensayo de velocidad de onda de corte, atraviesa los siguientes estratos (datos de ejemplo):
+
+| i | Estrato | $d_i$ (m) | $N_i$ | $IP$ | $s_{ui}$ (kPa) | $v_{si}$ (m/s) |
+|---|---|---|---|---|---|---|
+| 1 | Coluvión de limo arenoso | 4 | 8 | 10 | | 150 |
+| 2 | Suelo residual de anfibolita, limo arcilloso | 6 | 18 | 15 | | 220 |
+| 3 | Arcilla de plasticidad alta (llanura de inundación antigua) | 4 | 10 | 32 | 60 | 180 |
+| 4 | Saprolito, arena limosa | 8 | 35 | 8 | | 330 |
+| 5 | Saprolito grueso, roca blanda | 8 | 60 | 5 | | 520 |
+
+**Paso 1.** Ningún estrato es licuable, orgánico ni sensitivo, y el espesor de arcilla es de solo 4 m, de modo que no es F.
+
+**Paso 2.** Solo el estrato 3 es arcilloso, con $s_u=60$ kPa $>50$ kPa. Aunque el espesor (4 m) supera los 3 m, no es arcilla blanda, así que el perfil no es E por este paso.
+
+**Paso 3 con velocidad de onda de corte.** $\sum d_i/v_{si}=4/150+6/220+4/180+8/330+8/520=0{,}0267+0{,}0273+0{,}0222+0{,}0242+0{,}0154=0{,}1158$ s/m, y $\bar v_s=30/0{,}1158=259$ m/s. Como $180\le\bar v_s<360$, el perfil es **D**.
+
+**Verificación con SPT.** $\sum d_i/N_i=4/8+6/18+4/10+8/35+8/60=0{,}500+0{,}333+0{,}400+0{,}229+0{,}133=1{,}595$ y $\bar N=30/1{,}595=18{,}8$, que también cae en el rango D (entre 15 y 50). Con el criterio alternativo, los estratos no cohesivos (1, 2, 4 y 5) suman $d_s=26$ m, $\sum d_i/N_i=1{,}195$ y $\bar N_{ch}=21{,}8$ (D), y el estrato cohesivo da $\bar s_u=60$ kPa (D). Los tres criterios coinciden, y como se dispone de $v_s$ esa clasificación prevalece.
+
+**Lectura geológica.** El perfil D es coherente con el contexto: un coluvión suelto y un suelo residual de rigidez media, una intercalación de arcilla de llanura de inundación y un saprolito cada vez más denso hacia la roca. Lo que impide que el perfil sea C es que ningún estrato supera 360 m/s hasta los 22 m, y el promedio lo dominan los estratos lentos. También es un perfil sensible a un cambio del estrato 3: si esa arcilla tuviera $s_u=35$ kPa, $w=48\,\%$ e $IP=38$, con 4 m de espesor habría que clasificar el perfil como **E** por el Paso 2, sin necesidad de promediar nada. Por eso la descripción del geólogo (identificar la arcilla, medir su plasticidad y su humedad, y cartografiar su extensión) cambia la clasificación y, con ella, los coeficientes $F_a$ y $F_v$ y el espectro de diseño.
+:::
+
 ### Coeficientes de sitio y espectro
 
 El perfil de suelo amplifica el movimiento de la roca mediante dos coeficientes: $F_a$ para periodos cortos y $F_v$ para periodos intermedios (tablas A.2.4-3 y A.2.4-4), que se interpolan linealmente con $A_a$ y $A_v$.
