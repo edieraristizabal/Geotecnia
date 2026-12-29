@@ -68,15 +68,66 @@ En las laderas andinas los suelos residuales suelen estar no saturados durante b
 
 ## Flujo unidimensional y ley de Darcy
 
-### Carga hidráulica
+### Carga hidráulica y pérdida de energía
 
-Según el principio de Bernoulli, la carga total en un punto de un fluido en movimiento es la suma de la carga de elevación, la de presión y la de velocidad. En los suelos la velocidad es tan pequeña que la carga de velocidad se desprecia, y la carga total queda:
+El agua se mueve porque tiene energía, y la pierde al moverse. Si se expresa la energía por unidad de peso de agua, cada término tiene unidades de longitud y recibe el nombre de **carga**. Según el principio de Bernoulli, la carga total en un punto de un fluido en movimiento es la suma de tres términos: la carga de elevación, la de presión y la de velocidad:
+
+$$
+h = z+\frac{u}{\gamma_w}+\frac{v^2}{2g}
+$$
+
+En los suelos la velocidad es tan pequeña (del orden de $10^{-3}$ a $10^{-9}$ m/s) que la carga de velocidad es despreciable frente a las otras dos, y la carga total se reduce a la **altura piezométrica**:
 
 $$
 h = z+\frac{u}{\gamma_w}
 $$
 
-El agua fluye de los puntos de mayor carga total a los de menor carga, no necesariamente de mayor a menor presión. La pérdida de carga por unidad de longitud recorrida es el **gradiente hidráulico**, $i=\Delta h/L$.
+Aquí $z$ es la **carga de elevación**, medida desde un plano de referencia arbitrario hasta el punto, y $u/\gamma_w$ es la **carga de presión**, la altura a la que sube el agua en un piezómetro abierto instalado en ese punto. La carga total es entonces la cota del nivel del agua en el piezómetro respecto del plano de referencia ({numref}`fig-carga`). El plano de referencia puede elegirse donde convenga, porque lo único que importa para el flujo son las diferencias de carga entre puntos, no su valor absoluto.
+
+```{figure} images/3B/carga_gradiente.webp
+:width: 90%
+:name: fig-carga
+
+Carga hidráulica y gradiente en una muestra de suelo inclinada. En los puntos A y B la carga total es la suma de la elevación $z$ y de la carga de presión $u/\gamma_w$, que se lee como la altura del agua en cada piezómetro. La diferencia de niveles entre los dos piezómetros es la pérdida de carga $\Delta h$ ocurrida en la distancia $L$.
+```
+
+El agua fluye de los puntos de mayor carga total a los de menor carga, **no necesariamente de mayor a menor presión**. Dos puntos pueden tener la misma presión de poros y, sin embargo, haber flujo entre ellos si están a distinta elevación; y dos puntos a distinta presión pueden estar en equilibrio, sin flujo, si su carga total es la misma. En agua en reposo la carga es igual en todos los puntos y la presión crece linealmente con la profundidad (condición hidrostática).
+
+Al atravesar el suelo el agua roza con las partículas y pierde energía por fricción viscosa. Esa energía no desaparece: se transforma en calor, que es despreciable, y en la fuerza de arrastre que el agua ejerce sobre el esqueleto sólido. La **pérdida de carga** entre dos puntos A y B es la diferencia entre sus cargas totales:
+
+$$
+\Delta h = h_A - h_B
+$$
+
+Cuanto más corta es la distancia en la que se pierde esa carga, más intensa es la pérdida de energía por unidad de recorrido. Esa intensidad es el **gradiente hidráulico**, una cantidad adimensional:
+
+$$
+i=\frac{\Delta h}{L}
+$$
+
+donde $L$ es la distancia recorrida por el agua entre A y B, medida a lo largo de la línea de flujo. El gradiente es, por tanto, la **pérdida de energía por unidad de longitud** (o la pérdida de carga por unidad de recorrido), y es la fuerza motriz del flujo: la ley de Darcy establece que la velocidad es proporcional a $i$. Multiplicado por el peso unitario del agua se obtiene el **gradiente de presión**, $\gamma_w\,i$ (en kN/m³), que es la fuerza de filtración por unidad de volumen que actúa sobre el suelo y que se estudia más adelante.
+
+El gradiente depende de la geometría y de las condiciones de frontera, no del suelo. En una muestra de arena y en una de arcilla sometidas a la misma diferencia de carga y con la misma longitud, el gradiente es igual; lo que cambia es la velocidad, porque $k$ es distinta.
+
+:::{admonition} Ejemplo resuelto: carga total y gradiente en una muestra
+:class: tip
+
+En una muestra inclinada, con el plano de referencia en la base, el punto A está a $z_A=2{,}7$ m y el B a $z_B=1{,}9$ m. Los piezómetros indican presiones de poros $u_A=26$ kPa y $u_B=20$ kPa, y la distancia entre A y B medida a lo largo de la muestra es $L=5$ m. Determine el sentido del flujo y el gradiente.
+
+**Cargas totales.** $h_A=2{,}7+26/9{,}81=5{,}35$ m y $h_B=1{,}9+20/9{,}81=3{,}94$ m.
+
+**Sentido.** $h_A>h_B$, de modo que el agua fluye de A hacia B, que además es el sentido de la menor elevación y de la menor presión.
+
+**Gradiente.** $\Delta h=5{,}35-3{,}94=1{,}41$ m y $i=1{,}41/5=0{,}28$.
+
+Si el piezómetro de B marcara $u_B=30$ kPa, la carga en B sería $h_B=1{,}9+30/9{,}81=4{,}96$ m, todavía menor que $h_A$, y el agua seguiría yendo de A hacia B (con $\Delta h=0{,}39$ m e $i=0{,}08$) aunque la presión en B (30 kPa) fuera mayor que en A (26 kPa). El agua se mueve hacia el punto de menor carga total, no de menor presión, y por eso un manantial artesiano o una surgencia al pie de una ladera pueden drenar agua hacia zonas de presión mayor o hacia puntos más altos que el punto de partida.
+:::
+
+:::{admonition} Criterio geológico
+:class: note
+
+En una ladera la carga total se interpreta con el perfil topográfico y con la posición del nivel freático. Un piezómetro profundo en una zona de recarga (parte alta) marca una carga mayor que uno somero en la zona de descarga (pie de ladera), y el gradiente entre ambos controla si el agua tiende a salir por el talud. Cuando las capas permeables están confinadas por arcillas o por rocas poco fracturadas, la carga en el acuífero puede superar la cota del terreno y generar presiones artesianas, que reducen el esfuerzo efectivo en el pie de un talud o en el fondo de una excavación sin que el nivel freático «se vea».
+:::
 
 ### Flujo estacionario y transitorio
 
