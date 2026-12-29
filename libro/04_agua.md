@@ -245,6 +245,41 @@ $$
 
 el esfuerzo efectivo se anula y el suelo pierde toda su resistencia: es el fenómeno de **sifonamiento** o arena movediza, que se trata con más detalle en el capítulo {ref}`cap-efectivos`. Cuando los gradientes son menores que el crítico pero suficientes para arrastrar las partículas finas, se produce **erosión interna** y **tubificación** (*piping*), un mecanismo responsable de buena parte de las fallas de presas de tierra.
 
+::::{admonition} Ejemplo resuelto: fuerza de filtración al pie de una presa de tierra
+:class: tip
+
+**Contexto.** Una presa de tierra homogénea de 18 m de altura se construye sobre un aluvión arenoso de unos 3 m de espesor, que descansa sobre roca sana, en el cauce de una quebrada andina. El embalse tiene 15 m de carga sobre el pie aguas abajo, donde el terreno natural queda libre. La red de flujo dibujada para el conjunto tiene $N_d=12$ caídas equipotenciales y, en el último elemento junto al pie, la longitud de flujo es $l=2{,}5$ m. La arena tiene $G_s=2{,}65$ y $e=0{,}55$.
+
+```{figure} images/3C/filtracion_presa.webp
+:width: 100%
+:name: fig-filtracion-presa
+
+Presa de tierra sobre aluvión arenoso: sección con las dimensiones y los datos del ejemplo, y detalle del pie aguas abajo con la berma filtrante propuesta.
+```
+
+**Fuerza de filtración y factor de seguridad.** La pérdida por caída es $\Delta h=15/12=1{,}25$ m y el gradiente de salida
+
+$$
+i_s=\frac{\Delta h}{l}=\frac{1{,}25}{2{,}5}=0{,}50
+$$
+
+La fuerza de filtración por unidad de volumen es $j=i_s\,\gamma_w=0{,}50\times9{,}81=4{,}9$ kN/m³, dirigida hacia arriba. El peso unitario sumergido es $\gamma'=\gamma_w\,(G_s-1)/(1+e)=10{,}4$ kN/m³, de modo que el agua que sale al pie neutraliza cerca de la mitad del peso efectivo de la arena. El gradiente crítico es $i_{cr}=1{,}65/1{,}55=1{,}06$ y
+
+$$
+FS=\frac{i_{cr}}{i_s}=\frac{1{,}06}{0{,}50}=2{,}1
+$$
+
+**Implicaciones.** Con $FS=2{,}1$ el pie de la presa no está al borde de la ebullición ($FS=1$), pero queda por debajo de los 3 a 5 que suelen exigirse en estructuras hidráulicas, donde el gradiente se concentra en el pie y una falla local puede progresar. Una lente más suelta, una zona de menor espesor o un aumento del nivel del embalse en una creciente bastan para que el esfuerzo efectivo se anule en el pie, y a partir de ahí se inicia la erosión regresiva: el agua arrastra arena, se forman canales hacia el embalse (tubificación) y la presa puede romperse en pocas horas. Como el gradiente se concentra en el pie, el riesgo es mayor allí que en el resto de la cimentación.
+
+**Medida correctora.** Se coloca una berma filtrante de grava de 1,5 m de espesor, con $\gamma=20$ kN/m³ y granulometría que cumple las condiciones de filtro, que añade una sobrecarga $q=30$ kPa sobre la zona de salida y permite evacuar el agua sin arrastrar finos. Para el espesor de arena de 3 m, el esfuerzo efectivo resistente y el empuje del agua son
+
+$$
+FS=\frac{z\,\gamma'+q}{i_s\,z\,\gamma_w}=\frac{3\times10{,}4+30}{0{,}50\times3\times9{,}81}=\frac{61{,}2}{14{,}7}=4{,}2
+$$
+
+frente a $FS=31{,}2/14{,}7=2{,}1$ sin la berma. La berma duplica la seguridad sin modificar el flujo; las alternativas son alargar el recorrido con una pantalla impermeable (cutoff) aguas arriba, o aliviar la presión con pozos de alivio al pie.
+::::
+
 ## Diseño de filtros
 
 Los filtros son capas de material granular que permiten el paso del agua sin dejar pasar las partículas del suelo protegido. Sus funciones son abatir el nivel freático, drenar el agua, separar materiales de diferente granulometría y cortar el ascenso capilar. {cite:t}`terzaghi_soil_1996` establecieron dos condiciones. La condición de retención exige que los poros del filtro sean suficientemente pequeños para retener el suelo:
@@ -272,7 +307,14 @@ Criterios granulométricos para el diseño de filtros.
 :class: note
 El suelo de un núcleo de presa tiene $D_{15}=0{,}02$ mm y $D_{85}=0{,}30$ mm. Defina el rango admisible del $D_{15}$ del filtro.
 
-Por permeabilidad, $D_{15(F)}>4\times0{,}02=0{,}08$ mm (criterio conservador con el factor 4). Por retención, $D_{15(F)}<5\times0{,}30=1{,}5$ mm. Cualquier arena con $D_{15}$ entre 0,08 y 1,5 mm cumple ambas condiciones. Se elige un valor intermedio, por ejemplo $D_{15(F)}\approx0{,}4$ mm, y se dibuja la curva del filtro paralela a la del suelo.
+Por permeabilidad, $D_{15(F)}>4\times0{,}02=0{,}08$ mm (criterio conservador con el factor 4). Por retención, $D_{15(F)}<5\times0{,}30=1{,}5$ mm. Cualquier arena con $D_{15}$ entre 0,08 y 1,5 mm cumple ambas condiciones. Se elige un valor intermedio, por ejemplo $D_{15(F)}\approx0{,}4$ mm, y se dibuja la curva del filtro paralela a la del suelo, es decir, con la misma forma desplazada 20 veces hacia los tamaños mayores. La {numref}`fig-filtro-curvas` muestra las dos curvas y el intervalo admisible del $D_{15}$ del filtro; el filtro así dibujado deja pasar menos del 5 % por el tamiz N.º 200 (0,075 mm), como exige el criterio adicional.
+
+```{figure} images/3C/filtro_curvas_libro.webp
+:width: 80%
+:name: fig-filtro-curvas
+
+Curvas granulométricas del suelo del núcleo ($D_{15}=0{,}02$ mm, $D_{85}=0{,}30$ mm) y del filtro adoptado ($D_{15F}\approx0{,}4$ mm). La flecha inferior marca el intervalo admisible del $D_{15}$ del filtro, de 0,08 a 1,5 mm.
+```
 :::
 
 ## Lecturas recomendadas
