@@ -264,6 +264,16 @@ La secuencia práctica para un lote en el que se proyecta construir es la siguie
 
 El papel del geólogo recorre toda esa secuencia: provee la cartografía y el modelo geológico-geotécnico, reconoce los procesos y depósitos que activan los casos especiales, clasifica los macizos, planea y supervisa la exploración, y asesora el análisis de laderas. La firma del estudio, en cambio, la pone el ingeniero civil.
 
+```{figure} images/1B/flujo_uso_norma.webp
+:name: fig-flujo-norma
+:width: 100%
+:align: center
+
+Cómo se usa la norma en un proyecto y dónde pesa más el geólogo. Las cinco etapas siguen el orden práctico descrito arriba; el color y las estrellas del recuadro inferior indican la importancia del criterio geológico en cada una. Elaboración propia a partir de la Ley 400 de 1997, el Decreto 926 de 2010 (NSR-10, Títulos A y H) y el Decreto 1077 de 2015.
+```
+
+La {numref}`fig-flujo-norma` resume la secuencia. Las etapas 2, 3 y 4 son las más sensibles a la geología: el reconocimiento del sitio decide si el predio cae en un caso especial y, por tanto, qué alcance tiene el estudio; la clasificación del perfil de suelo fija $F_a$, $F_v$ y el espectro de diseño; y la ubicación de los sondeos determina si la exploración encuentra o no los estratos y los rasgos que controlan el comportamiento del terreno. Un error del geólogo en cualquiera de ellas se propaga a todo el diseño estructural y geotécnico posterior.
+
 ## Fuentes originales
 
 Los textos legales y técnicos citados en este capítulo se pueden consultar en las siguientes fuentes oficiales o de repositorios públicos de entidades del Estado. Las páginas de la Función Pública traen la advertencia de que esa entidad no se responsabiliza por la vigencia de la norma, así que conviene confirmar el texto vigente.
