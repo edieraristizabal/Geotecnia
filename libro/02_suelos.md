@@ -150,7 +150,7 @@ $$
 
 :::{admonition} Ejemplo resuelto: relaciones de fase
 :class: note
-Una muestra de arena de terraza aluvial tiene un peso unitario húmedo $\gamma=18{,}0$ kN/m³, una humedad $w=12\,\%$ y una gravedad específica $G_s=2{,}65$. En laboratorio se determinaron $e_{max}=0{,}85$ y $e_{min}=0{,}45$. Calcule $\gamma_d$, $e$, $n$, $S$ y $D_r$.
+Una muestra de arena de una terraza aluvial de un río andino, tomada en un apique a 2 m de profundidad y por encima del nivel freático, tiene un peso unitario húmedo $\gamma=18{,}0$ kN/m³, una humedad $w=12\,\%$ y una gravedad específica $G_s=2{,}65$. En laboratorio se determinaron $e_{max}=0{,}85$ y $e_{min}=0{,}45$. Calcule $\gamma_d$, $e$, $n$, $S$ y $D_r$.
 
 **Peso unitario seco:** $\gamma_d=\gamma/(1+w)=18{,}0/1{,}12=16{,}07$ kN/m³.
 
@@ -161,6 +161,32 @@ Una muestra de arena de terraza aluvial tiene un peso unitario húmedo $\gamma=1
 **Grado de saturación:** $S=wG_s/e=0{,}12\times2{,}65/0{,}618=0{,}515$, es decir, 51,5 %.
 
 **Densidad relativa:** $D_r=(0{,}85-0{,}618)/(0{,}85-0{,}45)=0{,}58$. La arena está en estado medianamente denso.
+
+**Lectura geológica.** Un $G_s$ de 2,65 es el valor típico del cuarzo y los feldespatos, de modo que se trata de una arena madura, sin fracción apreciable de minerales pesados ni de fragmentos de roca alterada. Que la terraza sea de arena limpia indica un depósito de canal de energía media, bien lavado, y su compacidad no es una propiedad del material sino de su historia: una arena bien seleccionada se acomoda peor que una bien gradada, y un depósito reciente, sin sobrecarga ni vibración, suele quedar más suelto de lo que sugiere su edad. Con $S=51{,}5\,\%$ el agua ocupa solo la mitad de los vacíos y se retiene por capilaridad entre los granos, lo que le da a la arena una cohesión aparente que desaparece al saturarse. Si el depósito se inundara o el nivel freático ascendiera, el peso unitario pasaría de 18,0 a $\gamma_{sat}=(2{,}65+0{,}618)\times9{,}81/1{,}618=19{,}8$ kN/m³ y se perdería esa succión, de modo que una excavación que hoy se sostiene vertical podría fallar tras una lluvia prolongada. Además, una arena limpia, saturada y con $D_r$ cercana al 60 % está en el límite superior de la susceptibilidad a la licuación bajo sismo, por lo que en un sitio de amenaza sísmica intermedia o alta la evaluación se hace con SPT o CPT según el Título H de la NSR-10 ({ref}`cap-normativo`).
+
+Para el geólogo, los números de la muestra se convierten en decisiones de campo: confirmar con una exploración si el depósito es continuo y cuál es su espesor, ubicar el nivel freático en época lluviosa y no solo el del día del muestreo, y pedir ensayos sobre muestras inalteradas o ensayos in situ, ya que la compacidad natural de una arena se destruye al muestrear sin cuidado.
+:::
+
+:::{admonition} Ejemplo resuelto: relaciones de fase en un suelo residual y su saprolito
+:class: note
+En una ladera del Valle de Aburrá desarrollada sobre anfibolitas se abrió un apique profundo en época lluviosa y se tomaron dos muestras inalteradas de bloque: una del suelo residual maduro (horizonte IB, a 1,5 m) y otra del saprolito (horizonte IIB, a 5 m). Los datos de laboratorio, que se toman aquí como valores de ejemplo y no de un sitio real, son:
+
+| Muestra | $\gamma$ (kN/m³) | $w$ (%) | $G_s$ |
+|---|---|---|---|
+| Suelo residual maduro (IB) | 17,5 | 30 | 2,75 |
+| Saprolito (IIB) | 18,2 | 24 | 2,72 |
+
+Calcule $\gamma_d$, $e$, $n$ y $S$ de cada una, y la humedad y el peso unitario que alcanzarían saturadas.
+
+**Suelo residual maduro:** $\gamma_d=17{,}5/1{,}30=13{,}46$ kN/m³; $e=2{,}75\times9{,}81/13{,}46-1=1{,}004$; $n=1{,}004/2{,}004=0{,}501$; $S=0{,}30\times2{,}75/1{,}004=0{,}82$. Saturada, $w_{sat}=e/G_s=36{,}5\,\%$ y $\gamma_{sat}=(2{,}75+1{,}004)\times9{,}81/2{,}004=18{,}4$ kN/m³.
+
+**Saprolito:** $\gamma_d=18{,}2/1{,}24=14{,}68$ kN/m³; $e=2{,}72\times9{,}81/14{,}68-1=0{,}818$; $n=0{,}818/1{,}818=0{,}450$; $S=0{,}24\times2{,}72/0{,}818=0{,}80$. Saturado, $w_{sat}=30{,}1\,\%$ y $\gamma_{sat}=(2{,}72+0{,}818)\times9{,}81/1{,}818=19{,}1$ kN/m³.
+
+**Lectura geológica.** Las dos muestras son porosas ($n$ de 45 a 50 %) y tienen una humedad alta aunque no están saturadas, algo normal en suelos residuales tropicales y que no se parece al comportamiento de un suelo transportado de la misma densidad. La porosidad no viene de un depósito suelto sino de la meteorización: al hidrolizarse las plagioclasas y los anfíboles se pierde masa en solución, se forman arcillas caoliníticas y óxidos de hierro, y quedan vacíos heredados de la estructura de la roca. Por eso el saprolito, que conserva la foliación y las diaclasas de la anfibolita, tiene menos vacíos ($e=0{,}82$) que el suelo residual maduro ($e=1{,}00$), donde la estructura ya colapsó y se reorganizó en agregados con macroporos entre ellos. El $G_s$ de 2,72 a 2,75 combina dos efectos: el caolín lo baja respecto al de la roca fresca y los óxidos de hierro lo suben. Un valor muy bajo, cercano a 2,60, indicaría un perfil lixiviado y caolinizado; uno alto, un perfil rico en óxidos o con relictos de la roca.
+
+El grado de saturación de 80 % en plena temporada de lluvias dice que el perfil está cerca de su estado crítico. Para saturarlo basta agregar unos 90 litros de agua por metro cúbico de suelo ($(1-S)\,n\approx0{,}09$ m³/m³ en ambas muestras), y el peso unitario solo aumenta un 5 % (de 17,5 a 18,4 y de 18,2 a 19,1 kN/m³). Esto indica que, en laderas de suelos residuales, el factor que desencadena un deslizamiento no es el peso adicional del agua sino la pérdida de succión y el aumento de la presión de poros, que reducen la resistencia efectiva. Por la misma razón, el contenido de agua medido en una muestra solo vale si se conserva sin secarse y se asocia con la fecha del muestreo.
+
+Para el geólogo, el resultado ordena la exploración y el análisis. La zona donde el saprolito se acerca a la roca, con diaclasas heredadas y mayor permeabilidad que el suelo residual que la cubre, es la que concentra la infiltración y suele localizar la superficie de falla (véase el recuadro del perfil de meteorización). Los valores de $e$ y $n$ de cada horizonte alimentan después la conductividad hidráulica, la compresibilidad y la resistencia, y las muestras deben ser inalteradas porque el remoldeo destruye la estructura heredada que explica las propiedades.
 :::
 
 ## Granulometría
