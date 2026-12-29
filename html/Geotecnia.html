@@ -1555,10 +1555,96 @@
 						\gamma_{sat}=\frac{(G_s+e)\,\gamma_w}{1+e}$$
 						$$D_r=\frac{e_{max}-e}{e_{max}-e_{min}}$$
 					</div>
-					<p class="nota">Ejercicio resuelto paso a paso en el libro del curso, capítulo «Mecánica de suelos».
+					<p class="nota">Ejercicio resuelto paso a paso en las siguientes diapositivas.
 					</p>
 
 				</section>
+				<section>
+					<h3>EJERCICIO RESUELTO (1/6): enunciado</h3>
+					<p class="txt small">Dos muestras de una ladera de la cuenca del río Aburrá. Se pide clasificarlas y calcular sus relaciones de fase.</p>
+					<div class="cols2"><div class="txt small">
+						<p><b>Muestra 1.</b> Arena aluvial con grava (terraza del río). Tamizado, % que pasa:</p>
+						<table class="tabla"><tr><th>Tamiz (mm)</th><td>19</td><td>9,5</td><td>4,75</td><td>2,0</td><td>0,85</td><td>0,425</td><td>0,25</td><td>0,15</td><td>0,075</td></tr>
+						<tr><th>% pasa</th><td>100</td><td>96</td><td>84</td><td>62</td><td>36</td><td>22</td><td>13</td><td>8</td><td>4</td></tr></table>
+						<p>\(G_s=2{,}67\), \(w=9\,\%\), \(\gamma=18{,}2\) kN/m³, \(e_{max}=0{,}82\), \(e_{min}=0{,}40\).</p>
+					</div><div class="txt small">
+						<p><b>Muestra 2.</b> Suelo residual fino (saprolito de anfibolita), inalterado:</p>
+						<p>72 % pasa el tamiz N° 200; 28 % menor a 2 µm. \(LL=58\), \(LP=29\), \(w=44\,\%\).<br>
+						\(G_s=2{,}74\), \(\gamma=17{,}0\) kN/m³. Ensayo de compresión inconfinada: \(q_u\) inalterado 90 kPa, remoldeado 30 kPa.</p>
+					</div></div>
+					<p class="nota">Pasos: (1) granulometría y \(C_u\), \(C_c\); (2) relaciones de fase y \(D_r\); (3) límites, Casagrande y USCS; (4) actividad, consistencia y sensibilidad; (5) fases de la muestra 2; (6) interpretación.</p>
+				</section>
+				<section>
+					<h3>EJERCICIO RESUELTO (2/6): granulometría de la muestra 1</h3>
+					<div class="cols2"><div class="txt small">
+						<p><b>Paso 1. Fracciones</b> (grava &gt; 4,75 mm; arena 4,75 a 0,075 mm; finos &lt; 0,075 mm):</p>
+						<p>Grava \(=100-84=16\,\%\); arena \(=84-4=80\,\%\); finos \(=4\,\%\).</p>
+						<p><b>Paso 2. Diámetros característicos</b>, interpolando en escala logarítmica sobre la curva:</p>
+						<p>\(D_{10}=0{,}18\) mm, \(D_{30}=0{,}63\) mm, \(D_{60}=1{,}87\) mm.</p>
+						<p><b>Paso 3. Coeficientes</b></p>
+						<p>\(C_u=\dfrac{D_{60}}{D_{10}}=\dfrac{1{,}87}{0{,}18}=10{,}2\)</p>
+						<p>\(C_c=\dfrac{D_{30}^2}{D_{10}\,D_{60}}=\dfrac{0{,}63^2}{0{,}18\times1{,}87}=1{,}16\)</p>
+						<p><b>Paso 4. Clasificación USCS.</b> Más de 50 % pasa el N° 4 en la fracción gruesa: arena. Finos \(4\,\%&lt;5\,\%\): símbolo simple. \(C_u&gt;6\) y \(1\le C_c\le3\): bien gradada. <b>SW</b>, arena bien gradada con grava.</p>
+					</div><div class="figs"><img class="one" style="max-height:62vh;max-width:100%" src="images/1B/curva_ej.webp" loading="lazy"></div></div>
+				</section>
+				<section>
+					<h3>EJERCICIO RESUELTO (3/6): fases de la muestra 1</h3>
+					<div class="txt small">
+						<p><b>Paso 1. Peso unitario seco:</b> \(\gamma_d=\dfrac{\gamma}{1+w}=\dfrac{18{,}2}{1{,}09}=16{,}7\) kN/m³</p>
+						<p><b>Paso 2. Relación de vacíos:</b> \(\gamma_d=\dfrac{G_s\gamma_w}{1+e}\Rightarrow e=\dfrac{2{,}67\times9{,}81}{16{,}7}-1=0{,}569\)</p>
+						<p><b>Paso 3. Porosidad:</b> \(n=\dfrac{e}{1+e}=\dfrac{0{,}569}{1{,}569}=0{,}363\) (36 %)</p>
+						<p><b>Paso 4. Saturación:</b> \(S=\dfrac{w\,G_s}{e}=\dfrac{0{,}09\times2{,}67}{0{,}569}=0{,}423\) (42 %, suelo no saturado)</p>
+						<p><b>Paso 5. Peso unitario saturado</b> (si el nivel freático sube): \(\gamma_{sat}=\dfrac{(G_s+e)\gamma_w}{1+e}=\dfrac{(2{,}67+0{,}569)\times9{,}81}{1{,}569}=20{,}3\) kN/m³</p>
+						<p><b>Paso 6. Densidad relativa:</b> \(D_r=\dfrac{e_{max}-e}{e_{max}-e_{min}}=\dfrac{0{,}82-0{,}569}{0{,}82-0{,}40}=0{,}60\)</p>
+						<p>Con \(D_r=60\,\%\) la arena es <b>medianamente densa</b> (compacidad de 35 a 65 %). Al saturarse, el peso unitario aumenta cerca de 11 %.</p>
+					</div>
+				</section>
+				<section>
+					<h3>EJERCICIO RESUELTO (4/6): límites y clasificación de la muestra 2</h3>
+					<div class="cols2"><div class="txt small">
+						<p><b>Paso 1. Índice de plasticidad:</b> \(IP=LL-LP=58-29=29\)</p>
+						<p><b>Paso 2. Línea A:</b> \(IP_A=0{,}73\,(LL-20)=0{,}73\times38=27{,}7\). Como \(IP=29&gt;27{,}7\), el punto cae sobre la línea A.</p>
+						<p><b>Paso 3. USCS.</b> Pasa el N° 200 el 72 %: suelo fino. \(LL=58\ge50\): alta plasticidad. Sobre la línea A: arcilla. <b>CH</b>, arcilla de alta plasticidad.</p>
+						<p><b>Paso 4. Actividad:</b> \(A=\dfrac{IP}{\%\,&lt;2\,\mu m}=\dfrac{29}{28}=1{,}04\)</p>
+						<p>Actividad normal (0,75 a 1,25): arcilla de tipo illítico. No es una esmectita (\(A&gt;4\)) y no es caolinita (\(A\approx0{,}4\)); el potencial de expansión es moderado.</p>
+						<p class="nota">El punto está casi sobre la línea A: una pequeña variación del ensayo cambia CH por MH. Conviene repetir los límites.</p>
+					</div><div class="figs"><img class="one" style="max-height:62vh;max-width:100%" src="images/1B/carta_ej.webp" loading="lazy"></div></div>
+				</section>
+				<section>
+					<h3>EJERCICIO RESUELTO (5/6): consistencia, sensibilidad y fases de la muestra 2</h3>
+					<div class="cols2"><div class="txt small">
+						<p><b>Paso 1. Índice de liquidez:</b> \(IL=\dfrac{w-LP}{IP}=\dfrac{44-29}{29}=0{,}52\)</p>
+						<p>Entre 0 y 1: consistencia plástica, cercana a la mitad del rango entre LP y LL.</p>
+						<p><b>Paso 2. Sensibilidad:</b> \(S_t=\dfrac{q_u\ \text{inalterado}}{q_u\ \text{remoldeado}}=\dfrac{90}{30}=3\)</p>
+						<p>Sensibilidad media (2 a 4): pierde dos tercios de su resistencia al ser removida (cortes, excavación, vibración).</p>
+						<p><b>Paso 3. Colapsabilidad.</b> Una arcilla CH con \(S\) alta no colapsa al mojarse: el riesgo es de consolidación y de pérdida de resistencia por remoldeo, no de colapso.</p>
+					</div><div class="txt small">
+						<p><b>Paso 4. Fases</b> (\(G_s=2{,}74\), \(w=0{,}44\), \(\gamma=17{,}0\))</p>
+						<p>\(\gamma_d=\dfrac{17{,}0}{1{,}44}=11{,}8\) kN/m³</p>
+						<p>\(e=\dfrac{G_s\gamma_w}{\gamma_d}-1=\dfrac{2{,}74\times9{,}81}{11{,}8}-1=1{,}28\)</p>
+						<p>\(n=\dfrac{1{,}28}{2{,}28}=0{,}56\)</p>
+						<p>\(S=\dfrac{wG_s}{e}=\dfrac{0{,}44\times2{,}74}{1{,}28}=0{,}94\)</p>
+						<p>\(\gamma_{sat}=\dfrac{(2{,}74+1{,}28)\times9{,}81}{2{,}28}=17{,}3\) kN/m³</p>
+						<p>Casi saturada (94 %): \(\gamma\) y \(\gamma_{sat}\) casi coinciden.</p>
+					</div></div>
+				</section>
+				<section>
+					<h3>EJERCICIO RESUELTO (6/6): interpretación geológica</h3>
+					<table class="tabla small">
+						<tr><th></th><th>Muestra 1</th><th>Muestra 2</th></tr>
+						<tr><td>USCS</td><td>SW</td><td>CH</td></tr>
+						<tr><td>\(e\) / \(n\)</td><td>0,57 / 0,36</td><td>1,28 / 0,56</td></tr>
+						<tr><td>\(\gamma_d\) (kN/m³)</td><td>16,7</td><td>11,8</td></tr>
+						<tr><td>\(S\)</td><td>42 %</td><td>94 %</td></tr>
+						<tr><td>Rasgo clave</td><td>\(D_r=60\,\%\), \(C_u=10\)</td><td>\(A=1{,}04\), \(IL=0{,}52\), \(S_t=3\)</td></tr>
+					</table>
+					<div class="txt small">
+						<p>Muestra 1: depósito aluvial bien gradado, permeable y medianamente denso; buena capacidad portante y drenaje, pero con nivel freático alto sería susceptible a licuación si está suelta (aquí \(D_r=60\,\%\), riesgo bajo a moderado).</p>
+						<p>Muestra 2: arcilla residual muy porosa, casi saturada y sensible. Es compresible y de baja permeabilidad: asentamientos lentos y pérdida de resistencia al remoldear. Las excavaciones y cortes de la ladera deben protegerse del flujo de agua.</p>
+						<p>El contraste entre ambos suelos depende del origen (aluvial frente a residual): por eso la descripción geológica va antes del ensayo.</p>
+					</div>
+				</section>
+
 			</section>
 
 			<!-- 3. Mecánica de rocas -->
