@@ -764,6 +764,19 @@ Tabla original de {cite:t}`deere_1967` con las clases de calidad de la roca, la 
 
 El RQD es simple y reproducible, pero tiene limitaciones. No considera la orientación, la rugosidad ni el relleno de las discontinuidades. Es sensible a la dirección de la perforación respecto de las familias: un sondeo paralelo a una familia dominante puede sobrestimar la calidad, y uno perpendicular puede subestimarla. Y no distingue entre un macizo con pocas discontinuidades abiertas y otro con muchas cerradas y soldadas. Por eso el RQD es un componente de los sistemas RMR y Q y no un sistema de clasificación completo.
 
+:::{admonition} Ejemplo con criterio geológico: RQD en esquistos con foliación
+:class: note
+**Contexto geológico.** Se perfora un sondeo para la cimentación de un puente sobre una quebrada de la Cordillera Central, en esquistos del Complejo Cajamarca. El mapeo de la ladera muestra una foliación penetrativa que buza 20° hacia el este, con espaciado de unos 0,10 m, y dos familias de diaclasas subverticales con espaciados de 0,5 y 1,0 m. El sondeo se hizo con inclinación de 20° respecto de la horizontal, de modo que su eje queda casi paralelo a la foliación. Entre 12,0 y 13,5 m, en esquisto moderadamente meteorizado, se recuperaron los fragmentos 31, 24, 14, 8, 9 + 9, 6, 12, 4 y 11 cm, y se perdieron 22 cm de testigo.
+
+**Paso 1: depurar los fragmentos antes de medir.** Los dos fragmentos de 9 cm tienen una superficie de rotura fresca, perpendicular al eje y sin pátina de meteorización ni óxidos: son una rotura mecánica producida por la perforación, y deben contarse como un solo fragmento de 18 cm. Contarlos por separado daría un RQD falso y bajo. Los 22 cm perdidos no se descartan: coinciden con un plano de foliación cizallado, de modo que se tratan como roca de mala calidad y permanecen en el denominador.
+
+**Paso 2: calcular.** Cuentan los fragmentos de 10 cm o más: $31+24+14+18+12+11=110$ cm, de modo que $RQD=110/150=73\,\%$. Con el error del paso 1 se habría obtenido $92/150=61\,\%$.
+
+**Paso 3: contrastar con el mapeo.** Con las tres familias, $J_v=1/0{,}10+1/0{,}5+1/1{,}0=13$ discontinuidades/m³, y $RQD=115-3{,}3\times13=72\,\%$, coherente con el valor de los testigos. Pero el sondeo es casi paralelo a la foliación, la familia más frecuente, de modo que apenas la intersecta y el RQD de los testigos no refleja su efecto. Con la frecuencia total medida a lo largo de una línea perpendicular a la foliación, $\lambda\approx13$ por metro, la expresión de Priest y Hudson da $RQD=100\,e^{-1{,}3}(1{,}3+1)=63\,\%$.
+
+**Criterio del geólogo.** El valor de 73 % sobrestima la calidad en la dirección que importa, porque el puente transmitirá carga perpendicular a la foliación. Para el diseño se adopta el RQD de 63 %, y se informa la diferencia. Además, el RQD se reporta por unidad geotécnica (litología y grado de meteorización) y no como promedio de todo el sondeo: este tramo, en esquisto moderadamente meteorizado, no debe mezclarse con el esquisto fresco más profundo. Ambos valores caen en la clase regular (50 a 75 %), pero el segundo está en el límite inferior y conviene que el modelo geotécnico lo trate como un macizo de calidad regular a mala.
+:::
+
 ## Rock Mass Rating (RMR)
 
 El RMR fue propuesto por {cite:t}`bieniawski_1989` para túneles y revisado con más datos de campo. Suma las puntuaciones de seis parámetros:
@@ -1059,6 +1072,19 @@ Para un túnel de herradura de unos 10 m de luz excavado con perforación y vola
   - 150 a 200 mm en la corona, 150 mm en hastiales y 50 mm en el frente
   - Medias a pesadas, cada 0,75 m, con encofrado de acero
 ```
+
+:::{admonition} Ejemplo con criterio geológico: RMR en un corte de granodiorita
+:class: note
+**Contexto geológico.** Un corte vial de 15 m de altura y cara a 65° se excava en la granodiorita del Batolito Antioqueño, en clima tropical húmedo. Por encima de los 4 m hay saprolito, que se trata aparte como suelo y se estudia con los métodos de la mecánica de suelos. La roca de abajo se clasifica por unidades: aquí se aplica el RMR a la roca moderadamente meteorizada del tramo medio. Hay tres familias de diaclasas, de las cuales la más desfavorable buza 40° hacia afuera del talud, con dirección de buzamiento a 20° de la de la cara. El mapeo se hizo en época de lluvias: las diaclasas rezuman agua sin goteo continuo.
+
+**Paso 1: parámetros.** La resistencia a la compresión de los testigos es 70 MPa, con $A_1=7$. El RQD, calculado con $J_v$ de las tres familias, es 55 %, con $A_2=13$. El espaciado medio de la familia más desfavorable es 0,3 m, con $A_3=10$. La condición de las discontinuidades se califica así: persistencia de 3 a 10 m (2 puntos), abertura de 1 a 5 mm (1), ligeramente rugosas (3), relleno blando de menos de 5 mm, producto de la alteración de la biotita y los feldespatos (2) y paredes moderadamente meteorizadas (3), con $A_4=11$. Las diaclasas están mojadas pero sin goteo continuo, con $A_5=7$.
+
+**Paso 2: RMR básico.** $RMR_{básico}=7+13+10+11+7=48$, clase III (regular). En la época seca las diaclasas estarían húmedas ($A_5=10$) y el valor subiría a 51.
+
+**Paso 3: ajuste por orientación.** La familia desfavorable buza hacia afuera con un ángulo menor que el de la cara y mayor que el de fricción, una condición cinemática de falla planar. Pero su persistencia es de 3 a 10 m, mucho menor que la altura del corte, de modo que no forma por sí sola una superficie completa. El criterio del geólogo la califica como regular, con $A_6=-25$ para taludes. El RMR ajustado es $48-25=23$, clase IV (mala).
+
+**Criterio del geólogo.** El RMR básico califica al macizo como regular, pero el ajuste por orientación lo baja a la clase IV: el número comunica que la estructura, y no la roca, domina el problema. El valor se calcula con el agua de la época de lluvias, que es la condición crítica para un talud, y no con la del día del mapeo en verano. Los parámetros de resistencia asociados a la clase IV (cohesión de 100 a 200 kPa, fricción de 15° a 25°) son una referencia gruesa y no sustituyen el análisis cinemático de la familia desfavorable con proyección estereográfica. En taludes conviene complementar el RMR con el índice SMR de Romana y con el análisis de equilibrio límite de la cuña o el plano identificados.
+:::
 
 ## Índice Q
 
@@ -1382,6 +1408,21 @@ Con Q y $D_e$ se entra en el ábaco de soporte ({numref}`fig-q-soporte`), que di
 
 Además del ábaco, hay relaciones empíricas útiles. La luz máxima que se sostiene sin soporte es $B_{max}\approx 2\,ESR\,Q^{0{,}4}$ (en metros). La longitud de los pernos en la corona se estima con $L=2+0{,}15\,B/ESR$, donde $B$ es la luz de la excavación, y en los hastiales con $L=2+0{,}15\,H/ESR$.
 
+:::{admonition} Ejemplo con criterio geológico: Q en un túnel que cruza una zona de falla
+:class: note
+**Contexto geológico.** Un túnel vial de 9 m de luz, con 120 m de cobertura, atraviesa esquistos del Complejo Cajamarca (resistencia a la compresión de 60 MPa) y cruza una zona de falla de unos 6 m de espesor, con núcleo de arcilla de falla. Se califican por separado el esquisto y la zona de falla, porque son unidades de comportamiento distinto.
+
+**Zona A: esquisto.** $RQD=70$. Hay foliación, una familia de diaclasas y diaclasas aleatorias: $J_n=6$. La foliación, la discontinuidad más débil, es plana y lisa: $J_r=1{,}0$. Sus superficies tienen recubrimientos de clorita y sericita, de baja fricción: $J_a=4{,}0$. La excavación está seca: $J_w=1{,}0$. El esfuerzo vertical es $\sigma_1\approx0{,}027\times120=3{,}2$ MPa y $\sigma_c/\sigma_1=60/3{,}2\approx19$, esfuerzos medios: $SRF=1{,}0$.
+$Q_A=(70/6)(1{,}0/4{,}0)(1{,}0/1{,}0)=2{,}9$, calidad mala.
+
+**Zona B: falla.** $RQD$ nominal de 10. Roca triturada con aspecto de suelo: $J_n=15$. La arcilla de falla impide el contacto entre paredes: $J_r=1{,}0$. Roca desintegrada con arcilla: $J_a=8{,}0$. Hay afluencia grande por la zona: $J_w=0{,}5$. Una zona de debilidad con arcilla a más de 50 m de profundidad: $SRF=2{,}5$.
+$Q_B=(10/15)(1{,}0/8{,}0)(0{,}5/2{,}5)=0{,}017$, calidad extremadamente mala.
+
+**Soporte.** Para un túnel carretero menor, $ESR=1{,}3$ y $D_e=9/1{,}3=6{,}9$. La luz máxima sin soporte es $2\times1{,}3\times2{,}9^{0{,}4}\approx4{,}0$ m en el esquisto y $2\times1{,}3\times0{,}017^{0{,}4}\approx0{,}5$ m en la falla, ambas menores que 9 m. En el ábaco ({numref}`fig-q-soporte`), el esquisto cae en las categorías 4 y 5 (pernos sistemáticos y concreto lanzado, con fibras si el espesor es de 50 mm o más), y la zona de falla en las categorías 8 y 9 (concreto lanzado reforzado con nervios o revestimiento de concreto vaciado). La longitud de los pernos es $L=2+0{,}15\times9/1{,}3\approx3{,}0$ m.
+
+**Criterio del geólogo.** Q varía en escala logarítmica: entre ambas zonas hay un factor de 170, y por eso un valor promedio no tiene sentido. Se califica con la foliación como familia crítica porque es continua, lisa y recubierta de minerales micáceos, aunque el resto de las diaclasas sea más rugoso. Q no incluye la orientación de la foliación respecto del eje del túnel: si la foliación buza en el sentido del avance con un ángulo bajo, se espera sobreexcavación en la clave, y eso exige un análisis de cuñas adicional. La zona de falla debe anticiparse con sondeos de avance (longitud y ubicación por confirmar con la geofísica), porque el cambio de Q es abrupto y obliga a avanzar con pre-soporte (paraguas de tubos) y drenaje previo al frente. También debe verificarse que $J_a$ refleje la mineralogía real de la arcilla: si el núcleo contiene arcillas expansivas, $J_a$ y SRF sube.
+:::
+
 ## Geological Strength Index (GSI)
 
 El GSI, propuesto por Hoek (1994) y {cite:t}`hoek_1995`, estima la calidad del macizo a partir de una observación geológica directa. Es el sistema más cercano al lenguaje del geólogo porque no requiere ensayos sino una buena descripción de afloramientos, y su función principal es alimentar el criterio de falla de Hoek y Brown para el macizo rocoso, que se estudia en el capítulo {ref}`cap-resistencia-rocas`.
@@ -1494,7 +1535,20 @@ $$
 
 donde $J_{Cond89}$ es la puntuación de la condición de las discontinuidades (A4) del RMR de 1989, con un máximo de 30 puntos para las condiciones muy buenas. El GSI no se aplica a macizos con comportamiento controlado por una sola estructura dominante, como un plano de estratificación desfavorable, ni a rocas muy anisótropas sin una estructura con aspecto de macizo isótropo.
 
-:::{admonition} Ejemplo resuelto: RQD, RMR, Q y GSI
+:::{admonition} Ejemplo con criterio geológico: GSI en un macizo de lutitas y areniscas plegadas
+:class: note
+**Contexto geológico.** Una ladera de la cordillera expone una secuencia de lutitas con intercalaciones delgadas de arenisca, plegada, con un corte vial reciente en la charnela de un pliegue. La estratificación es continua en decenas de metros y buza 55° hacia la vía. En la charnela hay además fracturas de plegamiento, que aumentan la fracturación. Los planos son lisos, con relleno de arcilla blanda de menos de 5 mm, y las lutitas están muy meteorizadas en los primeros 3 m de profundidad.
+
+**Paso 1: lectura cualitativa del ábaco.** La estructura es fracturada y perturbada, con estratificación continua. Las superficies son pobres: lisas, muy meteorizadas y con relleno blando. En el ábaco ({numref}`fig-gsi`), esa combinación cae entre 25 y 40.
+
+**Paso 2: cuantificación.** Con $J_v=20$ discontinuidades/m³, el RQD estimado es $115-3{,}3\times20=49\,\%$. La condición de las discontinuidades es $J_{Cond89}=0+4+1+2+1=8$: persistencia mayor de 20 m (0), abertura de 0,1 a 1 mm (4), lisas (1), relleno blando de menos de 5 mm (2) y muy meteorizadas (1). Con la expresión de Hoek y colaboradores, $GSI=1{,}5\times8+49/2=36{,}5$. Con el método de Sönmez y Ulusay, $SR=-17{,}5\ln20+79{,}8=27$ y $SCR=1+2+2=5$, que también ubica el macizo cerca de 30.
+
+**Paso 3: valor adoptado y parámetros.** Se adopta $GSI=35$, con un rango de 30 a 40. Con $m_i=6$ (lutita) y $D=0$ (excavación mecánica), $m_b=6\,e^{(35-100)/28}=0{,}59$, $s=e^{(35-100)/9}=7\times10^{-4}$ y $a=0{,}52$, que se usan en el capítulo {ref}`cap-resistencia-rocas`.
+
+**Criterio del geólogo.** El GSI debe estimarse sobre superficies frescas del macizo, no sobre la piel meteorizada del afloramiento: si el valor se leyera sobre el material alterado de la superficie se subestimaría la calidad de la roca más profunda, y por eso se anotan dos valores, uno para los 3 m superiores (GSI de 25 a 30) y otro para la roca más profunda (35 a 40). La charnela del pliegue está más fracturada que los flancos, y el valor no debe extrapolarse a toda la ladera sin mapear. Y como la estratificación es continua y buza hacia la vía, la anisotropía es dominante: el criterio de Hoek y Brown supone un macizo isótropo y solo se aplica aquí si las fracturas de plegamiento rompen la continuidad de los planos. De lo contrario, la estabilidad se controla con el plano de estratificación como discontinuidad individual. Por último, el valor de $D$ depende de la forma de excavar: con voladura descontrolada $D$ sería mayor y $m_b$ y $s$ menores.
+:::
+
+:::{admonition} Ejemplo integrado: RQD, RMR, Q y GSI
 :class: note
 En una perforación en un granitoide moderadamente meteorizado, un tramo de 1,50 m recuperó fragmentos de 25, 18, 6, 12, 4, 30, 8 y 17 cm, además de material fino. La resistencia a la compresión uniaxial de la roca es 80 MPa. Hay tres familias de diaclasas con espaciado entre 0,2 y 0,6 m, superficies ligeramente rugosas, abertura menor de 1 mm y paredes muy meteorizadas. El macizo está húmedo.
 
