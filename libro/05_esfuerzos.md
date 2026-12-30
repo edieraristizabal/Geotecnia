@@ -24,6 +24,14 @@ $$
 \sigma=\frac{F_n}{A}\qquad\tau=\frac{F_t}{A}
 $$
 
+```{figure} images/4/esfuerzo_plano.webp
+:width: 90%
+:name: fig-esfuerzo-plano
+Descomposición de la fuerza $F$ sobre un plano en sus componentes normal $F_n$ y tangencial $F_t$, y esfuerzos resultantes al dividir por el área $A$ del plano.
+```
+
+La {numref}`fig-esfuerzo-plano` ilustra la definición: la componente normal empuja o separa las dos partes del suelo a ambos lados del plano, mientras que la tangencial tiende a hacerlas deslizar una respecto a la otra. Con la convención de la geotecnia, el esfuerzo normal de compresión es positivo.
+
 En un suelo, que es un medio particulado, estos esfuerzos son promedios sobre un área que contiene muchos granos; las fuerzas reales se transmiten por los contactos entre partículas. Esta idealización como medio continuo es razonable cuando el área considerada es grande respecto al tamaño de los granos.
 
 ### Tensor de esfuerzos

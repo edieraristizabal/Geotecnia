@@ -93,7 +93,7 @@ Flujo ascendente a través de una muestra de suelo.
 :class: note
 Una arena tiene $G_s=2{,}65$ y $e=0{,}60$. Calcule el gradiente crítico y el factor de seguridad contra la ebullición si en el fondo de una excavación el gradiente de salida es 0,45.
 
-$i_{cr}=(2{,}65-1)/(1+0{,}60)=1{,}03$. El factor de seguridad es $FS=i_{cr}/i=1{,}03/0{,}45=2{,}3$. Se suele exigir un valor mínimo entre 3 y 4 porque el gradiente se concentra en los bordes de la excavación y porque la erosión interna puede comenzar con gradientes menores que el crítico.
+$i_{cr}=(2{,}65-1)/(1+0{,}60)=1{,}03$. El factor de seguridad es $FS=i_{cr}/i=1{,}03/0{,}45=2{,}3$. En excavaciones se suele exigir un valor mínimo entre 1,5 y 2 (en obras hidráulicas como pies de presa se exigen 3 a 5), porque el gradiente se concentra en los bordes de la excavación y porque la erosión interna puede comenzar con gradientes menores que el crítico. Aquí el valor de 2,3 cumple.
 :::
 
 ## Suelos parcialmente saturados

@@ -248,36 +248,46 @@ el esfuerzo efectivo se anula y el suelo pierde toda su resistencia: es el fenó
 ::::{admonition} Ejemplo resuelto: fuerza de filtración al pie de una presa de tierra
 :class: tip
 
-**Contexto.** Una presa de tierra homogénea de 18 m de altura se construye sobre un aluvión arenoso de unos 3 m de espesor, que descansa sobre roca sana, en el cauce de una quebrada andina. El embalse tiene 15 m de carga sobre el pie aguas abajo, donde el terreno natural queda libre. La red de flujo dibujada para el conjunto tiene $N_d=12$ caídas equipotenciales y, en el último elemento junto al pie, la longitud de flujo es $l=2{,}5$ m. La arena tiene $G_s=2{,}65$ y $e=0{,}55$.
+**Contexto.** Una presa de tierra homogénea de 18 m de altura se construye sobre un aluvión arenoso de unos 3 m de espesor, que descansa sobre roca sana, en el cauce de una quebrada andina. Con el embalse lleno, a 15 m sobre el pie aguas abajo, un piezómetro instalado sobre la roca, 3 m bajo la superficie del terreno en el pie, registra una presión de poros $u=44{,}1$ kPa. En una muestra inalterada de la arena se determinó un peso unitario saturado $\gamma_{sat}=20{,}2$ kN/m³. Se pide el gradiente de salida, la fuerza de filtración y el factor de seguridad contra la ebullición, y qué hacer si no es suficiente.
 
 ```{figure} images/3C/filtracion_presa.webp
 :width: 100%
 :name: fig-filtracion-presa
 
-Presa de tierra sobre aluvión arenoso: sección con las dimensiones y los datos del ejemplo, y detalle del pie aguas abajo con la berma filtrante propuesta.
+Presa de tierra sobre aluvión arenoso: sección con las dimensiones y los datos medidos, y detalle del pie aguas abajo con el piezómetro y la berma filtrante propuesta.
 ```
 
-**Fuerza de filtración y factor de seguridad.** La pérdida por caída es $\Delta h=15/12=1{,}25$ m y el gradiente de salida
+**Gradiente y fuerza de filtración.** Con la superficie del terreno en el pie como referencia, la carga en el piezómetro es
 
 $$
-i_s=\frac{\Delta h}{l}=\frac{1{,}25}{2{,}5}=0{,}50
+h=z+\frac{u}{\gamma_w}=-3+\frac{44{,}1}{9{,}81}=-3+4{,}5=+1{,}5\ \text{m}
 $$
 
-La fuerza de filtración por unidad de volumen es $j=i_s\,\gamma_w=0{,}50\times9{,}81=4{,}9$ kN/m³, dirigida hacia arriba. El peso unitario sumergido es $\gamma'=\gamma_w\,(G_s-1)/(1+e)=10{,}4$ kN/m³, de modo que el agua que sale al pie neutraliza cerca de la mitad del peso efectivo de la arena. El gradiente crítico es $i_{cr}=1{,}65/1{,}55=1{,}06$ y
+En la superficie la carga es $h=0$, de modo que el exceso de carga es $\Delta h=1{,}5$ m, que se disipa en los $z=3$ m de arena:
 
 $$
-FS=\frac{i_{cr}}{i_s}=\frac{1{,}06}{0{,}50}=2{,}1
+i=\frac{\Delta h}{z}=\frac{1{,}5}{3}=0{,}50
 $$
 
-**Implicaciones.** Con $FS=2{,}1$ el pie de la presa no está al borde de la ebullición ($FS=1$), pero queda por debajo de los 3 a 5 que suelen exigirse en estructuras hidráulicas, donde el gradiente se concentra en el pie y una falla local puede progresar. Una lente más suelta, una zona de menor espesor o un aumento del nivel del embalse en una creciente bastan para que el esfuerzo efectivo se anule en el pie, y a partir de ahí se inicia la erosión regresiva: el agua arrastra arena, se forman canales hacia el embalse (tubificación) y la presa puede romperse en pocas horas. Como el gradiente se concentra en el pie, el riesgo es mayor allí que en el resto de la cimentación.
+La fuerza de filtración por unidad de volumen es $j=i\,\gamma_w=0{,}50\times9{,}81=4{,}9$ kN/m³, dirigida hacia arriba. El peso unitario sumergido es $\gamma'=\gamma_{sat}-\gamma_w=20{,}2-9{,}81=10{,}4$ kN/m³, de modo que el agua que sale al pie neutraliza cerca de la mitad del peso efectivo de la arena.
 
-**Medida correctora.** Se coloca una berma filtrante de grava de 1,5 m de espesor, con $\gamma=20$ kN/m³ y granulometría que cumple las condiciones de filtro, que añade una sobrecarga $q=30$ kPa sobre la zona de salida y permite evacuar el agua sin arrastrar finos. Para el espesor de arena de 3 m, el esfuerzo efectivo resistente y el empuje del agua son
+**Factor de seguridad.** El gradiente crítico es $i_{cr}=\gamma'/\gamma_w=1{,}06$ y
 
 $$
-FS=\frac{z\,\gamma'+q}{i_s\,z\,\gamma_w}=\frac{3\times10{,}4+30}{0{,}50\times3\times9{,}81}=\frac{61{,}2}{14{,}7}=4{,}2
+FS=\frac{i_{cr}}{i}=\frac{1{,}06}{0{,}50}=2{,}1
 $$
 
-frente a $FS=31{,}2/14{,}7=2{,}1$ sin la berma. La berma duplica la seguridad sin modificar el flujo; las alternativas son alargar el recorrido con una pantalla impermeable (cutoff) aguas arriba, o aliviar la presión con pozos de alivio al pie.
+Se llega al mismo resultado con esfuerzos. A 3 m, $\sigma=3\times20{,}2=60{,}6$ kPa y $\sigma'=60{,}6-44{,}1=16{,}5$ kPa, frente a 31,2 kPa si el agua estuviera en reposo: el flujo elimina cerca de la mitad del esfuerzo efectivo.
+
+**Implicaciones.** Con $FS=2{,}1$ el pie de la presa no está al borde de la ebullición ($FS=1$), pero queda por debajo de los 3 a 5 que suelen exigirse en estructuras hidráulicas, donde el gradiente se concentra en el pie y una falla local puede progresar. Una lente más suelta, una zona de menor espesor o un aumento del nivel del embalse en una creciente reducen el margen; si $\sigma'$ se anula en el pie se inicia la erosión regresiva: el agua arrastra arena, se forman canales hacia el embalse (tubificación) y la presa puede romperse en pocas horas. El piezómetro mide un gradiente promedio sobre los 3 m, y el valor local en el pie es mayor.
+
+**Medida correctora.** Se coloca una berma filtrante de grava de 1,5 m de espesor, con $\gamma=20$ kN/m³ y granulometría que cumple las condiciones de filtro, que añade una sobrecarga $q=30$ kPa sobre la zona de salida y permite evacuar el agua sin arrastrar finos. Sin cambiar el flujo, el esfuerzo efectivo resistente y el empuje del agua dan
+
+$$
+FS=\frac{z\,\gamma'+q}{i\,z\,\gamma_w}=\frac{3\times10{,}4+30}{0{,}50\times3\times9{,}81}=\frac{61{,}2}{14{,}7}=4{,}2
+$$
+
+frente a $FS=31{,}2/14{,}7=2{,}1$ sin la berma. La berma duplica la seguridad sin modificar el flujo; las alternativas son alargar el recorrido con una pantalla impermeable (*cutoff*) aguas arriba, o aliviar la presión con pozos de alivio al pie.
 ::::
 
 ## Diseño de filtros
