@@ -102,7 +102,7 @@ Sobre todo círculo de Mohr existe un punto único llamado **polo** u origen de 
 Método del polo u origen de planos.
 ```
 
-:::{admonition} Ejemplo resuelto: esfuerzos principales y esfuerzos sobre un plano
+::::{admonition} Ejemplo resuelto: esfuerzos principales y esfuerzos sobre un plano
 :class: note
 En un punto del terreno $\sigma_x=100$ kPa, $\sigma_z=40$ kPa y $\tau_{xz}=20$ kPa. Calcule los esfuerzos principales, su orientación y los esfuerzos sobre un plano a $\theta=30°$.
 
@@ -115,7 +115,18 @@ En un punto del terreno $\sigma_x=100$ kPa, $\sigma_z=40$ kPa y $\tau_{xz}=20$ k
 **Plano a 30°:**
 $\sigma_\theta=70+30\cos60°+20\sin60°=70+15+17{,}3=102{,}3$ kPa;
 $\tau_\theta=30\sin60°-20\cos60°=26{,}0-10=16{,}0$ kPa.
-:::
+
+**Círculo de Mohr y polo:** se grafican los puntos $(100;\,20)$, que representa el plano vertical (sobre el que actúa $\sigma_x$), y $(40;\,-20)$, que representa el plano horizontal, tomando el cortante positivo en sentido horario. El círculo tiene centro en 70 kPa y radio 36,1 kPa. Para hallar el polo se traza, por el punto del plano vertical, una paralela a ese plano, es decir una vertical: corta de nuevo el círculo en $(100;\,-20)$, que es el polo $P$. Se comprueba con el plano horizontal, ya que la horizontal que pasa por $(40;\,-20)$ llega al mismo punto.
+
+Desde el polo se leen las orientaciones. La línea hacia $\sigma_1=106{,}1$ kPa tiene una pendiente de $\arctan(20/6{,}1)=73{,}2°$ respecto a la horizontal, que es el plano principal mayor (el mismo $\theta_p=16{,}8°$ medido desde la vertical), y la línea hacia $\sigma_3$ es perpendicular. El plano a $30°$ del vertical, es decir a $60°$ de la horizontal, se obtiene trazando desde $P$ una paralela a él: corta el círculo en $(102{,}3;\,-16{,}0)$, de modo que $\sigma_\theta=102{,}3$ kPa y $|\tau_\theta|=16{,}0$ kPa, igual que con las ecuaciones (el signo de $\tau$ cambia porque el círculo grafica el cortante horario como positivo).
+
+```{figure} images/4/mohr_polo_libro.webp
+:width: 100%
+:name: fig-mohr-polo-ejemplo
+
+Planos del ejemplo en el terreno (izquierda) y su representación en el círculo de Mohr (derecha). Cada línea que sale del polo es paralela al plano del mismo color.
+```
+::::
 
 ## Estado de esfuerzos geostático
 

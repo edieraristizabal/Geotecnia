@@ -172,3 +172,7 @@ Cada cambio al repositorio se anota aquí, el más reciente primero, con el form
 - Diapositiva `4:4` (Estado de esfuerzos) y libro `05_esfuerzos.md` (Definiciones): nueva figura `esfuerzo_plano.webp` (`images/4/`) que muestra la descomposición de la fuerza en un plano en Fn y Ft y los esfuerzos σ = Fn/A, τ = Ft/A.
 - Libro `06_esfuerzos_efectivos.md`: corregido el FS mínimo en excavaciones del ejemplo de gradiente crítico (1,5 a 2; obras hidráulicas 3 a 5), antes decía 3 a 4.
 - Libro `04_agua.md`: reescrito el ejemplo de fuerza de filtración del pie de presa con datos medidos (piezómetro, γsat), sin Nd ni Nf.
+
+### 2026-12-30 (círculo de Mohr y polo)
+- Libro `05_esfuerzos.md`: el ejemplo resuelto de esfuerzos principales incluye ahora el círculo de Mohr y la definición del polo, con la figura `mohr_polo_libro.webp`.
+- Diapositivas `4:22b` y `4:22c`: nuevo ejemplo 5 para hallar el polo desde un plano inclinado con esfuerzo normal y cortante (no un plano principal), figura `mohr_polo_deck.webp`.
