@@ -49,13 +49,13 @@ Con $P=500$ kN y $z=3$ m, $P/z^2=500/9=55{,}6$ kPa. Bajo la carga ($r=0$): $I_1=
 
 ## Bulbo de presiones
 
-Las curvas que unen los puntos de igual incremento de esfuerzo se denominan **isóbaras**, y el volumen que encierran forma el **bulbo de presiones**. Bajo una zapata cuadrada de ancho $B$, el incremento de esfuerzo cae por debajo del 10 % de la presión aplicada a una profundidad de aproximadamente $2B$; bajo una zapata corrida, a unos $6B$. Esta zona es la que se ve afectada por la carga, y es la que debe investigarse en la exploración: la NSR-10 relaciona la profundidad mínima de los sondeos con el ancho de la cimentación y con la profundidad a la que el incremento de esfuerzo se vuelve despreciable.
+Las curvas que unen los puntos de igual incremento de esfuerzo se denominan **isóbaras**, y el volumen que encierran forma el **bulbo de presiones**. En la {numref}`fig-bulbo` se ve cómo, al aumentar la profundidad, la carga se reparte sobre un área cada vez mayor y el esfuerzo disminuye, y cómo las isóbaras se ensanchan lateralmente. Esta zona es la que se ve afectada por la carga, y es la que debe investigarse en la exploración: la NSR-10 relaciona la profundidad mínima de los sondeos con el ancho de la cimentación y con la profundidad a la que el incremento de esfuerzo se vuelve despreciable.
 
-```{figure} images/6/bulbo_isobaras.webp
-:width: 100%
+```{figure} images/6/bulbo_puntual.webp
+:width: 60%
 :name: fig-bulbo
 
-Isóbaras del incremento de esfuerzo vertical bajo una carga puntual de 1000 kN (izquierda) y bajo una zapata corrida de 2 m de ancho (derecha). En la zapata corrida la isóbara de $0{,}1q$ llega a unos $6B$ de profundidad.
+Bulbo de presiones de una carga puntual de 1000 kN: isóbaras del incremento de esfuerzo vertical.
 ```
 
 :::{admonition} El bulbo de presiones y la geología
@@ -121,6 +121,8 @@ El método 2:1 supone que la carga se distribuye con una pendiente de 2 vertical
 
 El método 2:1 subestima el esfuerzo bajo el centro a poca profundidad y lo sobrestima a gran profundidad. Es útil para estimaciones rápidas, pero no para cálculos de asentamientos de estratos superficiales.
 :::
+
+Como referencia para la exploración, bajo el centro de una zapata cuadrada de ancho $B$ el incremento de esfuerzo cae por debajo del 10 % de la presión aplicada a una profundidad de aproximadamente $2B$, y bajo una zapata corrida a unos $6B$. Cuanto más extenso es el área cargada, más profundo llega el bulbo de presiones.
 
 ## Carta de influencia de Newmark
 

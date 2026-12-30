@@ -190,3 +190,7 @@ Cada cambio al repositorio se anota aquí, el más reciente primero, con el form
 
 - Diapositiva `6:7` (261, Bulbo de presiones): se eliminó la captura con interfaz de PowerPoint (`s07_0534`) y la imagen de las esferas (`s07_0535`). Ahora muestra la figura propia `bulbo_isobaras.webp` (isóbaras de una carga puntual y de una zapata corrida, calculadas con las soluciones de Boussinesq) y una diapositiva nueva `6:7b` con la tabla de I1 en HTML.
 - Libro `07_distribucion.md`: la figura del bulbo de presiones pasa a ser `bulbo_isobaras.webp`; la figura anterior era el esquema de esferas apiladas, que no correspondía a su pie. Se corrige además que la isóbara del 10 % bajo una zapata corrida llega a unos 6B (no 4B).
+
+- Corrección: la figura del bulbo de presiones (diapositiva `6:7` y libro) se limita a la carga puntual (`bulbo_puntual.webp`); se retira el panel de la zapata corrida porque aún no se ha visto en esa parte del curso.
+
+- Libro `07_distribucion.md`: la sección "Bulbo de presiones" ya no menciona zapatas; la referencia de 2B (cuadrada) y 6B (corrida) para el 10 % pasó al final de "Otras geometrías de carga", después de haber presentado esas geometrías.
