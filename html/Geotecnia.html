@@ -3546,11 +3546,12 @@
 				<section data-src="6:9">
 					<h3>ESFUERZO VERTICAL POR UNA CARGA LINEAL</h3>
 					<div class="txt">
-						<p>Solución de Boussinesq (1885)</p>
+						<p>Solución de Boussinesq (1885), carga \(q\) por unidad de longitud:</p>
+						$$\Delta\sigma_z=\frac{2q\,z^3}{\pi\,(x^2+z^2)^2}$$
 					</div>
-					<div class="figs"><img class="many" style="max-height:40vh;max-width:46%"
+					<div class="figs"><img class="many" style="max-height:34vh;max-width:46%"
 							src="images/6/s09_0538.webp" loading="lazy"><img class="many"
-							style="max-height:40vh;max-width:46%" src="images/6/s09_0539.webp" loading="lazy"></div>
+							style="max-height:34vh;max-width:46%" src="images/6/s09_0539.webp" loading="lazy"></div>
 				</section>
 				<section data-src="6:10">
 					<h3>PRINCIPO DE SUPERPOSICIÓN</h3>
@@ -3564,10 +3565,11 @@
 							<li>ESFUERZO VERTICAL POR UNA CARGA DE FRANJA (ancho finito-longitud infinita)</li>
 							<li>Solución de Boussinesq (1885)</li>
 						</ul>
+						<div style="font-size:0.62em">$$\Delta\sigma_z=\frac{q}{\pi}\left\{\tan^{-1}\!\left[\frac{z}{x-B/2}\right]-\tan^{-1}\!\left[\frac{z}{x+B/2}\right]-\frac{Bz\left[x^2-z^2-B^2/4\right]}{\left[x^2+z^2-B^2/4\right]^2+B^2z^2}\right\}$$</div>
+						<p style="font-size:0.62em">\(q\): presión uniforme, \(B\): ancho de la franja; los ángulos en radianes.</p>
 					</div>
-					<div class="figs"><img class="many" style="max-height:40vh;max-width:46%"
-							src="images/6/s11_0542.webp" loading="lazy"><img class="many"
-							style="max-height:40vh;max-width:46%" src="images/6/s11_0543.webp" loading="lazy"></div>
+					<div class="figs"><img class="one" style="max-height:34vh;max-width:70%"
+							src="images/6/s11_0542.webp" loading="lazy"></div>
 				</section>
 				<section data-src="6:12">
 					<div class="txt">
@@ -3585,11 +3587,14 @@
 				</section>
 				<section data-src="6:14">
 					<h3>ESFUERZO VERTICAL POR UNA CARGA CIRCULAR</h3>
-					<div class="txt">
-						<p>Solución de Boussinesq (1885)</p>
+					<div class="cols2">
+						<div class="txt">
+							<p>Solución de Boussinesq (1885). Bajo el centro de un área circular de radio \(R\) cargada con una presión \(q\):</p>
+							$$\Delta\sigma_z=q\left\{1-\left[\frac{1}{1+(R/z)^2}\right]^{3/2}\right\}$$
+							<p style="font-size:0.8em">Depende solo de \(z/R\). Fuera del eje se usan tablas o gráficas de factores de influencia.</p>
+						</div>
+						<div class="figs"><img class="one" style="max-height:58vh;max-width:70%" src="images/6/s14_0548.webp" loading="lazy"></div>
 					</div>
-					<div class="figs"><img class="one" style="max-height:58vh;max-width:92%"
-							src="images/6/s14_0548.webp" loading="lazy"></div>
 				</section>
 				<section data-src="6:15">
 					<h3>ESFUERZO VERTICAL POR UNA CARGA CIRCULAR</h3>
@@ -3599,11 +3604,14 @@
 				</section>
 				<section data-src="6:16">
 					<h3>ESFUERZO VERTICAL POR UNA CARGA RECTANGULAR</h3>
-					<div class="txt">
-						<p>Solución de Boussinesq (1885)</p>
+					<div class="cols2" style="grid-template-columns:1.35fr 0.65fr">
+						<div class="txt">
+							<p>Solución de Boussinesq (1885). Bajo una esquina de un área rectangular \(B\times L\) con presión \(q\): \(\Delta\sigma_z=q\,I\), con \(m=B/z\) y \(n=L/z\)</p>
+							<div style="font-size:0.6em">$$\begin{aligned}I=\frac{1}{4\pi}\Big[&\frac{2mn\sqrt{m^2+n^2+1}}{m^2+n^2+m^2n^2+1}\,\frac{m^2+n^2+2}{m^2+n^2+1}\\&+\tan^{-1}\frac{2mn\sqrt{m^2+n^2+1}}{m^2+n^2-m^2n^2+1}\Big]\end{aligned}$$</div>
+							<p style="font-size:0.7em">Si \(m^2n^2&gt;m^2+n^2+1\), el arco tangente se toma en el segundo cuadrante (se suma \(\pi\)). Para otros puntos se aplica superposición con rectángulos que tengan una esquina sobre la vertical del punto.</p>
+						</div>
+						<div class="figs"><img class="one" style="max-height:52vh;max-width:100%" src="images/6/s16_0551.webp" loading="lazy"></div>
 					</div>
-					<div class="figs"><img class="one" style="max-height:58vh;max-width:92%"
-							src="images/6/s16_0551.webp" loading="lazy"></div>
 				</section>
 				<section data-src="6:17">
 					<h3>ESFUERZO VERTICAL POR UNA CARGA RECTANGULAR</h3>
@@ -3632,6 +3640,19 @@
 							style="max-height:30vh;max-width:31%" src="images/6/s20_0558.webp" loading="lazy"><img
 							class="many" style="max-height:30vh;max-width:31%" src="images/6/s20_0559.webp"
 							loading="lazy"></div>
+				</section>
+				<section data-src="6:20b">
+					<h3>EJEMPLO: ÁREA IRREGULAR POR SUPERPOSICIÓN</h3>
+					<p>Una losa en L transmite \(q=150\) kPa. Calcule \(\Delta\sigma_z\) a \(z=4\) m bajo la esquina exterior \(P\).</p>
+					<div class="figs"><img class="one" style="max-height:38vh;max-width:100%;width:100%" src="images/6/area_irregular.webp" loading="lazy"></div>
+					<p style="font-size:0.85em">El área en L es la unión de \(R_1\) (6×8 m) y \(R_2\) (12×4 m), con esquina en \(P\). El rectángulo \(R_3\) (6×4 m) donde se cruzan se contó dos veces: se <strong>suma</strong> \(R_1\) y \(R_2\) y se <strong>resta</strong> \(R_3\).</p>
+				</section>
+				<section data-src="6:20c">
+					<h3>EJEMPLO: ÁREA IRREGULAR, SOLUCIÓN</h3>
+					<div class="tabla" style="font-size:0.7em"><table><thead><tr><th></th><th>\(B\times L\) (m)</th><th>\(m=B/z\)</th><th>\(n=L/z\)</th><th>\(I\)</th><th>signo</th></tr></thead><tbody><tr><td>\(R_1\)</td><td>6 × 8</td><td>1,5</td><td>2,0</td><td>0,2236</td><td>+</td></tr><tr><td>\(R_2\)</td><td>12 × 4</td><td>3,0</td><td>1,0</td><td>0,2034</td><td>+</td></tr><tr><td>\(R_3\)</td><td>6 × 4</td><td>1,5</td><td>1,0</td><td>0,1936</td><td>−</td></tr></tbody></table></div>
+					$$I_L=I_{R_1}+I_{R_2}-I_{R_3}=0{,}2236+0{,}2034-0{,}1936=0{,}2334$$
+					$$\Delta\sigma_z=q\,I_L=150\times0{,}2334=35{,}0\ \text{kPa}$$
+					<p class="nota">Comprobación: el rectángulo completo de 12×8 m daría 150×0,2378 = 35,7 kPa; la L es algo menor porque falta el cuadrante más alejado de \(P\).</p>
 				</section>
 				<section data-src="6:21">
 					<h3>CARTA DE INFLUENCIA POR PRESIONES VERTICALES</h3>

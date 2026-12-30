@@ -65,13 +65,19 @@ El bulbo de presiones dice hasta dónde llega la influencia de la obra, y la geo
 
 ## Otras geometrías de carga
 
-Integrando la solución de Boussinesq se obtienen expresiones para otras geometrías. Para una **carga lineal** $q$ por unidad de longitud:
+Integrando la solución de Boussinesq sobre el área cargada se obtienen expresiones para otras geometrías. En todas ellas $q$ es la presión uniforme aplicada en la superficie, salvo en la carga lineal, donde es una carga por unidad de longitud.
+
+### Carga lineal
+
+Para una **carga lineal** $q$ (kN/m) de longitud infinita, a una profundidad $z$ y a una distancia horizontal $x$ de la línea:
 
 $$
 \Delta\sigma_z=\frac{2q\,z^3}{\pi\,(x^2+z^2)^2}
 $$
 
-Para una **franja** de ancho $B$ con presión uniforme $q$, que representa una zapata corrida o un terraplén largo:
+### Carga de franja
+
+Para una **franja** de ancho $B$ y longitud infinita con presión uniforme $q$, que representa una zapata corrida o un terraplén largo:
 
 $$
 \Delta\sigma_z=\frac{q}{\pi}\left[\alpha+\sin\alpha\cos(\alpha+2\delta)\right]
@@ -83,11 +89,30 @@ $$
 \Delta\sigma_z=\frac{q}{\pi}\left\{\tan^{-1}\!\left[\frac{z}{x-B/2}\right]-\tan^{-1}\!\left[\frac{z}{x+B/2}\right]-\frac{Bz\left[x^2-z^2-(B^2/4)\right]}{\left[x^2+z^2-(B^2/4)\right]^2+B^2z^2}\right\}
 $$
 
- Bajo el centro de un **área circular** de radio $R$:
+con los ángulos en radianes, tomando el arco tangente en el cuadrante correcto.
+
+### Área circular
+
+Bajo el centro de un **área circular** de radio $R$ cargada con una presión $q$ (un tanque, un silo o un terraplén circular), la integración de Boussinesq tiene una solución cerrada:
 
 $$
 \Delta\sigma_z=q\left\{1-\left[\frac{1}{1+(R/z)^2}\right]^{3/2}\right\}
 $$
+
+El incremento depende solo de la relación $z/R$. Para puntos que no están bajo el centro no hay una expresión sencilla y se usan tablas o gráficas de factores de influencia {cite:p}`das_fundamentos_2001`.
+
+| $z/R$ | 0,5 | 1 | 1,5 | 2 | 2,5 | 3 | 4 | 5 |
+|---|---|---|---|---|---|---|---|---|
+| $\Delta\sigma_z/q$ | 0,9106 | 0,6465 | 0,4240 | 0,2845 | 0,1996 | 0,1462 | 0,0869 | 0,0572 |
+
+```{figure} images/6/s14_0548.webp
+:width: 30%
+:name: fig-circular
+
+Esfuerzo vertical bajo el centro de un área circular cargada. Fuente: Das (2001).
+```
+
+### Área rectangular
 
 Para un **área rectangular** de lados $B\times L$, el incremento bajo una esquina se expresa como $\Delta\sigma_z=q\,I$, donde el factor de influencia $I$ depende de $m=B/z$ y $n=L/z$ {cite:p}`das_fundamentos_2001`:
 
@@ -95,7 +120,7 @@ $$
 I=\frac{1}{4\pi}\left[\frac{2mn\sqrt{m^2+n^2+1}}{m^2+n^2+m^2n^2+1}\cdot\frac{m^2+n^2+2}{m^2+n^2+1}+\tan^{-1}\frac{2mn\sqrt{m^2+n^2+1}}{m^2+n^2-m^2n^2+1}\right]
 $$
 
-Para calcular el esfuerzo en cualquier otro punto, el área se divide en rectángulos que tengan una esquina sobre la vertical del punto, y se suman o restan sus contribuciones.
+Si $m^2n^2>m^2+n^2+1$ el arco tangente se toma en el segundo cuadrante (se suma $\pi$). Para calcular el esfuerzo en cualquier otro punto, el área se divide en rectángulos que tengan una esquina sobre la vertical del punto, y se suman o restan sus contribuciones.
 
 ```{figure} images/6/s16_0551.webp
 :width: 50%
@@ -123,6 +148,38 @@ El método 2:1 subestima el esfuerzo bajo el centro a poca profundidad y lo sobr
 :::
 
 Como referencia para la exploración, bajo el centro de una zapata cuadrada de ancho $B$ el incremento de esfuerzo cae por debajo del 10 % de la presión aplicada a una profundidad de aproximadamente $2B$, y bajo una zapata corrida a unos $6B$. Cuanto más extenso es el área cargada, más profundo llega el bulbo de presiones.
+
+### Áreas irregulares: superposición
+
+Un área de forma irregular se descompone en rectángulos con una esquina común sobre la vertical del punto donde se calcula el esfuerzo. Cada rectángulo que cubre una zona **cargada** se suma y cada uno que cubre una zona **sin carga** (o que fue contada dos veces) se resta. Como se trabaja con esfuerzos, que son lineales en la teoría elástica, el resultado es exacto.
+
+::::{admonition} Ejemplo resuelto: losa en L con superposición de rectángulos
+:class: note
+Una losa en forma de L transmite $q=150$ kPa al terreno (figura). Calcule el incremento de esfuerzo vertical a $z=4$ m bajo la esquina exterior $P$.
+
+**Descomposición:** el área en L es la unión de dos rectángulos con una esquina en $P$: $R_1$ de $6\times8$ m y $R_2$ de $12\times4$ m. El rectángulo de $6\times4$ m donde se cruzan, $R_3$, queda contado dos veces, por lo que se resta:
+
+$$
+I_L=I_{R_1}+I_{R_2}-I_{R_3}
+$$
+
+| Rectángulo | $B\times L$ (m) | $m=B/z$ | $n=L/z$ | $I$ | Signo |
+|---|---|---|---|---|---|
+| $R_1$ | $6\times8$ | 1,5 | 2,0 | 0,2236 | $+$ |
+| $R_2$ | $12\times4$ | 3,0 | 1,0 | 0,2034 | $+$ |
+| $R_3$ | $6\times4$ | 1,5 | 1,0 | 0,1936 | $-$ |
+
+$I_L=0{,}2236+0{,}2034-0{,}1936=0{,}2334$, de modo que $\Delta\sigma_z=150\times0{,}2334=35{,}0$ kPa.
+
+**Comprobación:** un rectángulo completo de $12\times8$ m con la misma presión daría $150\times0{,}2378=35{,}7$ kPa. El resultado de la L es algo menor, como debe ser, porque falta el cuadrante de $6\times4$ m más alejado de $P$.
+
+```{figure} images/6/area_irregular.webp
+:width: 100%
+:name: fig-area-irregular
+
+Descomposición de una losa en L en rectángulos con una esquina en el punto $P$: dos se suman y el traslape se resta.
+```
+::::
 
 ## Carta de influencia de Newmark
 
