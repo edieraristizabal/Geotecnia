@@ -183,3 +183,10 @@ Cada cambio al repositorio se anota aquí, el más reciente primero, con el form
 - Diapositiva `5:4` (Curvas esfuerzo-deformación): añadida la figura `curvas_esfuerzo_deformacion.webp` (`images/5/`) con las cuatro curvas: elástico, elastoplástico, elastoplástico con ablandamiento (F, R) y frágil; la lista pasa a la columna izquierda.
 
 - Libro `06_esfuerzos_efectivos.md`: nueva subsección "Flujo descendente" con la ecuación σ′ = zγ′ + izγw y un ejemplo resuelto de infiltración descendente (lámina de agua de 2 m sobre 5 m de arena limosa y grava drenante, Δh = 3 m, i = 0,6, σ′ = 75 kPa en la base frente a 45 kPa sin flujo), con la figura `flujo_descendente.webp` (`libro/images/5/`).
+
+### 2026-12-30 (esfuerzo por carga puntual)
+- Diapositiva `6:5` (259): rehecha sin el pantallazo repetido (la imagen `s05_0529` era una captura de la propia diapositiva con interfaz). Ahora muestra la figura `s05_0527` y las ecuaciones en LaTeX con la notación P e I1 (Δσz = (P/z²) I1; Δσx y Δσy de Das). Se corrigió "Boussinesq (1983)" a "(1885)" en todo el deck.
+- Libro `07_distribucion.md`: la carga puntual pasa de Q a P y de la forma 3Q/(2πz²)[...]^(5/2) a Δσz = (P/z²) I1, igual que la diapositiva; el ejemplo resuelto incluye la columna de I1; se añadió la forma de la franja en función de x, que es la que aparece en el deck.
+
+- Diapositiva `6:7` (261, Bulbo de presiones): se eliminó la captura con interfaz de PowerPoint (`s07_0534`) y la imagen de las esferas (`s07_0535`). Ahora muestra la figura propia `bulbo_isobaras.webp` (isóbaras de una carga puntual y de una zapata corrida, calculadas con las soluciones de Boussinesq) y una diapositiva nueva `6:7b` con la tabla de I1 en HTML.
+- Libro `07_distribucion.md`: la figura del bulbo de presiones pasa a ser `bulbo_isobaras.webp`; la figura anterior era el esquema de esferas apiladas, que no correspondía a su pie. Se corrige además que la isóbara del 10 % bajo una zapata corrida llega a unos 6B (no 4B).

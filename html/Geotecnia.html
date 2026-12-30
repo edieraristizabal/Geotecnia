@@ -3504,15 +3504,16 @@
 				</section>
 				<section data-src="6:5">
 					<h3>ESFUERZO POR UNA CARGA PUNTUAL</h3>
-					<div class="txt">
-						<p>Solución de Boussinesq (1983):</p>
+					<p>Solución de Boussinesq (1885):</p>
+					<div class="cols2" style="grid-template-columns:1.05fr 0.95fr">
+						<div class="figs"><img class="one" style="max-height:60vh;max-width:100%;width:100%" src="images/6/s05_0527.webp" loading="lazy"></div>
+						<div class="txt small">
+							<div style="font-size:0.7em">$$\Delta\sigma_z=\frac{P}{z^2}\,I_1\qquad I_1=\frac{3}{2\pi}\,\frac{1}{\left[(r/z)^2+1\right]^{5/2}}$$</div>
+							<p style="font-size:0.72em">donde \(r=\sqrt{x^2+y^2}\), \(L=\sqrt{r^2+z^2}\) y \(\mu\) es la relación de Poisson. Los esfuerzos horizontales dependen además de \(\mu\):</p>
+							<div style="font-size:0.58em">$$\Delta\sigma_x=\frac{P}{2\pi}\left\{\frac{3x^2z}{L^5}-(1-2\mu)\left[\frac{x^2-y^2}{L\,r^2(L+z)}+\frac{y^2z}{L^3r^2}\right]\right\}$$
+							$$\Delta\sigma_y=\frac{P}{2\pi}\left\{\frac{3y^2z}{L^5}-(1-2\mu)\left[\frac{y^2-x^2}{L\,r^2(L+z)}+\frac{x^2z}{L^3r^2}\right]\right\}$$</div>
+						</div>
 					</div>
-					<div class="figs"><img class="many" style="max-height:26vh;max-width:46%"
-							src="images/6/s05_0527.webp" loading="lazy"><img class="many"
-							style="max-height:26vh;max-width:46%" src="images/6/s05_0528.webp" loading="lazy"><img
-							class="many" style="max-height:26vh;max-width:46%" src="images/6/s05_0529.webp"
-							loading="lazy"><img class="many" style="max-height:26vh;max-width:46%"
-							src="images/6/s05_0530.webp" loading="lazy"></div>
 					<p class="fuente">Fuente: Das (1999)</p>
 				</section>
 				<section data-src="6:6">
@@ -3526,12 +3527,15 @@
 				</section>
 				<section data-src="6:7">
 					<h3>BULBO DE PRESIONES</h3>
-					<div class="txt">
-						<p>Isóbaras = líneas de igual presión</p>
-					</div>
-					<div class="figs"><img class="many" style="max-height:40vh;max-width:46%"
-							src="images/6/s07_0534.webp" loading="lazy"><img class="many"
-							style="max-height:40vh;max-width:46%" src="images/6/s07_0535.webp" loading="lazy"></div>
+					<p>Isóbaras = líneas de igual presión</p>
+					<div class="figs"><img class="one" style="max-height:62vh;max-width:100%;width:100%" src="images/6/bulbo_isobaras.webp" loading="lazy"></div>
+				</section>
+				<section data-src="6:7b">
+					<h3>FACTOR DE INFLUENCIA \(I_1\) PARA CARGA PUNTUAL</h3>
+					<p>\(\Delta\sigma_z=\dfrac{P}{z^2}I_1\), con \(I_1=\dfrac{3}{2\pi}\dfrac{1}{\left[(r/z)^2+1\right]^{5/2}}\)</p>
+					<div class="tabla" style="font-size:0.62em"><table><tr><th>\(r/z\)</th><td>0,0</td><td>0,1</td><td>0,2</td><td>0,3</td><td>0,4</td><td>0,5</td><td>0,6</td><td>0,7</td></tr><tr><th>\(I_1\)</th><td>0,4775</td><td>0,4657</td><td>0,4329</td><td>0,3849</td><td>0,3295</td><td>0,2733</td><td>0,2214</td><td>0,1762</td></tr></table></div>
+					<div class="tabla" style="font-size:0.62em"><table><tr><th>\(r/z\)</th><td>0,8</td><td>0,9</td><td>1,0</td><td>1,5</td><td>2,0</td><td>3,0</td><td>4,0</td><td>5,0</td></tr><tr><th>\(I_1\)</th><td>0,1386</td><td>0,1083</td><td>0,0844</td><td>0,0251</td><td>0,0085</td><td>0,0015</td><td>0,0004</td><td>0,0001</td></tr></table></div>
+					<p class="nota">\(I_1\) cae por debajo de 0,01 para \(r/z>2\): a esa distancia lateral la carga puntual ya casi no se siente.</p>
 				</section>
 				<section data-src="6:8">
 					<h3>ESFUERZO POR UNA CARGA PUNTUAL</h3>
@@ -3542,7 +3546,7 @@
 				<section data-src="6:9">
 					<h3>ESFUERZO VERTICAL POR UNA CARGA LINEAL</h3>
 					<div class="txt">
-						<p>Solución de Boussinesq (1983)</p>
+						<p>Solución de Boussinesq (1885)</p>
 					</div>
 					<div class="figs"><img class="many" style="max-height:40vh;max-width:46%"
 							src="images/6/s09_0538.webp" loading="lazy"><img class="many"
@@ -3558,7 +3562,7 @@
 					<div class="txt">
 						<ul>
 							<li>ESFUERZO VERTICAL POR UNA CARGA DE FRANJA (ancho finito-longitud infinita)</li>
-							<li>Solución de Boussinesq (1983)</li>
+							<li>Solución de Boussinesq (1885)</li>
 						</ul>
 					</div>
 					<div class="figs"><img class="many" style="max-height:40vh;max-width:46%"
@@ -3582,7 +3586,7 @@
 				<section data-src="6:14">
 					<h3>ESFUERZO VERTICAL POR UNA CARGA CIRCULAR</h3>
 					<div class="txt">
-						<p>Solución de Boussinesq (1983)</p>
+						<p>Solución de Boussinesq (1885)</p>
 					</div>
 					<div class="figs"><img class="one" style="max-height:58vh;max-width:92%"
 							src="images/6/s14_0548.webp" loading="lazy"></div>
@@ -3596,7 +3600,7 @@
 				<section data-src="6:16">
 					<h3>ESFUERZO VERTICAL POR UNA CARGA RECTANGULAR</h3>
 					<div class="txt">
-						<p>Solución de Boussinesq (1983)</p>
+						<p>Solución de Boussinesq (1885)</p>
 					</div>
 					<div class="figs"><img class="one" style="max-height:58vh;max-width:92%"
 							src="images/6/s16_0551.webp" loading="lazy"></div>

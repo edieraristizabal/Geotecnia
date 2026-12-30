@@ -18,13 +18,13 @@ Como las ecuaciones son lineales, se cumple el **principio de superposición**: 
 
 ## Carga puntual: solución de Boussinesq
 
-Boussinesq (1885) obtuvo el incremento de esfuerzo vertical a una profundidad $z$ y a una distancia horizontal $r$ de una carga puntual $Q$ aplicada en la superficie:
+Boussinesq (1885) obtuvo el incremento de esfuerzo vertical a una profundidad $z$ y a una distancia horizontal $r$ de una carga puntual $P$ aplicada en la superficie:
 
 $$
-\Delta\sigma_z=\frac{3Q}{2\pi z^2}\left[\frac{1}{1+(r/z)^2}\right]^{5/2}
+\Delta\sigma_z=\frac{P}{z^2}\,I_1\qquad I_1=\frac{3}{2\pi}\,\frac{1}{\left[(r/z)^2+1\right]^{5/2}}
 $$
 
-El esfuerzo vertical no depende de las constantes elásticas del medio; solo depende de la geometría. Disminuye con el cuadrado de la profundidad bajo la carga y se dispersa lateralmente.
+donde $r=\sqrt{x^2+y^2}$ es la distancia horizontal al punto de aplicación de la carga y $I_1$ es el factor de influencia. Los esfuerzos horizontales $\Delta\sigma_x$ y $\Delta\sigma_y$ también se pueden calcular, pero dependen además de la relación de Poisson $\mu$. El esfuerzo vertical no depende de las constantes elásticas del medio; solo depende de la geometría. Disminuye con el cuadrado de la profundidad bajo la carga y se dispersa lateralmente.
 
 ```{figure} images/6/s05_0527.webp
 :width: 55%
@@ -37,25 +37,25 @@ Esfuerzo vertical bajo una carga puntual. Fuente: Das (2001).
 :class: note
 Una torre transmite una carga concentrada de 500 kN. Calcule el incremento de esfuerzo vertical a 3 m de profundidad, directamente bajo la carga y a 1, 2 y 3 m de distancia horizontal.
 
-Bajo la carga ($r=0$): $\Delta\sigma_z=3(500)/(2\pi\cdot9)=26{,}5$ kPa.
+Con $P=500$ kN y $z=3$ m, $P/z^2=500/9=55{,}6$ kPa. Bajo la carga ($r=0$): $I_1=3/(2\pi)=0{,}4775$ y $\Delta\sigma_z=55{,}6\times0{,}4775=26{,}5$ kPa.
 
-| $r$ (m) | $r/z$ | $[1/(1+(r/z)^2)]^{5/2}$ | $\Delta\sigma_z$ (kPa) |
+| $r$ (m) | $r/z$ | $I_1$ | $\Delta\sigma_z=(P/z^2)I_1$ (kPa) |
 |---|---|---|---|
-| 0 | 0 | 1,000 | 26,5 |
-| 1 | 0,33 | 0,768 | 20,4 |
-| 2 | 0,67 | 0,399 | 10,6 |
-| 3 | 1,00 | 0,177 | 4,7 |
+| 0 | 0 | 0,4775 | 26,5 |
+| 1 | 0,33 | 0,3669 | 20,4 |
+| 2 | 0,67 | 0,1904 | 10,6 |
+| 3 | 1,00 | 0,0844 | 4,7 |
 :::
 
 ## Bulbo de presiones
 
-Las curvas que unen los puntos de igual incremento de esfuerzo se denominan **isóbaras**, y el volumen que encierran forma el **bulbo de presiones**. Bajo una zapata cuadrada de ancho $B$, el incremento de esfuerzo cae por debajo del 10 % de la presión aplicada a una profundidad de aproximadamente $2B$; bajo una zapata corrida, a unos $4B$. Esta zona es la que se ve afectada por la carga, y es la que debe investigarse en la exploración: la NSR-10 relaciona la profundidad mínima de los sondeos con el ancho de la cimentación y con la profundidad a la que el incremento de esfuerzo se vuelve despreciable.
+Las curvas que unen los puntos de igual incremento de esfuerzo se denominan **isóbaras**, y el volumen que encierran forma el **bulbo de presiones**. Bajo una zapata cuadrada de ancho $B$, el incremento de esfuerzo cae por debajo del 10 % de la presión aplicada a una profundidad de aproximadamente $2B$; bajo una zapata corrida, a unos $6B$. Esta zona es la que se ve afectada por la carga, y es la que debe investigarse en la exploración: la NSR-10 relaciona la profundidad mínima de los sondeos con el ancho de la cimentación y con la profundidad a la que el incremento de esfuerzo se vuelve despreciable.
 
-```{figure} images/6/s07_0535.webp
-:width: 50%
+```{figure} images/6/bulbo_isobaras.webp
+:width: 100%
 :name: fig-bulbo
 
-Bulbo de presiones bajo una cimentación.
+Isóbaras del incremento de esfuerzo vertical bajo una carga puntual de 1000 kN (izquierda) y bajo una zapata corrida de 2 m de ancho (derecha). En la zapata corrida la isóbara de $0{,}1q$ llega a unos $6B$ de profundidad.
 ```
 
 :::{admonition} El bulbo de presiones y la geología
@@ -77,7 +77,13 @@ $$
 \Delta\sigma_z=\frac{q}{\pi}\left[\alpha+\sin\alpha\cos(\alpha+2\delta)\right]
 $$
 
-donde $\alpha$ y $\delta$ son los ángulos que definen la posición del punto respecto a los bordes de la franja. Bajo el centro de un **área circular** de radio $R$:
+donde $\alpha$ y $\delta$ son los ángulos que definen la posición del punto respecto a los bordes de la franja. Para un punto a una profundidad $z$ y a una distancia horizontal $x$ del eje de la franja, la misma solución se escribe:
+
+$$
+\Delta\sigma_z=\frac{q}{\pi}\left\{\tan^{-1}\!\left[\frac{z}{x-B/2}\right]-\tan^{-1}\!\left[\frac{z}{x+B/2}\right]-\frac{Bz\left[x^2-z^2-(B^2/4)\right]}{\left[x^2+z^2-(B^2/4)\right]^2+B^2z^2}\right\}
+$$
+
+ Bajo el centro de un **área circular** de radio $R$:
 
 $$
 \Delta\sigma_z=q\left\{1-\left[\frac{1}{1+(R/z)^2}\right]^{3/2}\right\}
