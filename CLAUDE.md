@@ -201,3 +201,6 @@ Cada cambio al repositorio se anota aquí, el más reciente primero, con el form
 
 ### 2026-12-30 (ejemplo con la carta de Newmark)
 - Deck: nueva diapositiva `6:22b` con la solución numérica del ejemplo de la zapata 3×3 m / 660 kN (figura propia `newmark_ej.webp`, carta con la planta a escala AB = z; M ≈ 48, Δσz ≈ 17,6 kPa, comprobado con rectángulos de esquina). Libro `07_distribucion.md`: ejemplo resuelto con la misma figura en la sección de la carta de Newmark.
+
+### 2026-12-30 (solución del ejemplo de la diapositiva 275)
+- Deck: nueva diapositiva `6:20a` (276) con la solución del ejemplo del área con semicírculo (q = 150 kPa, z = 3 m, punto A en el centro del semicírculo): semicírculo R = 1,5 m (21,3 kPa) + rectángulo 8×3 m como dos de 8×1,5 m con esquina en A (41,0 kPa) = 62,3 kPa.
