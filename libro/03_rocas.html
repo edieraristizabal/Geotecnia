@@ -1,0 +1,2711 @@
+
+<!DOCTYPE html>
+
+
+<html lang="es" data-content_root="./" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Mecánica de rocas: el macizo rocoso y su clasificación &#8212; Geotecnia para geólogos</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
+
+    <script src="_static/documentation_options.js?v=78d55cf8"></script>
+    <script src="_static/doctools.js?v=9a2dae69"></script>
+    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="_static/copybutton.js?v=f281be69"></script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'Haz clic para mostrar';</script>
+    <script>let toggleHintHide = 'Haz clic para ocultar';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="_static/togglebutton.js?v=b8b12719"></script>
+    <script async="async" kind="hypothesis" src="https://hypothes.is/embed.js"></script>
+    <script src="_static/translations.js?v=d190bf04"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="_static/design-tabs.js?v=fcb327ea"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = '03_rocas';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="canonical" href="https://edieraristizabal.github.io/Geotecnia/libro/03_rocas.html" />
+    <link rel="index" title="Índice" href="genindex.html" />
+    <link rel="search" title="Búsqueda" href="search.html" />
+    <link rel="next" title="El agua en el suelo y en el macizo rocoso" href="04_agua.html" />
+    <link rel="prev" title="Mecánica de suelos: origen, descripción y clasificación" href="02_suelos.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="es"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="_static/searchtools.js"></script>
+    <script src="_static/language_data.js"></script>
+    <script src="searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Saltar al contenido principal</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Volver arriba</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search this book..."
+         aria-label="Search this book..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Advertencia de versión"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Navegación del sitio">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Búsqueda</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Búsqueda</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="En esta página">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="intro.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="_static/logo.png" class="logo__image only-light" alt="Geotecnia para geólogos - Home"/>
+    <img src="_static/logo.png" class="logo__image only-dark pst-js-only" alt="Geotecnia para geólogos - Home"/>
+  
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Búsqueda</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="intro.html">
+                    Geotecnia para geólogos
+                </a>
+            </li>
+        </ul>
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Parte I: Los materiales geológicos</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="01_introduccion.html">Introducción a la geotecnia</a></li>
+<li class="toctree-l1"><a class="reference internal" href="04b_marco_normativo.html">Marco normativo colombiano</a></li>
+<li class="toctree-l1"><a class="reference internal" href="02_suelos.html">Mecánica de suelos: origen, descripción y clasificación</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">Mecánica de rocas: el macizo rocoso y su clasificación</a></li>
+<li class="toctree-l1"><a class="reference internal" href="04_agua.html">El agua en el suelo y en el macizo rocoso</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Parte II: Esfuerzos y deformaciones</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="05_esfuerzos.html">Estado de esfuerzos</a></li>
+<li class="toctree-l1"><a class="reference internal" href="06_esfuerzos_efectivos.html">Esfuerzos efectivos</a></li>
+<li class="toctree-l1"><a class="reference internal" href="07_distribucion.html">Distribución de esfuerzos verticales</a></li>
+<li class="toctree-l1"><a class="reference internal" href="08_compactacion.html">Compactación</a></li>
+<li class="toctree-l1"><a class="reference internal" href="09_consolidacion.html">Consolidación y asentamientos</a></li>
+<li class="toctree-l1"><a class="reference internal" href="10_cimentaciones.html">Cimentaciones</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Parte III: Resistencia</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="11_resistencia_corte.html">Resistencia al cortante de los suelos</a></li>
+<li class="toctree-l1"><a class="reference internal" href="12_resistencia_rocas.html">Resistencia de las rocas y de los macizos rocosos</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Parte IV: Laderas y estructuras de contención</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="13_movimientos_masa.html">Movimientos en masa</a></li>
+<li class="toctree-l1"><a class="reference internal" href="14_estabilidad.html">Estabilidad de laderas y taludes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="15_empujes.html">Empujes de tierras y muros de contención</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Apéndices</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="A_ensayos.html">Apéndice: ensayos geotécnicos</a></li>
+<li class="toctree-l1"><a class="reference internal" href="referencias.html">Referencias</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-source-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Source repositories">
+    <i class="fab fa-github"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="https://github.com/edieraristizabal/Geotecnia" target="_blank"
+   class="btn btn-sm btn-source-repository-button dropdown-item"
+   title="Repositorio de origen"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fab fa-github"></i>
+  </span>
+<span class="btn__text-container">Repository</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li><a href="https://github.com/edieraristizabal/Geotecnia/edit/main/libro/03_rocas.md" target="_blank"
+   class="btn btn-sm btn-source-edit-button dropdown-item"
+   title="Suggest edit"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-pencil-alt"></i>
+  </span>
+<span class="btn__text-container">Suggest edit</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li><a href="https://github.com/edieraristizabal/Geotecnia/issues/new?title=Issue%20on%20page%20%2F03_rocas.html&body=Your%20issue%20content%20here." target="_blank"
+   class="btn btn-sm btn-source-issues-button dropdown-item"
+   title="Abrir un problema"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-lightbulb"></i>
+  </span>
+<span class="btn__text-container">Open issue</span>
+</a>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Descarga esta pagina">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="_sources/03_rocas.md" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Descargar archivo fuente"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.md</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Imprimir en PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Modo de pantalla completa"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Tema" data-bs-title="Tema"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Claro"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Oscuro"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="Sistema"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Mecánica de rocas: el macizo rocoso y su clasificación</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contenido </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#roca-intacta-y-macizo-rocoso">Roca intacta y macizo rocoso</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#que-se-describe-en-cada-ambito">Qué se describe en cada ámbito</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#la-matriz-rocosa">La matriz rocosa</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#las-discontinuidades">Las discontinuidades</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#tipos-de-discontinuidades">Tipos de discontinuidades</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#parametros-isrm-y-como-se-cuantifican">Parámetros ISRM y cómo se cuantifican</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#orientacion">Orientación</a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#espaciado">Espaciado</a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#continuidad-o-persistencia">Continuidad o persistencia</a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#rugosidad">Rugosidad</a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#resistencia-de-las-paredes">Resistencia de las paredes</a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#abertura">Abertura</a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#relleno">Relleno</a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#filtraciones">Filtraciones</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#el-macizo-rocoso">El macizo rocoso</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#numero-de-familias">Número de familias</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#forma-y-tamano-de-los-bloques">Forma y tamaño de los bloques</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#intensidad-de-fracturacion">Intensidad de fracturación</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#rock-quality-designation-rqd">Rock Quality Designation (RQD)</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#como-se-mide">Cómo se mide</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#clasificacion">Clasificación</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#rock-mass-rating-rmr">Rock Mass Rating (RMR)</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#parametros-a1-a-a5">Parámetros A1 a A5</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#parametro-a6-ajuste-por-orientacion">Parámetro A6: ajuste por orientación</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#clases-y-recomendaciones">Clases y recomendaciones</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#indice-q">Índice Q</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#los-seis-factores">Los seis factores</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#clasificacion-del-macizo">Clasificación del macizo</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#soporte-recomendado-segun-q">Soporte recomendado según Q</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#geological-strength-index-gsi">Geological Strength Index (GSI)</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#los-dos-factores-del-gsi">Los dos factores del GSI</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#valores-y-clases">Valores y clases</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#cuantificacion-del-gsi">Cuantificación del GSI</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#del-macizo-al-modelo-geotecnico">Del macizo al modelo geotécnico</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#lecturas-recomendadas">Lecturas recomendadas</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ejercicios">Ejercicios</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="mecanica-de-rocas-el-macizo-rocoso-y-su-clasificacion">
+<span id="cap-rocas"></span><h1>Mecánica de rocas: el macizo rocoso y su clasificación<a class="headerlink" href="#mecanica-de-rocas-el-macizo-rocoso-y-su-clasificacion" title="Link to this heading">#</a></h1>
+<div class="admonition important">
+<p class="admonition-title">Importante</p>
+<p><strong>Objetivos de aprendizaje</strong></p>
+<ul class="simple">
+<li><p>Diferenciar la roca intacta del macizo rocoso y explicar por qué las discontinuidades controlan el comportamiento de este último.</p></li>
+<li><p>Distinguir las características de la matriz rocosa, de las discontinuidades y del macizo, y la escala con que se describe cada una.</p></li>
+<li><p>Describir los tipos de discontinuidades y cuantificar sus parámetros con las tablas de la ISRM.</p></li>
+<li><p>Calcular el RQD y clasificar un macizo con los sistemas RMR, Q y GSI, e interpretar el soporte recomendado por cada uno.</p></li>
+<li><p>Construir un modelo geotécnico de un macizo rocoso a partir de la información geológica.</p></li>
+</ul>
+</div>
+<section id="roca-intacta-y-macizo-rocoso">
+<h2>Roca intacta y macizo rocoso<a class="headerlink" href="#roca-intacta-y-macizo-rocoso" title="Link to this heading">#</a></h2>
+<p>La mecánica de rocas distingue dos objetos de estudio. La <strong>roca intacta</strong>, o matriz rocosa, es el material sin discontinuidades que se ensaya en el laboratorio en probetas de pocos centímetros. Puede idealizarse como un medio continuo, homogéneo, isotrópico y elástico lineal. El <strong>macizo rocoso</strong> es el conjunto de bloques de roca intacta separados físicamente por discontinuidades (diaclasas, fallas, planos de estratificación, foliación) que pueden contener o no material de relleno. Mecánicamente, el macizo es un medio discontinuo, heterogéneo, anisotrópico y no elástico, con una resistencia a la tracción que en la práctica puede considerarse nula.</p>
+<figure class="align-default" id="fig-roca-macizo">
+<a class="reference internal image-reference" href="_images/s03_0356.webp"><img alt="_images/s03_0356.webp" src="_images/s03_0356.webp" style="width: 60%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figura 18 </span><span class="caption-text">Roca intacta frente a macizo rocoso: el cambio de escala introduce las discontinuidades.</span><a class="headerlink" href="#fig-roca-macizo" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<p>Las propiedades mecánicas e hidráulicas del macizo están gobernadas por las de la roca intacta y, sobre todo, por el número, la orientación, la naturaleza y las condiciones de las discontinuidades. Una cuarcita con resistencia a la compresión de 200 MPa puede formar un talud inestable si tiene un sistema de diaclasas persistentes que buzan hacia la cara del corte. Una lutita débil puede ser estable si su estratificación es favorable. Esta es la razón por la que la mecánica de rocas aplicada es, en buena medida, geología estructural cuantitativa.</p>
+<section id="que-se-describe-en-cada-ambito">
+<h3>Qué se describe en cada ámbito<a class="headerlink" href="#que-se-describe-en-cada-ambito" title="Link to this heading">#</a></h3>
+<p>Para describir un macizo rocoso se separan tres ámbitos de estudio: la matriz rocosa, las discontinuidades y el macizo en conjunto. Cada uno tiene sus propias características, que se observan o miden con métodos distintos y se expresan con escalas normalizadas. La <a class="reference internal" href="#tab-caracteristicas"><span class="std std-numref">Tabla 1</span></a> reúne todas ellas; las secciones siguientes desarrollan la escala de cada una.</p>
+<div class="pst-scrollable-table-container"><table class="table" id="tab-caracteristicas">
+<caption><span class="caption-number">Tabla 1 </span><span class="caption-text">Características de la matriz rocosa, de las discontinuidades y del macizo, con su método de determinación y su escala de clasificación.</span><a class="headerlink" href="#tab-caracteristicas" title="Link to this table">#</a></caption>
+<colgroup>
+<col style="width: 14.0%" />
+<col style="width: 22.0%" />
+<col style="width: 34.0%" />
+<col style="width: 30.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Ámbito</p></th>
+<th class="head"><p>Característica o propiedad</p></th>
+<th class="head"><p>Método de determinación</p></th>
+<th class="head"><p>Clasificación o escala</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Matriz rocosa</p></td>
+<td><p>Identificación (litología, mineralogía, textura, color)</p></td>
+<td><p>Observación visual y con lupa</p></td>
+<td><p>Clasificación geológica y geotécnica</p></td>
+</tr>
+<tr class="row-odd"><td><p>Matriz rocosa</p></td>
+<td><p>Meteorización</p></td>
+<td><p>Observación visual</p></td>
+<td><p>Grados de meteorización ISRM (I a VI)</p></td>
+</tr>
+<tr class="row-even"><td><p>Matriz rocosa</p></td>
+<td><p>Resistencia a la compresión simple, <span class="math notranslate nohighlight">\(\sigma_{ci}\)</span></p></td>
+<td><p>Índices de campo (picota, martillo de Schmidt), carga puntual y ensayo uniaxial de laboratorio</p></td>
+<td><p>Clases de resistencia ISRM (R0 a R6)</p></td>
+</tr>
+<tr class="row-odd"><td><p>Matriz rocosa</p></td>
+<td><p>Peso unitario, porosidad, velocidad de ondas, módulo de Young y relación de Poisson</p></td>
+<td><p>Ensayos de laboratorio</p></td>
+<td><p>Valores numéricos (kN/m³, %, m/s, GPa)</p></td>
+</tr>
+<tr class="row-even"><td><p>Discontinuidades</p></td>
+<td><p>Orientación (dirección de buzamiento y buzamiento)</p></td>
+<td><p>Medida directa con brújula de geólogo</p></td>
+<td><p>Notación <span class="math notranslate nohighlight">\(\alpha/\beta\)</span> y proyección estereográfica</p></td>
+</tr>
+<tr class="row-odd"><td><p>Discontinuidades</p></td>
+<td><p>Espaciado</p></td>
+<td><p>Medidas de campo con cinta métrica</p></td>
+<td><p>Siete clases ISRM</p></td>
+</tr>
+<tr class="row-even"><td><p>Discontinuidades</p></td>
+<td><p>Continuidad o persistencia</p></td>
+<td><p>Medidas de campo</p></td>
+<td><p>Cinco clases ISRM</p></td>
+</tr>
+<tr class="row-odd"><td><p>Discontinuidades</p></td>
+<td><p>Rugosidad</p></td>
+<td><p>Observación y comparación con perfiles estándar</p></td>
+<td><p>Nueve clases ISRM y JRC (0 a 20)</p></td>
+</tr>
+<tr class="row-even"><td><p>Discontinuidades</p></td>
+<td><p>Resistencia de las paredes</p></td>
+<td><p>Martillo de Schmidt, picota</p></td>
+<td><p>JCS y clases R0 a R6</p></td>
+</tr>
+<tr class="row-odd"><td><p>Discontinuidades</p></td>
+<td><p>Abertura</p></td>
+<td><p>Medidas de campo</p></td>
+<td><p>Clases de abertura (Barton, 1978)</p></td>
+</tr>
+<tr class="row-even"><td><p>Discontinuidades</p></td>
+<td><p>Relleno</p></td>
+<td><p>Observación y medidas de campo</p></td>
+<td><p>Tipo, espesor, resistencia y meteorización del relleno</p></td>
+</tr>
+<tr class="row-odd"><td><p>Discontinuidades</p></td>
+<td><p>Filtraciones</p></td>
+<td><p>Observación</p></td>
+<td><p>Seis clases ISRM</p></td>
+</tr>
+<tr class="row-even"><td><p>Macizo</p></td>
+<td><p>Número de familias</p></td>
+<td><p>Medidas de campo</p></td>
+<td><p>Índice <span class="math notranslate nohighlight">\(J_n\)</span> del sistema Q</p></td>
+</tr>
+<tr class="row-odd"><td><p>Macizo</p></td>
+<td><p>Tamaño y forma de los bloques</p></td>
+<td><p>Medidas de campo</p></td>
+<td><p>Clases de tamaño (<span class="math notranslate nohighlight">\(J_v\)</span>) y seis formas de bloque</p></td>
+</tr>
+<tr class="row-even"><td><p>Macizo</p></td>
+<td><p>Intensidad de fracturación</p></td>
+<td><p>Testigos de perforación y conteo en afloramiento</p></td>
+<td><p>RQD, frecuencia <span class="math notranslate nohighlight">\(\lambda\)</span> y <span class="math notranslate nohighlight">\(J_v\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>Macizo</p></td>
+<td><p>Grado de meteorización</p></td>
+<td><p>Observación del perfil</p></td>
+<td><p>Grados de meteorización ISRM (I a VI)</p></td>
+</tr>
+<tr class="row-even"><td><p>Macizo</p></td>
+<td><p>Calidad global</p></td>
+<td><p>Observaciones de campo y ensayos</p></td>
+<td><p>RMR, Q y GSI</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>En la práctica, la matriz rocosa se describe una vez por unidad litológica, las discontinuidades se describen por familias y por estructuras singulares, y el macizo se describe por unidad de comportamiento homogéneo. Esa jerarquía es el hilo conductor del capítulo.</p>
+</section>
+</section>
+<section id="la-matriz-rocosa">
+<h2>La matriz rocosa<a class="headerlink" href="#la-matriz-rocosa" title="Link to this heading">#</a></h2>
+<p>La identificación de la matriz comprende la litología, la mineralogía, la textura y el tamaño de grano, el color y la fábrica (isótropa o con foliación). Estas observaciones son el trabajo habitual del geólogo y determinan buena parte del comportamiento esperado: una roca con minerales de arcilla o micas orientadas es más anisótropa y menos durable que una con textura granular entrelazada.</p>
+<p>Las propiedades ingenieriles de la matriz se agrupan en propiedades índice (peso unitario, porosidad, humedad, durabilidad), de resistencia (compresión simple <span class="math notranslate nohighlight">\(\sigma_{ci}\)</span>, tracción, parámetros de Mohr-Coulomb) y de deformabilidad (módulo de Young <span class="math notranslate nohighlight">\(E\)</span>, relación de Poisson <span class="math notranslate nohighlight">\(\nu\)</span>, velocidad de ondas <span class="math notranslate nohighlight">\(V_p\)</span> y <span class="math notranslate nohighlight">\(V_s\)</span>). La más usada para clasificar es la resistencia a la compresión simple, que <span class="bibtex-citation" id="id1">ISRM [<a class="reference internal" href="referencias.html#id29" title="ISRM. Suggested methods for the quantitative description of discontinuities in rock masses. International Journal of Rock Mechanics and Mining Sciences &amp; Geomechanics Abstracts, 15:319–368, 1978.">1978</a>]</span> clasifica en siete clases estimables en campo (<a class="reference internal" href="#tab-resistencia-roca"><span class="std std-numref">Tabla 2</span></a>).</p>
+<div class="pst-scrollable-table-container"><table class="table" id="tab-resistencia-roca">
+<caption><span class="caption-number">Tabla 2 </span><span class="caption-text">Clasificación de la resistencia de la roca intacta (ISRM, 1978) con su identificación en campo.</span><a class="headerlink" href="#tab-resistencia-roca" title="Link to this table">#</a></caption>
+<colgroup>
+<col style="width: 8.0%" />
+<col style="width: 18.0%" />
+<col style="width: 16.0%" />
+<col style="width: 58.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Clase</p></th>
+<th class="head"><p>Descripción</p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(\sigma_{ci}\)</span> (MPa)</p></th>
+<th class="head"><p>Identificación en campo</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>R0</p></td>
+<td><p>Extremadamente blanda</p></td>
+<td><p>0,25 a 1</p></td>
+<td><p>Se marca con la uña</p></td>
+</tr>
+<tr class="row-odd"><td><p>R1</p></td>
+<td><p>Muy blanda</p></td>
+<td><p>1 a 5</p></td>
+<td><p>Se desmenuza con golpes firmes de la punta de la picota; se raya con navaja</p></td>
+</tr>
+<tr class="row-even"><td><p>R2</p></td>
+<td><p>Blanda</p></td>
+<td><p>5 a 25</p></td>
+<td><p>Se raya con dificultad con la navaja; golpes firmes de picota dejan marcas superficiales</p></td>
+</tr>
+<tr class="row-odd"><td><p>R3</p></td>
+<td><p>Moderadamente dura</p></td>
+<td><p>25 a 50</p></td>
+<td><p>No se raya con la navaja; una muestra se rompe con un golpe firme del martillo</p></td>
+</tr>
+<tr class="row-even"><td><p>R4</p></td>
+<td><p>Dura</p></td>
+<td><p>50 a 100</p></td>
+<td><p>La muestra se rompe con más de un golpe del martillo</p></td>
+</tr>
+<tr class="row-odd"><td><p>R5</p></td>
+<td><p>Muy dura</p></td>
+<td><p>100 a 250</p></td>
+<td><p>Se necesitan muchos golpes del martillo para romper la muestra</p></td>
+</tr>
+<tr class="row-even"><td><p>R6</p></td>
+<td><p>Extremadamente dura</p></td>
+<td><p>Más de 250</p></td>
+<td><p>Solo se astilla con el martillo</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>La meteorización degrada la matriz y las paredes de las discontinuidades. Se describe con seis grados (<a class="reference internal" href="#tab-meteorizacion"><span class="std std-numref">Tabla 3</span></a>) que se aplican tanto a la roca como al macizo y que se relacionan con los perfiles de meteorización estudiados en el capítulo de suelos.</p>
+<div class="pst-scrollable-table-container"><table class="table" id="tab-meteorizacion">
+<caption><span class="caption-number">Tabla 3 </span><span class="caption-text">Grados de meteorización de la roca y del macizo rocoso (ISRM, 1978).</span><a class="headerlink" href="#tab-meteorizacion" title="Link to this table">#</a></caption>
+<colgroup>
+<col style="width: 8.0%" />
+<col style="width: 24.0%" />
+<col style="width: 68.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Grado</p></th>
+<th class="head"><p>Término</p></th>
+<th class="head"><p>Descripción</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>I</p></td>
+<td><p>Fresca</p></td>
+<td><p>Sin signos visibles de meteorización; a lo sumo, ligera decoloración en las discontinuidades principales</p></td>
+</tr>
+<tr class="row-odd"><td><p>II</p></td>
+<td><p>Ligeramente meteorizada</p></td>
+<td><p>La decoloración indica meteorización de la roca y de las superficies de discontinuidad; toda la roca puede estar decolorada</p></td>
+</tr>
+<tr class="row-even"><td><p>III</p></td>
+<td><p>Moderadamente meteorizada</p></td>
+<td><p>Menos de la mitad del material está descompuesto o desintegrado a suelo; la roca fresca o decolorada forma un armazón continuo o bloques aislados</p></td>
+</tr>
+<tr class="row-odd"><td><p>IV</p></td>
+<td><p>Muy meteorizada</p></td>
+<td><p>Más de la mitad del material está descompuesto o desintegrado a suelo; la roca fresca o decolorada aparece como armazón discontinuo o bloques aislados</p></td>
+</tr>
+<tr class="row-even"><td><p>V</p></td>
+<td><p>Completamente meteorizada</p></td>
+<td><p>Todo el material está descompuesto a suelo; se conserva la estructura original del macizo</p></td>
+</tr>
+<tr class="row-odd"><td><p>VI</p></td>
+<td><p>Suelo residual</p></td>
+<td><p>Todo el material se ha transformado en suelo; la estructura original y la fábrica se han destruido</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="las-discontinuidades">
+<h2>Las discontinuidades<a class="headerlink" href="#las-discontinuidades" title="Link to this heading">#</a></h2>
+<p>Una discontinuidad es cualquier plano de origen mecánico o sedimentario que separa los bloques de roca intacta. Su resistencia a la tracción es muy baja o nula, y su comportamiento mecánico queda caracterizado por la resistencia al corte de sus paredes o del material de relleno. Pueden ser planares, como los planos de estratificación, las diaclasas, la foliación, las fallas y los diques, o lineales, como los ejes de pliegues y las lineaciones de intersección.</p>
+<figure class="align-default" id="fig-tipos-discontinuidad">
+<a class="reference internal image-reference" href="_images/s08_0362.webp"><img alt="_images/s08_0362.webp" src="_images/s08_0362.webp" style="width: 60%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figura 19 </span><span class="caption-text">Clasificación de las discontinuidades en sistemáticas (se repiten en familias, con orientación y espaciado comunes) y singulares (estructuras individuales, como fallas y diques).</span><a class="headerlink" href="#fig-tipos-discontinuidad" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<section id="tipos-de-discontinuidades">
+<h3>Tipos de discontinuidades<a class="headerlink" href="#tipos-de-discontinuidades" title="Link to this heading">#</a></h3>
+<p>Reconocer el tipo de discontinuidad es el primer paso porque indica su origen, su geometría esperable y su persistencia. A continuación se presentan los tipos principales con un ejemplo de campo de cada uno.</p>
+<p><strong>Planos de estratificación.</strong> Son superficies que separan capas sucesivas de roca sedimentaria. Son muy persistentes (decenas de metros o más), de espaciado regular y suelen tener relleno o superficies suaves de lutita. Definen la anisotropía principal de las secuencias sedimentarias.</p>
+<figure class="align-default" id="fig-tipo-estratificacion">
+<a class="reference internal image-reference" href="_images/s09_0363.webp"><img alt="_images/s09_0363.webp" src="_images/s09_0363.webp" style="width: 55%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figura 20 </span><span class="caption-text">Planos de estratificación en una secuencia sedimentaria.</span><a class="headerlink" href="#fig-tipo-estratificacion" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<p><strong>Diaclasas o juntas.</strong> Son fracturas sin desplazamiento apreciable, generadas por enfriamiento, descompresión o tectónica. Se agrupan en familias de orientación similar y son las discontinuidades más frecuentes en rocas ígneas y metamórficas.</p>
+<figure class="align-default" id="fig-tipo-diaclasas">
+<a class="reference internal image-reference" href="_images/s10_0364.webp"><img alt="_images/s10_0364.webp" src="_images/s10_0364.webp" style="width: 55%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figura 21 </span><span class="caption-text">Diaclasas (señaladas con flechas) que cortan un macizo en bloques.</span><a class="headerlink" href="#fig-tipo-diaclasas" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<p><strong>Planos de foliación o esquistosidad.</strong> Son superficies de debilidad que resultan de la orientación de minerales planares (micas, cloritas) por metamorfismo y deformación. El espaciado es pequeño, de milímetros a centímetros, y la resistencia al corte es baja a lo largo del plano.</p>
+<figure class="align-default" id="fig-tipo-foliacion">
+<a class="reference internal image-reference" href="_images/s11_0365.webp"><img alt="_images/s11_0365.webp" src="_images/s11_0365.webp" style="width: 55%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figura 22 </span><span class="caption-text">Foliación en una roca metamórfica.</span><a class="headerlink" href="#fig-tipo-foliacion" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<p><strong>Contactos litológicos.</strong> Son los límites entre dos unidades de roca distintas, sean estratigráficos, intrusivos o tectónicos. Suelen coincidir con cambios fuertes de resistencia, meteorización y permeabilidad, y con frecuencia con zonas de alteración.</p>
+<figure class="align-default" id="fig-tipo-contacto">
+<a class="reference internal image-reference" href="_images/s12_0366.webp"><img alt="_images/s12_0366.webp" src="_images/s12_0366.webp" style="width: 55%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figura 23 </span><span class="caption-text">Contacto litológico entre un mineral y su roca encajante.</span><a class="headerlink" href="#fig-tipo-contacto" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<p><strong>Venas o venillas.</strong> Son fracturas rellenas de minerales (cuarzo, calcita, epidota) que cementan el plano. Pueden ser más resistentes que la roca encajante o, cuando el relleno se disuelve o es débil, convertirse en planos de debilidad.</p>
+<figure class="align-default" id="fig-tipo-venillas">
+<a class="reference internal image-reference" href="_images/s13_0367.webp"><img alt="_images/s13_0367.webp" src="_images/s13_0367.webp" style="width: 55%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figura 24 </span><span class="caption-text">Venillas de cuarzo en una roca oscura.</span><a class="headerlink" href="#fig-tipo-venillas" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<p><strong>Pliegues.</strong> Son ondulaciones de las capas por deformación. El eje del pliegue es una discontinuidad lineal, y los flancos y la zona de charnela presentan orientaciones y fracturación distintas dentro de un mismo afloramiento.</p>
+<figure class="align-default" id="fig-tipo-pliegues">
+<a class="reference internal image-reference" href="_images/s14_0368.webp"><img alt="_images/s14_0368.webp" src="_images/s14_0368.webp" style="width: 55%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figura 25 </span><span class="caption-text">Pliegues en una secuencia estratificada.</span><a class="headerlink" href="#fig-tipo-pliegues" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<p><strong>Diques.</strong> Son cuerpos tabulares de roca ígnea que intruyen el macizo. Sus contactos son planos de debilidad, con frecuencia meteorizados, y el propio dique puede ser más resistente o más alterado que la roca encajante.</p>
+<figure class="align-default" id="fig-tipo-diques">
+<a class="reference internal image-reference" href="_images/s15_0369.webp"><img alt="_images/s15_0369.webp" src="_images/s15_0369.webp" style="width: 55%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figura 26 </span><span class="caption-text">Dique (banda central) que atraviesa la roca encajante.</span><a class="headerlink" href="#fig-tipo-diques" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<p><strong>Fallas y zonas de cizalla.</strong> Son fracturas con desplazamiento relativo de los bloques. Una falla puede ser un plano único o una zona con núcleo de arcilla de falla (salbanda), brecha o milonita, y una zona dañada a ambos lados. Se tratan como estructuras individuales porque su resistencia, muy inferior a la del macizo, controla la estabilidad.</p>
+<figure class="align-default" id="fig-tipo-falla">
+<a class="reference internal image-reference" href="_images/falla_zona.webp"><img alt="_images/falla_zona.webp" src="_images/falla_zona.webp" style="width: 60%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figura 27 </span><span class="caption-text">Estructura típica de una falla: núcleo, zona dañada y bloques de roca de pared desplazados.</span><a class="headerlink" href="#fig-tipo-falla" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<p>El conjunto de las discontinuidades de un macizo y sus parámetros se resume en el esquema de la <a class="reference internal" href="#fig-discontinuidades"><span class="std std-numref">Figura 28</span></a>.</p>
+<figure class="align-default" id="fig-discontinuidades">
+<a class="reference internal image-reference" href="_images/s16_0370.webp"><img alt="_images/s16_0370.webp" src="_images/s16_0370.webp" style="width: 75%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figura 28 </span><span class="caption-text">Parámetros de las discontinuidades en un macizo rocoso: familias, espaciado, continuidad, abertura, rugosidad, relleno, resistencia de las paredes, tamaño de bloque y filtraciones.</span><a class="headerlink" href="#fig-discontinuidades" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+</section>
+<section id="parametros-isrm-y-como-se-cuantifican">
+<h3>Parámetros ISRM y cómo se cuantifican<a class="headerlink" href="#parametros-isrm-y-como-se-cuantifican" title="Link to this heading">#</a></h3>
+<p>La Sociedad Internacional de Mecánica de Rocas <span class="bibtex-citation" id="id2">[<a class="reference internal" href="referencias.html#id29" title="ISRM. Suggested methods for the quantitative description of discontinuities in rock masses. International Journal of Rock Mechanics and Mining Sciences &amp; Geomechanics Abstracts, 15:319–368, 1978.">ISRM, 1978</a>]</span> recomienda describir cada familia de discontinuidades con diez parámetros. Para cada uno se presenta a continuación qué controla y la tabla con la que se describe o cuantifica.</p>
+<section id="orientacion">
+<h4>Orientación<a class="headerlink" href="#orientacion" title="Link to this heading">#</a></h4>
+<p>Se expresa con la <strong>dirección de buzamiento</strong> (<span class="math notranslate nohighlight">\(\alpha\)</span>, de 0 a 360° medida desde el norte) y el <strong>buzamiento</strong> (<span class="math notranslate nohighlight">\(\beta\)</span>, de 0 a 90°), por ejemplo 135/60. Se mide con la brújula de geólogo sobre un plano accesible y se repite en un número suficiente de puntos para tratar los datos con estereogramas. Su relación con la geometría de la obra determina qué mecanismos de falla son cinemáticamente posibles (<a class="reference internal" href="#tab-orientacion"><span class="std std-numref">Tabla 4</span></a>).</p>
+<figure class="align-default" id="fig-orientacion">
+<a class="reference internal image-reference" href="_images/s18_0372.webp"><img alt="_images/s18_0372.webp" src="_images/s18_0372.webp" style="width: 55%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figura 29 </span><span class="caption-text">Medida del rumbo y el buzamiento de un plano de discontinuidad con la brújula de geólogo.</span><a class="headerlink" href="#fig-orientacion" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<div class="pst-scrollable-table-container"><table class="table" id="tab-orientacion">
+<caption><span class="caption-number">Tabla 4 </span><span class="caption-text">Condiciones cinemáticas de orientación para los principales mecanismos de falla en taludes en roca.</span><a class="headerlink" href="#tab-orientacion" title="Link to this table">#</a></caption>
+<colgroup>
+<col style="width: 20.0%" />
+<col style="width: 40.0%" />
+<col style="width: 40.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Mecanismo</p></th>
+<th class="head"><p>Orientación de las discontinuidades</p></th>
+<th class="head"><p>Condición cinemática</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Falla planar</p></td>
+<td><p>Un plano que buza hacia el frente del talud</p></td>
+<td><p>Dirección de buzamiento del plano cercana a la del talud (diferencia menor de 20°); buzamiento del plano menor que el del talud y mayor que el ángulo de fricción</p></td>
+</tr>
+<tr class="row-odd"><td><p>Falla en cuña</p></td>
+<td><p>Dos planos cuya línea de intersección aflora en el talud</p></td>
+<td><p>La inclinación de la línea de intersección es menor que la del talud y mayor que el ángulo de fricción</p></td>
+</tr>
+<tr class="row-even"><td><p>Volcamiento</p></td>
+<td><p>Un plano que buza en contra del talud, con espaciado pequeño</p></td>
+<td><p>Los planos buzan hacia el interior del macizo con rumbo paralelo (menos de 30°) al del talud, y se cumple la condición de deslizamiento entre capas</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="espaciado">
+<h4>Espaciado<a class="headerlink" href="#espaciado" title="Link to this heading">#</a></h4>
+<p>Es la distancia perpendicular entre discontinuidades adyacentes de una misma familia y determina el tamaño de los bloques. Cuanto menor sea el espaciado, más pequeños los bloques y más se acerca el macizo al comportamiento de un suelo. Se mide con cinta a lo largo de una línea de muestreo y se corrige por el ángulo entre la línea y la normal a las discontinuidades (<a class="reference internal" href="#tab-espaciado"><span class="std std-numref">Tabla 5</span></a>).</p>
+<figure class="align-default" id="fig-espaciado">
+<a class="reference internal image-reference" href="_images/s20_0375.webp"><img alt="_images/s20_0375.webp" src="_images/s20_0375.webp" style="width: 55%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figura 30 </span><span class="caption-text">Espaciado entre discontinuidades de una misma familia.</span><a class="headerlink" href="#fig-espaciado" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<div class="pst-scrollable-table-container"><table class="table" id="tab-espaciado">
+<caption><span class="caption-number">Tabla 5 </span><span class="caption-text">Clasificación del espaciado de las discontinuidades (ISRM, 1978).</span><a class="headerlink" href="#tab-espaciado" title="Link to this table">#</a></caption>
+<colgroup>
+<col style="width: 50.0%" />
+<col style="width: 50.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Descripción</p></th>
+<th class="head"><p>Espaciado</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Extremadamente junto</p></td>
+<td><p>Menos de 20 mm</p></td>
+</tr>
+<tr class="row-odd"><td><p>Muy junto</p></td>
+<td><p>20 a 60 mm</p></td>
+</tr>
+<tr class="row-even"><td><p>Junto</p></td>
+<td><p>60 a 200 mm</p></td>
+</tr>
+<tr class="row-odd"><td><p>Moderadamente junto</p></td>
+<td><p>200 a 600 mm</p></td>
+</tr>
+<tr class="row-even"><td><p>Separado</p></td>
+<td><p>600 mm a 2 m</p></td>
+</tr>
+<tr class="row-odd"><td><p>Muy separado</p></td>
+<td><p>2 a 6 m</p></td>
+</tr>
+<tr class="row-even"><td><p>Extremadamente separado</p></td>
+<td><p>Más de 6 m</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Para los planos de estratificación la terminología es similar: laminada (menos de 6 mm), muy delgada, delgada, media, gruesa, muy gruesa y masiva (más de 2 m).</p>
+</section>
+<section id="continuidad-o-persistencia">
+<h4>Continuidad o persistencia<a class="headerlink" href="#continuidad-o-persistencia" title="Link to this heading">#</a></h4>
+<p>Es la extensión del plano. Una discontinuidad persistente puede formar una superficie de falla completa; una no persistente obliga a que la falla corte a través de puentes de roca intacta. Se mide como la longitud de la traza visible en el afloramiento (<a class="reference internal" href="#tab-persistencia"><span class="std std-numref">Tabla 6</span></a>). Como el afloramiento es limitado, la persistencia suele subestimarse.</p>
+<figure class="align-default" id="fig-persistencia">
+<a class="reference internal image-reference" href="_images/s19_0373.webp"><img alt="_images/s19_0373.webp" src="_images/s19_0373.webp" style="width: 55%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figura 31 </span><span class="caption-text">Persistencia o longitud de la traza de una discontinuidad.</span><a class="headerlink" href="#fig-persistencia" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<div class="pst-scrollable-table-container"><table class="table" id="tab-persistencia">
+<caption><span class="caption-number">Tabla 6 </span><span class="caption-text">Clasificación de la persistencia (ISRM, 1978).</span><a class="headerlink" href="#tab-persistencia" title="Link to this table">#</a></caption>
+<colgroup>
+<col style="width: 50.0%" />
+<col style="width: 50.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Descripción</p></th>
+<th class="head"><p>Longitud de la traza</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Persistencia muy baja</p></td>
+<td><p>Menos de 1 m</p></td>
+</tr>
+<tr class="row-odd"><td><p>Persistencia baja</p></td>
+<td><p>1 a 3 m</p></td>
+</tr>
+<tr class="row-even"><td><p>Persistencia media</p></td>
+<td><p>3 a 10 m</p></td>
+</tr>
+<tr class="row-odd"><td><p>Persistencia alta</p></td>
+<td><p>10 a 20 m</p></td>
+</tr>
+<tr class="row-even"><td><p>Persistencia muy alta</p></td>
+<td><p>Más de 20 m</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="rugosidad">
+<h4>Rugosidad<a class="headerlink" href="#rugosidad" title="Link to this heading">#</a></h4>
+<p>Es la irregularidad de las superficies, que contribuye de manera decisiva a la resistencia al corte. Se describe a dos escalas, la <strong>ondulación</strong> (a gran escala, en metros) y la <strong>aspereza</strong> (a pequeña escala, en centímetros). La ISRM combina la forma (escalonada, ondulada, plana) con la aspereza (rugosa, lisa, pulida o con espejo de falla) en nueve clases (<a class="reference internal" href="#fig-rugosidad-isrm"><span class="std std-numref">Figura 33</span></a>), y <span class="bibtex-citation" id="id3">Barton and Choubey [<a class="reference internal" href="referencias.html#id8" title="Nick Barton and V. Choubey. The shear strength of rock joints in theory and practice. Rock Mechanics, 10:1–54, 1977.">1977</a>]</span> propone cuantificarla con el coeficiente JRC, que se estima comparando el perfil de la discontinuidad con perfiles tipo (<a class="reference internal" href="#tab-rugosidad"><span class="std std-numref">Tabla 7</span></a>).</p>
+<figure class="align-default" id="fig-rugosidad-campo">
+<a class="reference internal image-reference" href="_images/s27_0382.webp"><img alt="_images/s27_0382.webp" src="_images/s27_0382.webp" style="width: 55%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figura 32 </span><span class="caption-text">Superficie de discontinuidad ligeramente rugosa en campo.</span><a class="headerlink" href="#fig-rugosidad-campo" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<div class="pst-scrollable-table-container"><table class="table" id="tab-rugosidad">
+<caption><span class="caption-number">Tabla 7 </span><span class="caption-text">Clases de rugosidad de las discontinuidades (ISRM, 1978).</span><a class="headerlink" href="#tab-rugosidad" title="Link to this table">#</a></caption>
+<colgroup>
+<col style="width: 12.0%" />
+<col style="width: 38.0%" />
+<col style="width: 50.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Clase</p></th>
+<th class="head"><p>Forma (gran escala)</p></th>
+<th class="head"><p>Aspereza (pequeña escala)</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>I</p></td>
+<td><p>Escalonada</p></td>
+<td><p>Rugosa</p></td>
+</tr>
+<tr class="row-odd"><td><p>II</p></td>
+<td><p>Escalonada</p></td>
+<td><p>Lisa</p></td>
+</tr>
+<tr class="row-even"><td><p>III</p></td>
+<td><p>Escalonada</p></td>
+<td><p>Pulida (espejo de falla)</p></td>
+</tr>
+<tr class="row-odd"><td><p>IV</p></td>
+<td><p>Ondulada</p></td>
+<td><p>Rugosa</p></td>
+</tr>
+<tr class="row-even"><td><p>V</p></td>
+<td><p>Ondulada</p></td>
+<td><p>Lisa</p></td>
+</tr>
+<tr class="row-odd"><td><p>VI</p></td>
+<td><p>Ondulada</p></td>
+<td><p>Pulida (espejo de falla)</p></td>
+</tr>
+<tr class="row-even"><td><p>VII</p></td>
+<td><p>Plana</p></td>
+<td><p>Rugosa</p></td>
+</tr>
+<tr class="row-odd"><td><p>VIII</p></td>
+<td><p>Plana</p></td>
+<td><p>Lisa</p></td>
+</tr>
+<tr class="row-even"><td><p>IX</p></td>
+<td><p>Plana</p></td>
+<td><p>Pulida (espejo de falla)</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>El JRC varía entre 0 (superficie plana y pulida) y 20 (superficie muy rugosa) y se estima por comparación con los diez perfiles de Barton y Choubey (<a class="reference internal" href="#fig-jrc"><span class="std std-numref">Figura 34</span></a>). El sistema Q usa un índice equivalente, <span class="math notranslate nohighlight">\(J_r\)</span>, que se asigna según la forma y la aspereza de las paredes (<a class="reference internal" href="#tab-jr"><span class="std std-numref">Tabla 8</span></a>).</p>
+<figure class="align-default" id="fig-rugosidad-isrm">
+<a class="reference internal image-reference" href="_images/s28_0383.webp"><img alt="_images/s28_0383.webp" src="_images/s28_0383.webp" style="width: 45%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figura 33 </span><span class="caption-text">Perfiles típicos de las nueve clases de rugosidad ISRM (I a IX).</span><a class="headerlink" href="#fig-rugosidad-isrm" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<figure class="align-default" id="fig-jrc">
+<a class="reference internal image-reference" href="_images/s28_0384.webp"><img alt="_images/s28_0384.webp" src="_images/s28_0384.webp" style="width: 50%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figura 34 </span><span class="caption-text">Perfiles típicos de rugosidad y rango de JRC asociado a cada uno (de 0 a 2 hasta 18 a 20). Fuente: Barton y Choubey (1977).</span><a class="headerlink" href="#fig-jrc" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<div class="pst-scrollable-table-container"><table class="table" id="tab-jr">
+<caption><span class="caption-number">Tabla 8 </span><span class="caption-text">Índice <span class="math notranslate nohighlight">\(J_r\)</span> de rugosidad de las discontinuidades en el sistema Q (Barton et al., 1974).</span><a class="headerlink" href="#tab-jr" title="Link to this table">#</a></caption>
+<colgroup>
+<col style="width: 70.0%" />
+<col style="width: 30.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Condición de las paredes</p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(J_r\)</span></p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Discontinuidades no continuas</p></td>
+<td><p>4</p></td>
+</tr>
+<tr class="row-odd"><td><p>Rugosa o irregular, ondulada</p></td>
+<td><p>3</p></td>
+</tr>
+<tr class="row-even"><td><p>Lisa, ondulada</p></td>
+<td><p>2</p></td>
+</tr>
+<tr class="row-odd"><td><p>Pulida o con espejo de falla, ondulada</p></td>
+<td><p>1,5</p></td>
+</tr>
+<tr class="row-even"><td><p>Rugosa o irregular, plana</p></td>
+<td><p>1,5</p></td>
+</tr>
+<tr class="row-odd"><td><p>Lisa, plana</p></td>
+<td><p>1,0</p></td>
+</tr>
+<tr class="row-even"><td><p>Pulida o con espejo de falla, plana</p></td>
+<td><p>0,5</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="resistencia-de-las-paredes">
+<h4>Resistencia de las paredes<a class="headerlink" href="#resistencia-de-las-paredes" title="Link to this heading">#</a></h4>
+<p>Se estima en campo con el martillo de Schmidt o con la picota, y se expresa como JCS, la resistencia a la compresión de la pared de la discontinuidad. Las paredes suelen estar más meteorizadas que la roca interior, de modo que JCS es menor que <span class="math notranslate nohighlight">\(\sigma_{ci}\)</span>. Se clasifica con las mismas clases R0 a R6 de la matriz (<a class="reference internal" href="#tab-resistencia-roca"><span class="std std-numref">Tabla 2</span></a>) y con los grados de meteorización de la <a class="reference internal" href="#tab-meteorizacion"><span class="std std-numref">Tabla 3</span></a>.</p>
+</section>
+<section id="abertura">
+<h4>Abertura<a class="headerlink" href="#abertura" title="Link to this heading">#</a></h4>
+<p>Es la separación entre las paredes cuando no hay relleno. Controla la permeabilidad y la resistencia de la discontinuidad: una discontinuidad cerrada conserva el contacto entre las asperezas, y una abierta pierde resistencia por falta de contacto (<a class="reference internal" href="#tab-abertura"><span class="std std-numref">Tabla 9</span></a>).</p>
+<figure class="align-default" id="fig-abertura">
+<a class="reference internal image-reference" href="_images/s24_0379.webp"><img alt="_images/s24_0379.webp" src="_images/s24_0379.webp" style="width: 55%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figura 35 </span><span class="caption-text">Medida de la abertura entre las paredes de una discontinuidad.</span><a class="headerlink" href="#fig-abertura" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<div class="pst-scrollable-table-container"><table class="table" id="tab-abertura">
+<caption><span class="caption-number">Tabla 9 </span><span class="caption-text">Clasificación de la abertura de las discontinuidades (Barton, 1978; ISRM, 1978).</span><a class="headerlink" href="#tab-abertura" title="Link to this table">#</a></caption>
+<colgroup>
+<col style="width: 25.0%" />
+<col style="width: 40.0%" />
+<col style="width: 35.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Condición</p></th>
+<th class="head"><p>Descripción</p></th>
+<th class="head"><p>Abertura</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Cerrada</p></td>
+<td><p>Muy cerrada</p></td>
+<td><p>Menos de 0,1 mm</p></td>
+</tr>
+<tr class="row-odd"><td><p>Cerrada</p></td>
+<td><p>Cerrada</p></td>
+<td><p>0,1 a 0,25 mm</p></td>
+</tr>
+<tr class="row-even"><td><p>Cerrada</p></td>
+<td><p>Parcialmente abierta</p></td>
+<td><p>0,25 a 0,5 mm</p></td>
+</tr>
+<tr class="row-odd"><td><p>Con separación</p></td>
+<td><p>Abierta</p></td>
+<td><p>0,5 a 2,5 mm</p></td>
+</tr>
+<tr class="row-even"><td><p>Con separación</p></td>
+<td><p>Moderadamente ancha</p></td>
+<td><p>2,5 a 10 mm</p></td>
+</tr>
+<tr class="row-odd"><td><p>Con separación</p></td>
+<td><p>Ancha</p></td>
+<td><p>Más de 10 mm</p></td>
+</tr>
+<tr class="row-even"><td><p>Abierta</p></td>
+<td><p>Muy ancha</p></td>
+<td><p>10 a 100 mm</p></td>
+</tr>
+<tr class="row-odd"><td><p>Abierta</p></td>
+<td><p>Extremadamente ancha</p></td>
+<td><p>100 a 1000 mm</p></td>
+</tr>
+<tr class="row-even"><td><p>Abierta</p></td>
+<td><p>Cavernosa</p></td>
+<td><p>Más de 1 m</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="relleno">
+<h4>Relleno<a class="headerlink" href="#relleno" title="Link to this heading">#</a></h4>
+<p>Es el material entre las paredes. Un relleno arcilloso blando puede reducir la resistencia de la discontinuidad a la del relleno, y con espesores mayores que la amplitud de las asperezas el contacto roca con roca desaparece. Se describe el tipo de material, el espesor, la resistencia (o consistencia), la meteorización y el contenido de agua (<a class="reference internal" href="#tab-relleno"><span class="std std-numref">Tabla 10</span></a>).</p>
+<figure class="align-default" id="fig-relleno">
+<a class="reference internal image-reference" href="_images/s26_0381.webp"><img alt="_images/s26_0381.webp" src="_images/s26_0381.webp" style="width: 55%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figura 36 </span><span class="caption-text">Discontinuidad con relleno de material más claro entre las paredes.</span><a class="headerlink" href="#fig-relleno" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<div class="pst-scrollable-table-container"><table class="table" id="tab-relleno">
+<caption><span class="caption-number">Tabla 10 </span><span class="caption-text">Aspectos que se describen del relleno de una discontinuidad y escalas asociadas.</span><a class="headerlink" href="#tab-relleno" title="Link to this table">#</a></caption>
+<colgroup>
+<col style="width: 22.0%" />
+<col style="width: 40.0%" />
+<col style="width: 38.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Aspecto</p></th>
+<th class="head"><p>Qué se registra</p></th>
+<th class="head"><p>Escala o referencia</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Tipo de material</p></td>
+<td><p>Arcilla, limo, arena, brecha, milonita, calcita, cuarzo, óxidos, material meteorizado</p></td>
+<td><p>Clasificación USCS en el caso de rellenos de tipo suelo</p></td>
+</tr>
+<tr class="row-odd"><td><p>Espesor</p></td>
+<td><p>Espesor del relleno frente a la amplitud de las asperezas</p></td>
+<td><p>Menos de 5 mm o más de 5 mm; en mm o cm</p></td>
+</tr>
+<tr class="row-even"><td><p>Resistencia o consistencia</p></td>
+<td><p>Relleno duro o blando, o consistencia de la arcilla</p></td>
+<td><p>Clasificación de consistencia de suelos y escala R0 a R6</p></td>
+</tr>
+<tr class="row-odd"><td><p>Meteorización</p></td>
+<td><p>Grado de alteración del relleno</p></td>
+<td><p>Grados I a VI (<a class="reference internal" href="#tab-meteorizacion"><span class="std std-numref">Tabla 3</span></a>)</p></td>
+</tr>
+<tr class="row-even"><td><p>Humedad y presión de agua</p></td>
+<td><p>Seco, húmedo, mojado, lavado</p></td>
+<td><p>Clases de filtración (<a class="reference internal" href="#tab-filtraciones"><span class="std std-numref">Tabla 11</span></a>)</p></td>
+</tr>
+<tr class="row-odd"><td><p>Historia de corte</p></td>
+<td><p>Superficies pulidas, estrías, relleno remoldeado</p></td>
+<td><p>Descripción cualitativa</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="filtraciones">
+<h4>Filtraciones<a class="headerlink" href="#filtraciones" title="Link to this heading">#</a></h4>
+<p>Indican la presencia de agua, que reduce la resistencia efectiva y genera presiones sobre los bloques. Se observan en el afloramiento, el túnel o el testigo, y se clasifican según la discontinuidad esté limpia o con relleno (<a class="reference internal" href="#tab-filtraciones"><span class="std std-numref">Tabla 11</span></a>).</p>
+<div class="pst-scrollable-table-container"><table class="table" id="tab-filtraciones">
+<caption><span class="caption-number">Tabla 11 </span><span class="caption-text">Clasificación de las filtraciones en discontinuidades (ISRM, 1978).</span><a class="headerlink" href="#tab-filtraciones" title="Link to this table">#</a></caption>
+<colgroup>
+<col style="width: 8.0%" />
+<col style="width: 46.0%" />
+<col style="width: 46.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Clase</p></th>
+<th class="head"><p>Discontinuidad sin relleno</p></th>
+<th class="head"><p>Discontinuidad con relleno</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>I</p></td>
+<td><p>Muy cerrada y seca; no parece posible el flujo de agua</p></td>
+<td><p>Relleno muy consolidado y seco; no es posible un flujo significativo</p></td>
+</tr>
+<tr class="row-odd"><td><p>II</p></td>
+<td><p>Seca, sin evidencia de flujo de agua</p></td>
+<td><p>Relleno húmedo, sin agua libre</p></td>
+</tr>
+<tr class="row-even"><td><p>III</p></td>
+<td><p>Seca, pero con evidencia de flujo anterior (óxidos, manchas)</p></td>
+<td><p>Relleno mojado, con goteo ocasional</p></td>
+</tr>
+<tr class="row-odd"><td><p>IV</p></td>
+<td><p>Húmeda, sin agua libre</p></td>
+<td><p>Relleno con flujo continuo de agua (estimar en l/min)</p></td>
+</tr>
+<tr class="row-even"><td><p>V</p></td>
+<td><p>Con filtraciones, goteo ocasional sin flujo continuo</p></td>
+<td><p>Relleno lavado localmente, con flujo considerable por canales</p></td>
+</tr>
+<tr class="row-odd"><td><p>VI</p></td>
+<td><p>Flujo continuo de agua (estimar en l/min y la presión)</p></td>
+<td><p>Relleno completamente lavado, con presiones de agua muy altas</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+</section>
+</section>
+<section id="el-macizo-rocoso">
+<h2>El macizo rocoso<a class="headerlink" href="#el-macizo-rocoso" title="Link to this heading">#</a></h2>
+<p>El macizo resulta de la combinación de la matriz y de todas las familias de discontinuidades. Sus características propias son el número de familias, el tamaño y la forma de los bloques, la intensidad de fracturación, el grado de meteorización y las condiciones hidrogeológicas.</p>
+<section id="numero-de-familias">
+<h3>Número de familias<a class="headerlink" href="#numero-de-familias" title="Link to this heading">#</a></h3>
+<p>La combinación de las familias define la forma de los bloques y el grado de libertad del macizo. El sistema Q lo cuantifica con el índice <span class="math notranslate nohighlight">\(J_n\)</span> (<a class="reference internal" href="#tab-jn"><span class="std std-numref">Tabla 12</span></a>).</p>
+<div class="pst-scrollable-table-container"><table class="table" id="tab-jn">
+<caption><span class="caption-number">Tabla 12 </span><span class="caption-text">Índice <span class="math notranslate nohighlight">\(J_n\)</span> del número de familias de discontinuidades (Barton et al., 1974).</span><a class="headerlink" href="#tab-jn" title="Link to this table">#</a></caption>
+<colgroup>
+<col style="width: 70.0%" />
+<col style="width: 30.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Número de familias</p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(J_n\)</span></p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Masivo, sin o con pocas diaclasas</p></td>
+<td><p>0,5 a 1,0</p></td>
+</tr>
+<tr class="row-odd"><td><p>Una familia</p></td>
+<td><p>2</p></td>
+</tr>
+<tr class="row-even"><td><p>Una familia más diaclasas aleatorias</p></td>
+<td><p>3</p></td>
+</tr>
+<tr class="row-odd"><td><p>Dos familias</p></td>
+<td><p>4</p></td>
+</tr>
+<tr class="row-even"><td><p>Dos familias más diaclasas aleatorias</p></td>
+<td><p>6</p></td>
+</tr>
+<tr class="row-odd"><td><p>Tres familias</p></td>
+<td><p>9</p></td>
+</tr>
+<tr class="row-even"><td><p>Tres familias más diaclasas aleatorias</p></td>
+<td><p>12</p></td>
+</tr>
+<tr class="row-odd"><td><p>Cuatro o más familias, roca muy fracturada</p></td>
+<td><p>15</p></td>
+</tr>
+<tr class="row-even"><td><p>Roca triturada, similar a un suelo</p></td>
+<td><p>20</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="forma-y-tamano-de-los-bloques">
+<h3>Forma y tamaño de los bloques<a class="headerlink" href="#forma-y-tamano-de-los-bloques" title="Link to this heading">#</a></h3>
+<p>La forma de los bloques indica qué mecanismos de inestabilidad son posibles: los bloques tabulares tienden a deslizar a lo largo de los planos mayores, y los columnares a volcar. El tamaño se expresa como el volumen medio de los bloques o, de manera indirecta, con el número de discontinuidades por metro cúbico, <span class="math notranslate nohighlight">\(J_v=\sum 1/S_i\)</span>, donde <span class="math notranslate nohighlight">\(S_i\)</span> es el espaciado de cada familia en metros (<a class="reference internal" href="#tab-forma-bloques"><span class="std std-numref">Tabla 13</span></a> y <a class="reference internal" href="#tab-bloques"><span class="std std-numref">Tabla 14</span></a>).</p>
+<figure class="align-default" id="fig-forma-bloques">
+<a class="reference internal image-reference" href="_images/s22_0377.webp"><img alt="_images/s22_0377.webp" src="_images/s22_0377.webp" style="width: 45%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figura 37 </span><span class="caption-text">Clases de forma de los bloques: masivo, en bloques, tabular, columnar, irregular y triturado.</span><a class="headerlink" href="#fig-forma-bloques" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<div class="pst-scrollable-table-container"><table class="table" id="tab-forma-bloques">
+<caption><span class="caption-number">Tabla 13 </span><span class="caption-text">Forma de los bloques del macizo rocoso (ISRM, 1978).</span><a class="headerlink" href="#tab-forma-bloques" title="Link to this table">#</a></caption>
+<colgroup>
+<col style="width: 25.0%" />
+<col style="width: 75.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Forma</p></th>
+<th class="head"><p>Descripción</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Masivo</p></td>
+<td><p>Pocas diaclasas o espaciado muy grande</p></td>
+</tr>
+<tr class="row-odd"><td><p>En bloques</p></td>
+<td><p>Aproximadamente equidimensionales</p></td>
+</tr>
+<tr class="row-even"><td><p>Tabular</p></td>
+<td><p>Una dimensión considerablemente menor que las otras dos</p></td>
+</tr>
+<tr class="row-odd"><td><p>Columnar</p></td>
+<td><p>Una dimensión considerablemente mayor que las otras dos</p></td>
+</tr>
+<tr class="row-even"><td><p>Irregular</p></td>
+<td><p>Gran variación en el tamaño y la forma de los bloques</p></td>
+</tr>
+<tr class="row-odd"><td><p>Triturado</p></td>
+<td><p>Muy fracturado, tipo «cubos de azúcar»</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="pst-scrollable-table-container"><table class="table" id="tab-bloques">
+<caption><span class="caption-number">Tabla 14 </span><span class="caption-text">Tamaño de los bloques del macizo rocoso (ISRM, 1978; Barton, 1978).</span><a class="headerlink" href="#tab-bloques" title="Link to this table">#</a></caption>
+<colgroup>
+<col style="width: 30.0%" />
+<col style="width: 40.0%" />
+<col style="width: 30.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Tamaño</p></th>
+<th class="head"><p>Volumen del bloque</p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(J_v\)</span> (discontinuidades/m³)</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Muy grande</p></td>
+<td><p>Más de 8 m³</p></td>
+<td><p>Menos de 1</p></td>
+</tr>
+<tr class="row-odd"><td><p>Grande</p></td>
+<td><p>0,2 a 8 m³</p></td>
+<td><p>1 a 3</p></td>
+</tr>
+<tr class="row-even"><td><p>Mediano</p></td>
+<td><p>0,008 a 0,2 m³</p></td>
+<td><p>3 a 10</p></td>
+</tr>
+<tr class="row-odd"><td><p>Pequeño</p></td>
+<td><p>0,0002 a 0,008 m³</p></td>
+<td><p>10 a 30</p></td>
+</tr>
+<tr class="row-even"><td><p>Muy pequeño</p></td>
+<td><p>Menos de 0,0002 m³</p></td>
+<td><p>Más de 30</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="intensidad-de-fracturacion">
+<h3>Intensidad de fracturación<a class="headerlink" href="#intensidad-de-fracturacion" title="Link to this heading">#</a></h3>
+<p>La intensidad de fracturación se expresa con tres índices relacionados: la frecuencia de discontinuidades <span class="math notranslate nohighlight">\(\lambda\)</span> (número por metro a lo largo de una línea), el <span class="math notranslate nohighlight">\(J_v\)</span> y el RQD, que se describe en la sección siguiente. Con el RQD se asigna la calidad del macizo en cinco clases (<a class="reference internal" href="#tab-rqd-clases"><span class="std std-numref">Tabla 15</span></a>).</p>
+</section>
+</section>
+<section id="rock-quality-designation-rqd">
+<h2>Rock Quality Designation (RQD)<a class="headerlink" href="#rock-quality-designation-rqd" title="Link to this heading">#</a></h2>
+<p>El RQD fue propuesto por <span class="bibtex-citation" id="id4">Deere <em>et al.</em> [<a class="reference internal" href="referencias.html#id16" title="D. U. Deere, A. J. Hendron, F. D. Patton, and E. J. Cording. Design of surface and near surface construction in rock. In C. Fairhurst, editor, Failure and Breakage of Rock, Proceedings of the 8th U.S. Symposium on Rock Mechanics, 237–302. New York, 1967. AIME.">1967</a>]</span> como un índice de la calidad del macizo basado en los testigos de perforación. Se define como la suma de las longitudes de los fragmentos intactos mayores de 10 cm dividida por la longitud total del tramo perforado, expresada en porcentaje:</p>
+<div class="math notranslate nohighlight">
+\[
+RQD=\frac{\sum \ell_i\,(\ell_i\ge 10\ \text{cm})}{L}\times100
+\]</div>
+<figure class="align-default" id="fig-rqd-metodo">
+<a class="reference internal image-reference" href="_images/s06_0390.webp"><img alt="_images/s06_0390.webp" src="_images/s06_0390.webp" style="width: 70%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figura 38 </span><span class="caption-text">Cálculo del RQD sobre un tramo de testigos: se suman solo los fragmentos intactos de 10 cm o más. Fuente: Hutchinson y Diederichs (1996).</span><a class="headerlink" href="#fig-rqd-metodo" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<section id="como-se-mide">
+<h3>Cómo se mide<a class="headerlink" href="#como-se-mide" title="Link to this heading">#</a></h3>
+<p>La perforación debe ser de diámetro NX (54,7 mm) o mayor, con barril doble, y el RQD se calcula por tramos o «maniobras» de longitud conocida (usualmente 1,5 m, y no más de 3 m). Se miden los fragmentos a lo largo del eje del testigo, entre extremos de rotura natural, y se excluyen las fracturas producidas por la perforación o la manipulación, que se reconocen por su superficie fresca y su orientación perpendicular al eje. Los tramos sin recuperación se cuentan como roca de mala calidad.</p>
+<figure class="align-default" id="fig-rqd-ejemplo">
+<a class="reference internal image-reference" href="_images/s07_0391.webp"><img alt="_images/s07_0391.webp" src="_images/s07_0391.webp" style="width: 70%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figura 39 </span><span class="caption-text">Caja de testigos con la longitud de cada fragmento. Con los fragmentos de 10 cm o más, <span class="math notranslate nohighlight">\(RQD=(25+12+14+12+25)/110=80\,\%\)</span>.</span><a class="headerlink" href="#fig-rqd-ejemplo" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<p>Cuando no hay testigos, el RQD se estima a partir de las discontinuidades observables. <span class="bibtex-citation" id="id5">Palmström [<a class="reference internal" href="referencias.html#id34" title="Arild Palmström. The volumetric joint count: a useful and simple measure of the degree of rock mass jointing. In Proceedings of the 4th Congress of the International Association of Engineering Geology, volume 2, 221–228. New Delhi, 1982.">1982</a>]</span> lo relacionó con el número de discontinuidades por metro cúbico, <span class="math notranslate nohighlight">\(J_v\)</span>, y <span class="bibtex-citation" id="id6">Priest and Hudson [<a class="reference internal" href="referencias.html#id61" title="S. D. Priest and J. A. Hudson. Discontinuity spacings in rock. International Journal of Rock Mechanics and Mining Sciences &amp; Geomechanics Abstracts, 13(5):135–148, 1976.">1976</a>]</span> con la frecuencia <span class="math notranslate nohighlight">\(\lambda\)</span> medida a lo largo de una línea de muestreo:</p>
+<div class="math notranslate nohighlight">
+\[
+RQD = 115-3{,}3\,J_v \qquad\qquad RQD = 100\,e^{-0{,}1\lambda}\,(0{,}1\lambda+1)
+\]</div>
+<p>La primera expresión se aplica para <span class="math notranslate nohighlight">\(J_v\)</span> entre 4,5 y 35; para <span class="math notranslate nohighlight">\(J_v&lt;4{,}5\)</span> el RQD es 100 %, y para <span class="math notranslate nohighlight">\(J_v&gt;35\)</span> es 0 %. Otra estimación es la velocidad sísmica: la relación entre la velocidad de ondas del macizo y la de la roca intacta crece con la calidad.</p>
+</section>
+<section id="clasificacion">
+<h3>Clasificación<a class="headerlink" href="#clasificacion" title="Link to this heading">#</a></h3>
+<p>El RQD varía entre 0 % (muy mala calidad) y 100 % (excelente). La <a class="reference internal" href="#tab-rqd-clases"><span class="std std-numref">Tabla 15</span></a> lo relaciona con la frecuencia de fracturas por metro y con la relación de velocidades sísmicas.</p>
+<div class="pst-scrollable-table-container"><table class="table" id="tab-rqd-clases">
+<caption><span class="caption-number">Tabla 15 </span><span class="caption-text">Clasificación de la calidad de la roca según el RQD (Deere, 1967) con valores equivalentes de frecuencia de fracturas y de relación de velocidades.</span><a class="headerlink" href="#tab-rqd-clases" title="Link to this table">#</a></caption>
+<colgroup>
+<col style="width: 28.0%" />
+<col style="width: 18.0%" />
+<col style="width: 28.0%" />
+<col style="width: 26.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Calidad de la roca</p></th>
+<th class="head"><p>RQD (%)</p></th>
+<th class="head"><p>Fracturas por metro</p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(V_{macizo}/V_{roca}\)</span></p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Muy mala</p></td>
+<td><p>0 a 25</p></td>
+<td><p>Más de 15</p></td>
+<td><p>0 a 0,2</p></td>
+</tr>
+<tr class="row-odd"><td><p>Mala</p></td>
+<td><p>25 a 50</p></td>
+<td><p>8 a 15</p></td>
+<td><p>0,2 a 0,4</p></td>
+</tr>
+<tr class="row-even"><td><p>Regular</p></td>
+<td><p>50 a 75</p></td>
+<td><p>5 a 8</p></td>
+<td><p>0,4 a 0,6</p></td>
+</tr>
+<tr class="row-odd"><td><p>Buena</p></td>
+<td><p>75 a 90</p></td>
+<td><p>1 a 5</p></td>
+<td><p>0,6 a 0,8</p></td>
+</tr>
+<tr class="row-even"><td><p>Excelente</p></td>
+<td><p>90 a 100</p></td>
+<td><p>Menos de 1</p></td>
+<td><p>0,8 a 1,0</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<figure class="align-default" id="fig-rqd-tabla">
+<a class="reference internal image-reference" href="_images/s08_0392.webp"><img alt="_images/s08_0392.webp" src="_images/s08_0392.webp" style="width: 70%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figura 40 </span><span class="caption-text">Tabla original de <span class="bibtex-citation" id="id7">Deere <em>et al.</em> [<a class="reference internal" href="referencias.html#id16" title="D. U. Deere, A. J. Hendron, F. D. Patton, and E. J. Cording. Design of surface and near surface construction in rock. In C. Fairhurst, editor, Failure and Breakage of Rock, Proceedings of the 8th U.S. Symposium on Rock Mechanics, 237–302. New York, 1967. AIME.">1967</a>]</span> con las clases de calidad de la roca, la frecuencia de fracturas y la relación de velocidades.</span><a class="headerlink" href="#fig-rqd-tabla" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<p>El RQD es simple y reproducible, pero tiene limitaciones. No considera la orientación, la rugosidad ni el relleno de las discontinuidades. Es sensible a la dirección de la perforación respecto de las familias: un sondeo paralelo a una familia dominante puede sobrestimar la calidad, y uno perpendicular puede subestimarla. Y no distingue entre un macizo con pocas discontinuidades abiertas y otro con muchas cerradas y soldadas. Por eso el RQD es un componente de los sistemas RMR y Q y no un sistema de clasificación completo.</p>
+<div class="note admonition">
+<p class="admonition-title">Ejemplo con criterio geológico: RQD en esquistos con foliación</p>
+<p><strong>Contexto geológico.</strong> Se perfora un sondeo para la cimentación de un puente sobre una quebrada de la Cordillera Central, en esquistos del Complejo Cajamarca. El mapeo de la ladera muestra una foliación penetrativa que buza 20° hacia el este, con espaciado de unos 0,10 m, y dos familias de diaclasas subverticales con espaciados de 0,5 y 1,0 m. El sondeo se hizo con inclinación de 20° respecto de la horizontal, de modo que su eje queda casi paralelo a la foliación. Entre 12,0 y 13,5 m, en esquisto moderadamente meteorizado, se recuperaron los fragmentos 31, 24, 14, 8, 9 + 9, 6, 12, 4 y 11 cm, y se perdieron 22 cm de testigo.</p>
+<p><strong>Paso 1: depurar los fragmentos antes de medir.</strong> Los dos fragmentos de 9 cm tienen una superficie de rotura fresca, perpendicular al eje y sin pátina de meteorización ni óxidos: son una rotura mecánica producida por la perforación, y deben contarse como un solo fragmento de 18 cm. Contarlos por separado daría un RQD falso y bajo. Los 22 cm perdidos no se descartan: coinciden con un plano de foliación cizallado, de modo que se tratan como roca de mala calidad y permanecen en el denominador.</p>
+<p><strong>Paso 2: calcular.</strong> Cuentan los fragmentos de 10 cm o más: <span class="math notranslate nohighlight">\(31+24+14+18+12+11=110\)</span> cm, de modo que <span class="math notranslate nohighlight">\(RQD=110/150=73\,\%\)</span>. Con el error del paso 1 se habría obtenido <span class="math notranslate nohighlight">\(92/150=61\,\%\)</span>.</p>
+<p><strong>Paso 3: contrastar con el mapeo.</strong> Con las tres familias, <span class="math notranslate nohighlight">\(J_v=1/0{,}10+1/0{,}5+1/1{,}0=13\)</span> discontinuidades/m³, y <span class="math notranslate nohighlight">\(RQD=115-3{,}3\times13=72\,\%\)</span>, coherente con el valor de los testigos. Pero el sondeo es casi paralelo a la foliación, la familia más frecuente, de modo que apenas la intersecta y el RQD de los testigos no refleja su efecto. Con la frecuencia total medida a lo largo de una línea perpendicular a la foliación, <span class="math notranslate nohighlight">\(\lambda\approx13\)</span> por metro, la expresión de Priest y Hudson da <span class="math notranslate nohighlight">\(RQD=100\,e^{-1{,}3}(1{,}3+1)=63\,\%\)</span>.</p>
+<p><strong>Criterio del geólogo.</strong> El valor de 73 % sobrestima la calidad en la dirección que importa, porque el puente transmitirá carga perpendicular a la foliación. Para el diseño se adopta el RQD de 63 %, y se informa la diferencia. Además, el RQD se reporta por unidad geotécnica (litología y grado de meteorización) y no como promedio de todo el sondeo: este tramo, en esquisto moderadamente meteorizado, no debe mezclarse con el esquisto fresco más profundo. Ambos valores caen en la clase regular (50 a 75 %), pero el segundo está en el límite inferior y conviene que el modelo geotécnico lo trate como un macizo de calidad regular a mala.</p>
+</div>
+</section>
+</section>
+<section id="rock-mass-rating-rmr">
+<h2>Rock Mass Rating (RMR)<a class="headerlink" href="#rock-mass-rating-rmr" title="Link to this heading">#</a></h2>
+<p>El RMR fue propuesto por <span class="bibtex-citation" id="id8">Bieniawski [<a class="reference internal" href="referencias.html#id9" title="Z. T. Bieniawski. Engineering Rock Mass Classifications. John Wiley &amp; Sons, New York, 1989.">1989</a>]</span> para túneles y revisado con más datos de campo. Suma las puntuaciones de seis parámetros:</p>
+<div class="math notranslate nohighlight">
+\[
+RMR = A_1+A_2+A_3+A_4+A_5+A_6
+\]</div>
+<p>Los cinco primeros parámetros dan el <span class="math notranslate nohighlight">\(RMR_{básico}\)</span>, que describe el macizo, y el sexto es un ajuste que depende de la obra. Se aplican a cada unidad estructural del macizo, de modo que una obra puede tener varios valores de RMR.</p>
+<figure class="align-default" id="fig-rmr-tabla">
+<a class="reference internal image-reference" href="_images/s22_0409.webp"><img alt="_images/s22_0409.webp" src="_images/s22_0409.webp" style="width: 85%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figura 41 </span><span class="caption-text">Tabla original de <span class="bibtex-citation" id="id9">Bieniawski [<a class="reference internal" href="referencias.html#id9" title="Z. T. Bieniawski. Engineering Rock Mass Classifications. John Wiley &amp; Sons, New York, 1989.">1989</a>]</span> para la puntuación de los parámetros A1 a A6.</span><a class="headerlink" href="#fig-rmr-tabla" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<section id="parametros-a1-a-a5">
+<h3>Parámetros A1 a A5<a class="headerlink" href="#parametros-a1-a-a5" title="Link to this heading">#</a></h3>
+<p><strong>A1. Resistencia de la roca intacta.</strong> Es la resistencia a la compresión simple o, en rocas de resistencia menor, el índice de carga puntual (<a class="reference internal" href="#tab-rmr-a1"><span class="std std-numref">Tabla 16</span></a>).</p>
+<div class="pst-scrollable-table-container"><table class="table" id="tab-rmr-a1">
+<caption><span class="caption-number">Tabla 16 </span><span class="caption-text">Puntuación A1 por la resistencia de la roca intacta.</span><a class="headerlink" href="#tab-rmr-a1" title="Link to this table">#</a></caption>
+<colgroup>
+<col style="width: 30.0%" />
+<col style="width: 30.0%" />
+<col style="width: 20.0%" />
+<col style="width: 20.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p><span class="math notranslate nohighlight">\(\sigma_{ci}\)</span> (MPa)</p></th>
+<th class="head"><p>Índice de carga puntual (MPa)</p></th>
+<th class="head"><p>Descripción ISRM</p></th>
+<th class="head"><p>A1</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Más de 250</p></td>
+<td><p>Más de 10</p></td>
+<td><p>R6</p></td>
+<td><p>15</p></td>
+</tr>
+<tr class="row-odd"><td><p>100 a 250</p></td>
+<td><p>4 a 10</p></td>
+<td><p>R5</p></td>
+<td><p>12</p></td>
+</tr>
+<tr class="row-even"><td><p>50 a 100</p></td>
+<td><p>2 a 4</p></td>
+<td><p>R4</p></td>
+<td><p>7</p></td>
+</tr>
+<tr class="row-odd"><td><p>25 a 50</p></td>
+<td><p>1 a 2</p></td>
+<td><p>R3</p></td>
+<td><p>4</p></td>
+</tr>
+<tr class="row-even"><td><p>5 a 25</p></td>
+<td><p>No se usa</p></td>
+<td><p>R2</p></td>
+<td><p>2</p></td>
+</tr>
+<tr class="row-odd"><td><p>1 a 5</p></td>
+<td><p>No se usa</p></td>
+<td><p>R1</p></td>
+<td><p>1</p></td>
+</tr>
+<tr class="row-even"><td><p>Menos de 1</p></td>
+<td><p>No se usa</p></td>
+<td><p>R0</p></td>
+<td><p>0</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>A2. RQD.</strong> Se obtiene de los testigos o de <span class="math notranslate nohighlight">\(J_v\)</span> (<a class="reference internal" href="#tab-rmr-a2"><span class="std std-numref">Tabla 17</span></a>).</p>
+<div class="pst-scrollable-table-container"><table class="table" id="tab-rmr-a2">
+<caption><span class="caption-number">Tabla 17 </span><span class="caption-text">Puntuación A2 por el RQD.</span><a class="headerlink" href="#tab-rmr-a2" title="Link to this table">#</a></caption>
+<colgroup>
+<col style="width: 50.0%" />
+<col style="width: 50.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>RQD (%)</p></th>
+<th class="head"><p>A2</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>90 a 100</p></td>
+<td><p>20</p></td>
+</tr>
+<tr class="row-odd"><td><p>75 a 90</p></td>
+<td><p>17</p></td>
+</tr>
+<tr class="row-even"><td><p>50 a 75</p></td>
+<td><p>13</p></td>
+</tr>
+<tr class="row-odd"><td><p>25 a 50</p></td>
+<td><p>8</p></td>
+</tr>
+<tr class="row-even"><td><p>Menos de 25</p></td>
+<td><p>3</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>A3. Espaciado de las discontinuidades.</strong> Se usa el espaciado de la familia más desfavorable, o el espaciado medio de todas (<a class="reference internal" href="#tab-rmr-a3"><span class="std std-numref">Tabla 18</span></a>).</p>
+<div class="pst-scrollable-table-container"><table class="table" id="tab-rmr-a3">
+<caption><span class="caption-number">Tabla 18 </span><span class="caption-text">Puntuación A3 por el espaciado.</span><a class="headerlink" href="#tab-rmr-a3" title="Link to this table">#</a></caption>
+<colgroup>
+<col style="width: 50.0%" />
+<col style="width: 50.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Espaciado</p></th>
+<th class="head"><p>A3</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Más de 2 m</p></td>
+<td><p>20</p></td>
+</tr>
+<tr class="row-odd"><td><p>0,6 a 2 m</p></td>
+<td><p>15</p></td>
+</tr>
+<tr class="row-even"><td><p>0,2 a 0,6 m</p></td>
+<td><p>10</p></td>
+</tr>
+<tr class="row-odd"><td><p>60 a 200 mm</p></td>
+<td><p>8</p></td>
+</tr>
+<tr class="row-even"><td><p>Menos de 60 mm</p></td>
+<td><p>5</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>A4. Condición de las discontinuidades.</strong> Es la suma de cinco subparámetros descritos antes: persistencia, abertura, rugosidad, relleno y meteorización de las paredes (<a class="reference internal" href="#tab-rmr-a4"><span class="std std-numref">Tabla 19</span></a>). Su máximo es 30 puntos.</p>
+<div class="pst-scrollable-table-container"><table class="table" id="tab-rmr-a4">
+<caption><span class="caption-number">Tabla 19 </span><span class="caption-text">Puntuación A4 por la condición de las discontinuidades (suma de los cinco subparámetros).</span><a class="headerlink" href="#tab-rmr-a4" title="Link to this table">#</a></caption>
+<colgroup>
+<col style="width: 22.0%" />
+<col style="width: 78.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Subparámetro</p></th>
+<th class="head"><p>Puntuación según la clase</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Persistencia</p></td>
+<td><p>Menos de 1 m: 6; 1 a 3 m: 4; 3 a 10 m: 2; 10 a 20 m: 1; más de 20 m: 0</p></td>
+</tr>
+<tr class="row-odd"><td><p>Abertura</p></td>
+<td><p>Cerrada: 6; menos de 0,1 mm: 5; 0,1 a 1 mm: 4; 1 a 5 mm: 1; más de 5 mm: 0</p></td>
+</tr>
+<tr class="row-even"><td><p>Rugosidad</p></td>
+<td><p>Muy rugosa: 6; rugosa: 5; ligeramente rugosa: 3; lisa: 1; pulida o con espejo de falla: 0</p></td>
+</tr>
+<tr class="row-odd"><td><p>Relleno</p></td>
+<td><p>Sin relleno: 6; duro de menos de 5 mm: 4; duro de más de 5 mm: 2; blando de menos de 5 mm: 2; blando de más de 5 mm: 0</p></td>
+</tr>
+<tr class="row-even"><td><p>Meteorización</p></td>
+<td><p>Inalterada: 6; ligeramente meteorizada: 5; moderadamente: 3; muy meteorizada: 1; descompuesta: 0</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>A5. Agua subterránea.</strong> Se evalúa por el caudal por 10 m de túnel, la relación entre presión de agua y esfuerzo principal mayor, o la descripción general (<a class="reference internal" href="#tab-rmr-a5"><span class="std std-numref">Tabla 20</span></a>).</p>
+<div class="pst-scrollable-table-container"><table class="table" id="tab-rmr-a5">
+<caption><span class="caption-number">Tabla 20 </span><span class="caption-text">Puntuación A5 por las condiciones del agua.</span><a class="headerlink" href="#tab-rmr-a5" title="Link to this table">#</a></caption>
+<colgroup>
+<col style="width: 40.0%" />
+<col style="width: 60.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Condición general</p></th>
+<th class="head"><p>A5</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Completamente seco</p></td>
+<td><p>15</p></td>
+</tr>
+<tr class="row-odd"><td><p>Húmedo</p></td>
+<td><p>10</p></td>
+</tr>
+<tr class="row-even"><td><p>Mojado</p></td>
+<td><p>7</p></td>
+</tr>
+<tr class="row-odd"><td><p>Con goteo</p></td>
+<td><p>4</p></td>
+</tr>
+<tr class="row-even"><td><p>Con flujo</p></td>
+<td><p>0</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="parametro-a6-ajuste-por-orientacion">
+<h3>Parámetro A6: ajuste por orientación<a class="headerlink" href="#parametro-a6-ajuste-por-orientacion" title="Link to this heading">#</a></h3>
+<p>La orientación se juzga como muy favorable, favorable, regular, desfavorable o muy desfavorable según la obra. En túneles, la valoración depende del rumbo respecto del eje y de si la excavación avanza a favor o en contra del buzamiento (<a class="reference internal" href="#tab-rmr-orient"><span class="std std-numref">Tabla 21</span></a>). El ajuste se resta del <span class="math notranslate nohighlight">\(RMR_{básico}\)</span> (<a class="reference internal" href="#tab-rmr-a6"><span class="std std-numref">Tabla 22</span></a>).</p>
+<div class="pst-scrollable-table-container"><table class="table" id="tab-rmr-orient">
+<caption><span class="caption-number">Tabla 21 </span><span class="caption-text">Valoración de la orientación de las discontinuidades en túneles (Bieniawski, 1989).</span><a class="headerlink" href="#tab-rmr-orient" title="Link to this table">#</a></caption>
+<colgroup>
+<col style="width: 30.0%" />
+<col style="width: 36.0%" />
+<col style="width: 34.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Rumbo respecto del eje</p></th>
+<th class="head"><p>Dirección y buzamiento</p></th>
+<th class="head"><p>Valoración</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Perpendicular al eje</p></td>
+<td><p>Avance a favor del buzamiento, 45° a 90°</p></td>
+<td><p>Muy favorable</p></td>
+</tr>
+<tr class="row-odd"><td><p>Perpendicular al eje</p></td>
+<td><p>Avance a favor del buzamiento, 20° a 45°</p></td>
+<td><p>Favorable</p></td>
+</tr>
+<tr class="row-even"><td><p>Perpendicular al eje</p></td>
+<td><p>Avance en contra del buzamiento, 45° a 90°</p></td>
+<td><p>Regular</p></td>
+</tr>
+<tr class="row-odd"><td><p>Perpendicular al eje</p></td>
+<td><p>Avance en contra del buzamiento, 20° a 45°</p></td>
+<td><p>Desfavorable</p></td>
+</tr>
+<tr class="row-even"><td><p>Paralelo al eje</p></td>
+<td><p>Buzamiento de 45° a 90°</p></td>
+<td><p>Muy desfavorable</p></td>
+</tr>
+<tr class="row-odd"><td><p>Paralelo al eje</p></td>
+<td><p>Buzamiento de 20° a 45°</p></td>
+<td><p>Regular</p></td>
+</tr>
+<tr class="row-even"><td><p>Cualquiera</p></td>
+<td><p>Buzamiento de 0° a 20°</p></td>
+<td><p>Regular</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="pst-scrollable-table-container"><table class="table" id="tab-rmr-a6">
+<caption><span class="caption-number">Tabla 22 </span><span class="caption-text">Ajuste A6 por la orientación de las discontinuidades.</span><a class="headerlink" href="#tab-rmr-a6" title="Link to this table">#</a></caption>
+<colgroup>
+<col style="width: 40.0%" />
+<col style="width: 20.0%" />
+<col style="width: 20.0%" />
+<col style="width: 20.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Valoración</p></th>
+<th class="head"><p>Túneles</p></th>
+<th class="head"><p>Cimentaciones</p></th>
+<th class="head"><p>Taludes</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Muy favorable</p></td>
+<td><p>0</p></td>
+<td><p>0</p></td>
+<td><p>0</p></td>
+</tr>
+<tr class="row-odd"><td><p>Favorable</p></td>
+<td><p>−2</p></td>
+<td><p>−2</p></td>
+<td><p>−5</p></td>
+</tr>
+<tr class="row-even"><td><p>Regular</p></td>
+<td><p>−5</p></td>
+<td><p>−7</p></td>
+<td><p>−25</p></td>
+</tr>
+<tr class="row-odd"><td><p>Desfavorable</p></td>
+<td><p>−10</p></td>
+<td><p>−15</p></td>
+<td><p>−50</p></td>
+</tr>
+<tr class="row-even"><td><p>Muy desfavorable</p></td>
+<td><p>−12</p></td>
+<td><p>−25</p></td>
+<td><p>−60</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="clases-y-recomendaciones">
+<h3>Clases y recomendaciones<a class="headerlink" href="#clases-y-recomendaciones" title="Link to this heading">#</a></h3>
+<p>El RMR varía entre 0 y 100 y define cinco clases, a cada una de las cuales <span class="bibtex-citation" id="id10">Bieniawski [<a class="reference internal" href="referencias.html#id9" title="Z. T. Bieniawski. Engineering Rock Mass Classifications. John Wiley &amp; Sons, New York, 1989.">1989</a>]</span> asocia el tiempo de autosoporte de una excavación y los parámetros de resistencia del macizo (<a class="reference internal" href="#tab-rmr-clases"><span class="std std-numref">Tabla 23</span></a>).</p>
+<div class="pst-scrollable-table-container"><table class="table" id="tab-rmr-clases">
+<caption><span class="caption-number">Tabla 23 </span><span class="caption-text">Clases del macizo según el RMR, con tiempo de autosoporte y parámetros de resistencia.</span><a class="headerlink" href="#tab-rmr-clases" title="Link to this table">#</a></caption>
+<colgroup>
+<col style="width: 8.0%" />
+<col style="width: 18.0%" />
+<col style="width: 14.0%" />
+<col style="width: 26.0%" />
+<col style="width: 17.0%" />
+<col style="width: 17.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Clase</p></th>
+<th class="head"><p>Descripción</p></th>
+<th class="head"><p>RMR</p></th>
+<th class="head"><p>Tiempo de autosoporte</p></th>
+<th class="head"><p>Cohesión (kPa)</p></th>
+<th class="head"><p>Ángulo de fricción</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>I</p></td>
+<td><p>Muy buena</p></td>
+<td><p>81 a 100</p></td>
+<td><p>20 años con luz de 15 m</p></td>
+<td><p>Más de 400</p></td>
+<td><p>Más de 45°</p></td>
+</tr>
+<tr class="row-odd"><td><p>II</p></td>
+<td><p>Buena</p></td>
+<td><p>61 a 80</p></td>
+<td><p>1 año con luz de 10 m</p></td>
+<td><p>300 a 400</p></td>
+<td><p>35° a 45°</p></td>
+</tr>
+<tr class="row-even"><td><p>III</p></td>
+<td><p>Regular</p></td>
+<td><p>41 a 60</p></td>
+<td><p>1 semana con luz de 5 m</p></td>
+<td><p>200 a 300</p></td>
+<td><p>25° a 35°</p></td>
+</tr>
+<tr class="row-odd"><td><p>IV</p></td>
+<td><p>Mala</p></td>
+<td><p>21 a 40</p></td>
+<td><p>10 horas con luz de 2,5 m</p></td>
+<td><p>100 a 200</p></td>
+<td><p>15° a 25°</p></td>
+</tr>
+<tr class="row-even"><td><p>V</p></td>
+<td><p>Muy mala</p></td>
+<td><p>Menos de 20</p></td>
+<td><p>30 minutos con luz de 1 m</p></td>
+<td><p>Menos de 100</p></td>
+<td><p>Menos de 15°</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Para un túnel de herradura de unos 10 m de luz excavado con perforación y voladura, las recomendaciones de soporte de Bieniawski son las de la <a class="reference internal" href="#tab-rmr-soporte"><span class="std std-numref">Tabla 24</span></a>.</p>
+<div class="pst-scrollable-table-container"><table class="table" id="tab-rmr-soporte">
+<caption><span class="caption-number">Tabla 24 </span><span class="caption-text">Recomendaciones de excavación y soporte para túneles de 10 m de luz según el RMR (Bieniawski, 1989).</span><a class="headerlink" href="#tab-rmr-soporte" title="Link to this table">#</a></caption>
+<colgroup>
+<col style="width: 12.0%" />
+<col style="width: 20.0%" />
+<col style="width: 26.0%" />
+<col style="width: 22.0%" />
+<col style="width: 20.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Clase</p></th>
+<th class="head"><p>Excavación</p></th>
+<th class="head"><p>Pernos (longitud, separación)</p></th>
+<th class="head"><p>Concreto lanzado</p></th>
+<th class="head"><p>Cerchas</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>I</p></td>
+<td><p>Sección completa, avance de 3 m</p></td>
+<td><p>Generalmente no necesita soporte, salvo pernos puntuales</p></td>
+<td><p>No</p></td>
+<td><p>No</p></td>
+</tr>
+<tr class="row-odd"><td><p>II</p></td>
+<td><p>Sección completa, avance de 1 a 1,5 m</p></td>
+<td><p>3 m de longitud, separados 2,5 m, con malla ocasional en la corona</p></td>
+<td><p>50 mm en la corona</p></td>
+<td><p>No</p></td>
+</tr>
+<tr class="row-even"><td><p>III</p></td>
+<td><p>Avance en galería y banco, de 1,5 a 3 m</p></td>
+<td><p>4 m de longitud, separados 1,5 a 2 m, con malla en la corona</p></td>
+<td><p>50 a 100 mm en la corona y 30 mm en hastiales</p></td>
+<td><p>No</p></td>
+</tr>
+<tr class="row-odd"><td><p>IV</p></td>
+<td><p>Avance en galería y banco, de 1 a 1,5 m, con soporte inmediato</p></td>
+<td><p>4 a 5 m de longitud, separados 1 a 1,5 m, con malla</p></td>
+<td><p>100 a 150 mm en la corona y 100 mm en hastiales</p></td>
+<td><p>Ligeras a medias, cada 1,5 m</p></td>
+</tr>
+<tr class="row-even"><td><p>V</p></td>
+<td><p>Galerías múltiples, avance de 0,5 a 1,5 m, con soporte inmediato</p></td>
+<td><p>5 a 6 m de longitud, separados 1 a 1,5 m, con malla; solera cerrada</p></td>
+<td><p>150 a 200 mm en la corona, 150 mm en hastiales y 50 mm en el frente</p></td>
+<td><p>Medias a pesadas, cada 0,75 m, con encofrado de acero</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="note admonition">
+<p class="admonition-title">Ejemplo con criterio geológico: RMR en un corte de granodiorita</p>
+<p><strong>Contexto geológico.</strong> Un corte vial de 15 m de altura y cara a 65° se excava en la granodiorita del Batolito Antioqueño, en clima tropical húmedo. Por encima de los 4 m hay saprolito, que se trata aparte como suelo y se estudia con los métodos de la mecánica de suelos. La roca de abajo se clasifica por unidades: aquí se aplica el RMR a la roca moderadamente meteorizada del tramo medio. Hay tres familias de diaclasas, de las cuales la más desfavorable buza 40° hacia afuera del talud, con dirección de buzamiento a 20° de la de la cara. El mapeo se hizo en época de lluvias: las diaclasas rezuman agua sin goteo continuo.</p>
+<p><strong>Paso 1: parámetros.</strong> La resistencia a la compresión de los testigos es 70 MPa, con <span class="math notranslate nohighlight">\(A_1=7\)</span>. El RQD, calculado con <span class="math notranslate nohighlight">\(J_v\)</span> de las tres familias, es 55 %, con <span class="math notranslate nohighlight">\(A_2=13\)</span>. El espaciado medio de la familia más desfavorable es 0,3 m, con <span class="math notranslate nohighlight">\(A_3=10\)</span>. La condición de las discontinuidades se califica así: persistencia de 3 a 10 m (2 puntos), abertura de 1 a 5 mm (1), ligeramente rugosas (3), relleno blando de menos de 5 mm, producto de la alteración de la biotita y los feldespatos (2) y paredes moderadamente meteorizadas (3), con <span class="math notranslate nohighlight">\(A_4=11\)</span>. Las diaclasas están mojadas pero sin goteo continuo, con <span class="math notranslate nohighlight">\(A_5=7\)</span>.</p>
+<p><strong>Paso 2: RMR básico.</strong> <span class="math notranslate nohighlight">\(RMR_{básico}=7+13+10+11+7=48\)</span>, clase III (regular). En la época seca las diaclasas estarían húmedas (<span class="math notranslate nohighlight">\(A_5=10\)</span>) y el valor subiría a 51.</p>
+<p><strong>Paso 3: ajuste por orientación.</strong> La familia desfavorable buza hacia afuera con un ángulo menor que el de la cara y mayor que el de fricción, una condición cinemática de falla planar. Pero su persistencia es de 3 a 10 m, mucho menor que la altura del corte, de modo que no forma por sí sola una superficie completa. El criterio del geólogo la califica como regular, con <span class="math notranslate nohighlight">\(A_6=-25\)</span> para taludes. El RMR ajustado es <span class="math notranslate nohighlight">\(48-25=23\)</span>, clase IV (mala).</p>
+<p><strong>Criterio del geólogo.</strong> El RMR básico califica al macizo como regular, pero el ajuste por orientación lo baja a la clase IV: el número comunica que la estructura, y no la roca, domina el problema. El valor se calcula con el agua de la época de lluvias, que es la condición crítica para un talud, y no con la del día del mapeo en verano. Los parámetros de resistencia asociados a la clase IV (cohesión de 100 a 200 kPa, fricción de 15° a 25°) son una referencia gruesa y no sustituyen el análisis cinemático de la familia desfavorable con proyección estereográfica. En taludes conviene complementar el RMR con el índice SMR de Romana y con el análisis de equilibrio límite de la cuña o el plano identificados.</p>
+</div>
+</section>
+</section>
+<section id="indice-q">
+<h2>Índice Q<a class="headerlink" href="#indice-q" title="Link to this heading">#</a></h2>
+<p>El sistema Q fue desarrollado por Barton, Lien y Lunde (1974) en el Instituto Geotécnico Noruego a partir de casos de túneles, y actualizado por Grimstad y Barton (1993). Cada factor se estima en campo o con testigos y se multiplica según:</p>
+<div class="math notranslate nohighlight">
+\[
+Q=\frac{RQD}{J_n}\cdot\frac{J_r}{J_a}\cdot\frac{J_w}{SRF}
+\]</div>
+<p>Los tres cocientes tienen un significado físico que ayuda a interpretar el resultado. El primero, <span class="math notranslate nohighlight">\(RQD/J_n\)</span>, representa el <strong>tamaño de los bloques</strong>. El segundo, <span class="math notranslate nohighlight">\(J_r/J_a\)</span>, representa la <strong>resistencia al corte entre los bloques</strong>: la rugosidad de las paredes dividida por su alteración o por el relleno. El tercero, <span class="math notranslate nohighlight">\(J_w/SRF\)</span>, representa el <strong>esfuerzo activo</strong>: el efecto del agua y de los esfuerzos sobre el macizo. Q varía en escala logarítmica entre 0,001 y 1000.</p>
+<figure class="align-default" id="fig-q-significado">
+<a class="reference internal image-reference" href="_images/s10_0395.webp"><img alt="_images/s10_0395.webp" src="_images/s10_0395.webp" style="width: 60%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figura 42 </span><span class="caption-text">Significado de los tres cocientes del índice Q: tamaño de bloques, resistencia al corte entre bloques y esfuerzo activo.</span><a class="headerlink" href="#fig-q-significado" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<section id="los-seis-factores">
+<h3>Los seis factores<a class="headerlink" href="#los-seis-factores" title="Link to this heading">#</a></h3>
+<p><strong>RQD.</strong> Es el índice descrito en la sección anterior. Si el RQD medido es menor o igual a 10 (incluido 0) se usa un valor nominal de 10 para calcular Q, y basta con registrarlo en intervalos de 5 (100, 95, 90…).</p>
+<p><strong><span class="math notranslate nohighlight">\(J_n\)</span>. Número de familias de discontinuidades.</strong> Mide el grado de fracturación: a más familias, menor tamaño de bloque y valor mayor de <span class="math notranslate nohighlight">\(J_n\)</span>. Se asigna con la <a class="reference internal" href="#tab-jn"><span class="std std-numref">Tabla 12</span></a> (descrita en la sección sobre el macizo). Para intersecciones de túneles se usa <span class="math notranslate nohighlight">\(3{,}0\,J_n\)</span> y para portales <span class="math notranslate nohighlight">\(2{,}0\,J_n\)</span>.</p>
+<p><strong><span class="math notranslate nohighlight">\(J_r\)</span>. Rugosidad de las discontinuidades.</strong> Se asigna con la <a class="reference internal" href="#tab-jr"><span class="std std-numref">Tabla 8</span></a>, para la familia o el plano más desfavorable. Si el espaciado medio de la familia es mayor de 3 m se suma 1,0 al valor. Para planos pulidos con estrías se puede usar <span class="math notranslate nohighlight">\(J_r=0{,}5\)</span> si las estrías están orientadas hacia la dirección de menor resistencia. En zonas con arcilla de espesor suficiente para impedir el contacto entre las paredes, <span class="math notranslate nohighlight">\(J_r=1{,}0\)</span>.</p>
+<p><strong><span class="math notranslate nohighlight">\(J_a\)</span>. Alteración y relleno de las discontinuidades.</strong> Mide la resistencia friccional por la alteración de las paredes o por el relleno. Aumenta con la presencia de minerales de arcilla blandos. Se asigna con la <a class="reference internal" href="#tab-ja"><span class="std std-numref">Tabla 25</span></a>, que distingue tres casos: paredes en contacto, paredes en contacto antes de un desplazamiento de 10 cm, y sin contacto entre paredes.</p>
+<div class="pst-scrollable-table-container"><table class="table" id="tab-ja">
+<caption><span class="caption-number">Tabla 25 </span><span class="caption-text">Índice <span class="math notranslate nohighlight">\(J_a\)</span> de alteración y relleno de las discontinuidades (Barton et al., 1974).</span><a class="headerlink" href="#tab-ja" title="Link to this table">#</a></caption>
+<colgroup>
+<col style="width: 8.0%" />
+<col style="width: 62.0%" />
+<col style="width: 12.0%" />
+<col style="width: 18.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Tipo</p></th>
+<th class="head"><p>Descripción</p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(J_a\)</span></p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(\phi_r\)</span> (°) aprox.</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>A</p></td>
+<td><p>Paredes en contacto: discontinuidad cerrada, dura, con relleno impermeable y no ablandable</p></td>
+<td><p>0,75</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>B</p></td>
+<td><p>Paredes en contacto: sin alteración, solo manchas superficiales</p></td>
+<td><p>1,0</p></td>
+<td><p>25 a 35</p></td>
+</tr>
+<tr class="row-even"><td><p>C</p></td>
+<td><p>Paredes en contacto: ligeramente alteradas, con recubrimientos minerales no ablandables, partículas arenosas y roca desintegrada libre de arcilla</p></td>
+<td><p>2,0</p></td>
+<td><p>25 a 30</p></td>
+</tr>
+<tr class="row-odd"><td><p>D</p></td>
+<td><p>Paredes en contacto: con recubrimientos limosos o areno-arcillosos y pequeña fracción de arcilla no ablandable</p></td>
+<td><p>3,0</p></td>
+<td><p>20 a 25</p></td>
+</tr>
+<tr class="row-even"><td><p>E</p></td>
+<td><p>Paredes en contacto: con recubrimientos ablandables o de arcilla de baja fricción (caolinita, mica, clorita, talco, yeso, grafito) y pequeñas cantidades de arcillas expansivas, discontinuos de 1 a 2 mm</p></td>
+<td><p>4,0</p></td>
+<td><p>8 a 16</p></td>
+</tr>
+<tr class="row-odd"><td><p>F</p></td>
+<td><p>Contacto tras desplazamiento de menos de 10 cm: partículas arenosas y roca desintegrada libre de arcilla</p></td>
+<td><p>4,0</p></td>
+<td><p>25 a 30</p></td>
+</tr>
+<tr class="row-even"><td><p>G</p></td>
+<td><p>Contacto tras desplazamiento de menos de 10 cm: rellenos de arcilla muy consolidados, no ablandables (menos de 5 mm de espesor)</p></td>
+<td><p>6,0</p></td>
+<td><p>16 a 24</p></td>
+</tr>
+<tr class="row-odd"><td><p>H</p></td>
+<td><p>Contacto tras desplazamiento de menos de 10 cm: rellenos de arcilla de consolidación media o baja, ablandables (menos de 5 mm)</p></td>
+<td><p>8,0</p></td>
+<td><p>12 a 16</p></td>
+</tr>
+<tr class="row-even"><td><p>J</p></td>
+<td><p>Contacto tras desplazamiento de menos de 10 cm: rellenos de arcilla expansiva, como montmorillonita (menos de 5 mm); el valor depende del porcentaje de arcilla expansiva y del acceso al agua</p></td>
+<td><p>8 a 12</p></td>
+<td><p>6 a 12</p></td>
+</tr>
+<tr class="row-odd"><td><p>K, L, M</p></td>
+<td><p>Sin contacto entre paredes: zonas o bandas de roca desintegrada o triturada y arcilla (véanse G, H y J para las condiciones de la arcilla)</p></td>
+<td><p>6, 8 u 8 a 12</p></td>
+<td><p>6 a 24</p></td>
+</tr>
+<tr class="row-even"><td><p>N</p></td>
+<td><p>Sin contacto entre paredes: zonas o bandas de limo o arena arcillosa, con pequeña fracción de arcilla no ablandable</p></td>
+<td><p>5,0</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>O, P, R</p></td>
+<td><p>Sin contacto entre paredes: zonas o bandas gruesas y continuas de arcilla (véanse G, H y J para las condiciones de la arcilla)</p></td>
+<td><p>10 a 13, 6 a 24</p></td>
+<td><p>6 a 24</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<figure class="align-default" id="fig-ja-original">
+<a class="reference internal image-reference" href="_images/s14_0400.webp"><img alt="_images/s14_0400.webp" src="_images/s14_0400.webp" style="width: 60%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figura 43 </span><span class="caption-text">Parte inferior de la tabla de <span class="math notranslate nohighlight">\(J_a\)</span> en su presentación original de Barton et al. (1974).</span><a class="headerlink" href="#fig-ja-original" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<p><strong><span class="math notranslate nohighlight">\(J_w\)</span>. Reducción por agua.</strong> Mide el efecto del agua sobre el macizo: reduce la resistencia al corte efectiva de las discontinuidades por la presión del agua, y puede lavar los rellenos. Se asigna con la <a class="reference internal" href="#tab-jw"><span class="std std-numref">Tabla 26</span></a>.</p>
+<div class="pst-scrollable-table-container"><table class="table" id="tab-jw">
+<caption><span class="caption-number">Tabla 26 </span><span class="caption-text">Factor de reducción por agua <span class="math notranslate nohighlight">\(J_w\)</span> (Barton et al., 1974).</span><a class="headerlink" href="#tab-jw" title="Link to this table">#</a></caption>
+<colgroup>
+<col style="width: 8.0%" />
+<col style="width: 52.0%" />
+<col style="width: 20.0%" />
+<col style="width: 20.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Tipo</p></th>
+<th class="head"><p>Condición</p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(J_w\)</span></p></th>
+<th class="head"><p>Presión aproximada del agua (kgf/cm²)</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>A</p></td>
+<td><p>Excavación seca o afluencia pequeña, menos de 5 l/min localmente</p></td>
+<td><p>1,0</p></td>
+<td><p>Menos de 1</p></td>
+</tr>
+<tr class="row-odd"><td><p>B</p></td>
+<td><p>Afluencia o presión media, con lavado ocasional de los rellenos</p></td>
+<td><p>0,66</p></td>
+<td><p>1 a 2,5</p></td>
+</tr>
+<tr class="row-even"><td><p>C</p></td>
+<td><p>Afluencia grande o presión alta en roca competente con discontinuidades sin relleno</p></td>
+<td><p>0,5</p></td>
+<td><p>2,5 a 10</p></td>
+</tr>
+<tr class="row-odd"><td><p>D</p></td>
+<td><p>Afluencia grande o presión alta, con lavado considerable de los rellenos</p></td>
+<td><p>0,33</p></td>
+<td><p>2,5 a 10</p></td>
+</tr>
+<tr class="row-even"><td><p>E</p></td>
+<td><p>Afluencia o presión excepcionalmente alta con las voladuras, y que decae con el tiempo</p></td>
+<td><p>0,2 a 0,1</p></td>
+<td><p>Más de 10</p></td>
+</tr>
+<tr class="row-odd"><td><p>F</p></td>
+<td><p>Afluencia o presión excepcionalmente alta de forma continua, sin decaimiento notable</p></td>
+<td><p>0,1 a 0,05</p></td>
+<td><p>Más de 10</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Los valores C a F son estimaciones groseras: se aumenta <span class="math notranslate nohighlight">\(J_w\)</span> si se instala drenaje. Los problemas especiales causados por la formación de hielo no se consideran.</p>
+<p><strong>SRF. Factor de reducción por esfuerzos.</strong> Se evalúa según el caso: zonas de debilidad que cruzan la excavación y pueden aflojar el macizo, roca competente con problemas de esfuerzos (relación entre la resistencia de la roca y los esfuerzos in situ), roca fluyente (<em>squeezing</em>) o roca expansiva (<a class="reference internal" href="#tab-srf"><span class="std std-numref">Tabla 27</span></a>). Se reducen los valores de SRF de las zonas de debilidad entre 25 y 50 % si las zonas de cizalla influyen pero no intersectan la excavación.</p>
+<div class="pst-scrollable-table-container"><table class="table" id="tab-srf">
+<caption><span class="caption-number">Tabla 27 </span><span class="caption-text">Factor de reducción por esfuerzos SRF (Barton et al., 1974).</span><a class="headerlink" href="#tab-srf" title="Link to this table">#</a></caption>
+<colgroup>
+<col style="width: 8.0%" />
+<col style="width: 62.0%" />
+<col style="width: 15.0%" />
+<col style="width: 15.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Tipo</p></th>
+<th class="head"><p>Descripción</p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(\sigma_c/\sigma_1\)</span> y <span class="math notranslate nohighlight">\(\sigma_t/\sigma_1\)</span></p></th>
+<th class="head"><p>SRF</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>A</p></td>
+<td><p>Zonas de debilidad: varias zonas con arcilla o roca químicamente desintegrada, roca muy suelta alrededor (cualquier profundidad)</p></td>
+<td></td>
+<td><p>10</p></td>
+</tr>
+<tr class="row-odd"><td><p>B</p></td>
+<td><p>Una sola zona de debilidad con arcilla o roca desintegrada (profundidad de excavación menor de 50 m)</p></td>
+<td></td>
+<td><p>5,0</p></td>
+</tr>
+<tr class="row-even"><td><p>C</p></td>
+<td><p>Una sola zona de debilidad con arcilla o roca desintegrada (profundidad de excavación mayor de 50 m)</p></td>
+<td></td>
+<td><p>2,5</p></td>
+</tr>
+<tr class="row-odd"><td><p>D</p></td>
+<td><p>Varias zonas de cizalla en roca competente, sin arcilla y con roca suelta alrededor (cualquier profundidad)</p></td>
+<td></td>
+<td><p>7,5</p></td>
+</tr>
+<tr class="row-even"><td><p>E</p></td>
+<td><p>Una sola zona de cizalla en roca competente, sin arcilla (profundidad menor de 50 m)</p></td>
+<td></td>
+<td><p>5,0</p></td>
+</tr>
+<tr class="row-odd"><td><p>F</p></td>
+<td><p>Una sola zona de cizalla en roca competente, sin arcilla (profundidad mayor de 50 m)</p></td>
+<td></td>
+<td><p>2,5</p></td>
+</tr>
+<tr class="row-even"><td><p>G</p></td>
+<td><p>Diaclasas abiertas sueltas, muy fracturado, «cubos de azúcar» (cualquier profundidad)</p></td>
+<td></td>
+<td><p>5,0</p></td>
+</tr>
+<tr class="row-odd"><td><p>H</p></td>
+<td><p>Roca competente, esfuerzos bajos y cercanos a la superficie</p></td>
+<td><p><span class="math notranslate nohighlight">\(\sigma_c/\sigma_1&gt;200\)</span>; <span class="math notranslate nohighlight">\(\sigma_t/\sigma_1&gt;13\)</span></p></td>
+<td><p>2,5</p></td>
+</tr>
+<tr class="row-even"><td><p>J</p></td>
+<td><p>Roca competente, esfuerzos medios</p></td>
+<td><p>200 a 10; 13 a 0,66</p></td>
+<td><p>1,0</p></td>
+</tr>
+<tr class="row-odd"><td><p>K</p></td>
+<td><p>Roca competente, esfuerzos altos y estructura muy cerrada (usualmente favorable para la estabilidad, puede ser desfavorable para las paredes)</p></td>
+<td><p>10 a 5; 0,66 a 0,33</p></td>
+<td><p>0,5 a 2</p></td>
+</tr>
+<tr class="row-even"><td><p>L</p></td>
+<td><p>Estallido de roca moderado (roca masiva)</p></td>
+<td><p>5 a 2,5; 0,33 a 0,16</p></td>
+<td><p>5 a 10</p></td>
+</tr>
+<tr class="row-odd"><td><p>M</p></td>
+<td><p>Estallido de roca fuerte (roca masiva)</p></td>
+<td><p>Menos de 2,5; menos de 0,16</p></td>
+<td><p>10 a 20</p></td>
+</tr>
+<tr class="row-even"><td><p>N</p></td>
+<td><p>Roca fluyente (<em>squeezing</em>): presión moderada</p></td>
+<td></td>
+<td><p>5 a 10</p></td>
+</tr>
+<tr class="row-odd"><td><p>O</p></td>
+<td><p>Roca fluyente: presión fuerte</p></td>
+<td></td>
+<td><p>10 a 20</p></td>
+</tr>
+<tr class="row-even"><td><p>P</p></td>
+<td><p>Roca expansiva: presión moderada</p></td>
+<td></td>
+<td><p>5 a 10</p></td>
+</tr>
+<tr class="row-odd"><td><p>R</p></td>
+<td><p>Roca expansiva: presión fuerte</p></td>
+<td></td>
+<td><p>10 a 15</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<figure class="align-default" id="fig-q-notas">
+<a class="reference internal image-reference" href="_images/s17_0404.webp"><img alt="_images/s17_0404.webp" src="_images/s17_0404.webp" style="width: 75%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figura 44 </span><span class="caption-text">Notas de Barton et al. sobre el uso de las tablas de Q: estimación del RQD a partir de <span class="math notranslate nohighlight">\(J_v\)</span>, efecto de la foliación sobre <span class="math notranslate nohighlight">\(J_n\)</span> y elección de la familia más desfavorable para <span class="math notranslate nohighlight">\(J_r\)</span> y <span class="math notranslate nohighlight">\(J_a\)</span>.</span><a class="headerlink" href="#fig-q-notas" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<p>Al usar las tablas deben tenerse en cuenta algunas reglas de <span class="bibtex-citation" id="id11">Barton <em>et al.</em> [<a class="reference internal" href="referencias.html#id62" title="N. Barton, R. Lien, and J. Lunde. Engineering classification of rock masses for the design of tunnel support. Rock Mechanics, 6(4):189–236, 1974.">1974</a>]</span>. Si no hay testigos, el RQD se estima con <span class="math notranslate nohighlight">\(RQD=115-3{,}3\,J_v\)</span>. Si hay una foliación o esquistosidad fuerte, el <span class="math notranslate nohighlight">\(J_n\)</span> se afecta: si es muy marcada se cuenta como una familia más. Los factores <span class="math notranslate nohighlight">\(J_r\)</span> y <span class="math notranslate nohighlight">\(J_a\)</span> deben corresponder a la familia más débil o más desfavorable, aunque si esa familia está bien orientada para la estabilidad puede tomarse la segunda más desfavorable. Y las resistencias de la roca para el SRF deben evaluarse en condición saturada si corresponde.</p>
+</section>
+<section id="clasificacion-del-macizo">
+<h3>Clasificación del macizo<a class="headerlink" href="#clasificacion-del-macizo" title="Link to this heading">#</a></h3>
+<p>El valor de Q define nueve clases (<a class="reference internal" href="#tab-q-clases"><span class="std std-numref">Tabla 28</span></a>).</p>
+<div class="pst-scrollable-table-container"><table class="table" id="tab-q-clases">
+<caption><span class="caption-number">Tabla 28 </span><span class="caption-text">Clases de calidad del macizo rocoso según el índice Q.</span><a class="headerlink" href="#tab-q-clases" title="Link to this table">#</a></caption>
+<colgroup>
+<col style="width: 50.0%" />
+<col style="width: 50.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Calidad del macizo</p></th>
+<th class="head"><p>Q</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Excepcionalmente mala</p></td>
+<td><p>0,001 a 0,01</p></td>
+</tr>
+<tr class="row-odd"><td><p>Extremadamente mala</p></td>
+<td><p>0,01 a 0,1</p></td>
+</tr>
+<tr class="row-even"><td><p>Muy mala</p></td>
+<td><p>0,1 a 1</p></td>
+</tr>
+<tr class="row-odd"><td><p>Mala</p></td>
+<td><p>1 a 4</p></td>
+</tr>
+<tr class="row-even"><td><p>Media</p></td>
+<td><p>4 a 10</p></td>
+</tr>
+<tr class="row-odd"><td><p>Buena</p></td>
+<td><p>10 a 40</p></td>
+</tr>
+<tr class="row-even"><td><p>Muy buena</p></td>
+<td><p>40 a 100</p></td>
+</tr>
+<tr class="row-odd"><td><p>Extremadamente buena</p></td>
+<td><p>100 a 400</p></td>
+</tr>
+<tr class="row-even"><td><p>Excepcionalmente buena</p></td>
+<td><p>400 a 1000</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="soporte-recomendado-segun-q">
+<h3>Soporte recomendado según Q<a class="headerlink" href="#soporte-recomendado-segun-q" title="Link to this heading">#</a></h3>
+<p>Para seleccionar el soporte, Q se combina con la <strong>dimensión equivalente</strong> de la excavación:</p>
+<div class="math notranslate nohighlight">
+\[
+D_e=\frac{\text{luz o altura de la excavación (m)}}{ESR}
+\]</div>
+<p>donde ESR (<em>Excavation Support Ratio</em>) es un factor que expresa el nivel de seguridad requerido (<a class="reference internal" href="#tab-esr"><span class="std std-numref">Tabla 29</span></a>): cuanto más crítica o permanente la obra, menor es el ESR y, por tanto, mayor la dimensión equivalente y el soporte necesario.</p>
+<div class="pst-scrollable-table-container"><table class="table" id="tab-esr">
+<caption><span class="caption-number">Tabla 29 </span><span class="caption-text">Relación de soporte de la excavación ESR (Barton et al., 1974).</span><a class="headerlink" href="#tab-esr" title="Link to this table">#</a></caption>
+<colgroup>
+<col style="width: 10.0%" />
+<col style="width: 72.0%" />
+<col style="width: 18.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Categoría</p></th>
+<th class="head"><p>Tipo de excavación</p></th>
+<th class="head"><p>ESR</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>A</p></td>
+<td><p>Excavaciones mineras temporales</p></td>
+<td><p>3 a 5</p></td>
+</tr>
+<tr class="row-odd"><td><p>B</p></td>
+<td><p>Excavaciones mineras permanentes, túneles de agua para hidroeléctricas (excluidas las tuberías forzadas de alta presión), túneles piloto, galerías y avances para excavaciones grandes</p></td>
+<td><p>1,6</p></td>
+</tr>
+<tr class="row-even"><td><p>C</p></td>
+<td><p>Cámaras de almacenamiento, plantas de tratamiento de agua, túneles carreteros y ferroviarios menores, cámaras de compensación y túneles de acceso</p></td>
+<td><p>1,3</p></td>
+</tr>
+<tr class="row-odd"><td><p>D</p></td>
+<td><p>Centrales eléctricas, túneles carreteros y ferroviarios mayores, cámaras de defensa civil, intersecciones de portales</p></td>
+<td><p>1,0</p></td>
+</tr>
+<tr class="row-even"><td><p>E</p></td>
+<td><p>Centrales nucleares subterráneas, estaciones de ferrocarril, instalaciones públicas y fábricas</p></td>
+<td><p>0,8</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Con Q y <span class="math notranslate nohighlight">\(D_e\)</span> se entra en el ábaco de soporte (<a class="reference internal" href="#fig-q-soporte"><span class="std std-numref">Figura 45</span></a>), que divide el plano en nueve categorías de refuerzo, desde la excavación sin soporte hasta el revestimiento de concreto vaciado (<a class="reference internal" href="#tab-q-categorias"><span class="std std-numref">Tabla 30</span></a>).</p>
+<figure class="align-default" id="fig-q-soporte">
+<a class="reference internal image-reference" href="_images/s19_0406.webp"><img alt="_images/s19_0406.webp" src="_images/s19_0406.webp" style="width: 85%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figura 45 </span><span class="caption-text">Ábaco de soporte basado en Q: el eje horizontal es Q (escala logarítmica), el vertical es la luz o altura dividida por ESR, y las zonas numeradas indican la categoría de refuerzo, la separación de pernos y su longitud. Fuente: Grimstad y Barton (1993).</span><a class="headerlink" href="#fig-q-soporte" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<div class="pst-scrollable-table-container"><table class="table" id="tab-q-categorias">
+<caption><span class="caption-number">Tabla 30 </span><span class="caption-text">Categorías de refuerzo del ábaco de soporte basado en Q.</span><a class="headerlink" href="#tab-q-categorias" title="Link to this table">#</a></caption>
+<colgroup>
+<col style="width: 12.0%" />
+<col style="width: 88.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Categoría</p></th>
+<th class="head"><p>Soporte recomendado</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1</p></td>
+<td><p>Sin soporte</p></td>
+</tr>
+<tr class="row-odd"><td><p>2</p></td>
+<td><p>Pernos puntuales</p></td>
+</tr>
+<tr class="row-even"><td><p>3</p></td>
+<td><p>Pernos sistemáticos</p></td>
+</tr>
+<tr class="row-odd"><td><p>4</p></td>
+<td><p>Pernos sistemáticos con concreto lanzado sin reforzar, de 40 a 100 mm</p></td>
+</tr>
+<tr class="row-even"><td><p>5</p></td>
+<td><p>Concreto lanzado reforzado con fibras, de 50 a 90 mm, y pernos</p></td>
+</tr>
+<tr class="row-odd"><td><p>6</p></td>
+<td><p>Concreto lanzado reforzado con fibras, de 90 a 120 mm, y pernos</p></td>
+</tr>
+<tr class="row-even"><td><p>7</p></td>
+<td><p>Concreto lanzado reforzado con fibras, de 120 a 150 mm, y pernos</p></td>
+</tr>
+<tr class="row-odd"><td><p>8</p></td>
+<td><p>Concreto lanzado reforzado con fibras de más de 150 mm, con nervios de concreto lanzado reforzado y pernos</p></td>
+</tr>
+<tr class="row-even"><td><p>9</p></td>
+<td><p>Revestimiento de concreto vaciado</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Además del ábaco, hay relaciones empíricas útiles. La luz máxima que se sostiene sin soporte es <span class="math notranslate nohighlight">\(B_{max}\approx 2\,ESR\,Q^{0{,}4}\)</span> (en metros). La longitud de los pernos en la corona se estima con <span class="math notranslate nohighlight">\(L=2+0{,}15\,B/ESR\)</span>, donde <span class="math notranslate nohighlight">\(B\)</span> es la luz de la excavación, y en los hastiales con <span class="math notranslate nohighlight">\(L=2+0{,}15\,H/ESR\)</span>.</p>
+<div class="note admonition">
+<p class="admonition-title">Ejemplo con criterio geológico: Q en un túnel que cruza una zona de falla</p>
+<p><strong>Contexto geológico.</strong> Un túnel vial de 9 m de luz, con 120 m de cobertura, atraviesa esquistos del Complejo Cajamarca (resistencia a la compresión de 60 MPa) y cruza una zona de falla de unos 6 m de espesor, con núcleo de arcilla de falla. Se califican por separado el esquisto y la zona de falla, porque son unidades de comportamiento distinto.</p>
+<p><strong>Zona A: esquisto.</strong> <span class="math notranslate nohighlight">\(RQD=70\)</span>. Hay foliación, una familia de diaclasas y diaclasas aleatorias: <span class="math notranslate nohighlight">\(J_n=6\)</span>. La foliación, la discontinuidad más débil, es plana y lisa: <span class="math notranslate nohighlight">\(J_r=1{,}0\)</span>. Sus superficies tienen recubrimientos de clorita y sericita, de baja fricción: <span class="math notranslate nohighlight">\(J_a=4{,}0\)</span>. La excavación está seca: <span class="math notranslate nohighlight">\(J_w=1{,}0\)</span>. El esfuerzo vertical es <span class="math notranslate nohighlight">\(\sigma_1\approx0{,}027\times120=3{,}2\)</span> MPa y <span class="math notranslate nohighlight">\(\sigma_c/\sigma_1=60/3{,}2\approx19\)</span>, esfuerzos medios: <span class="math notranslate nohighlight">\(SRF=1{,}0\)</span>.
+<span class="math notranslate nohighlight">\(Q_A=(70/6)(1{,}0/4{,}0)(1{,}0/1{,}0)=2{,}9\)</span>, calidad mala.</p>
+<p><strong>Zona B: falla.</strong> <span class="math notranslate nohighlight">\(RQD\)</span> nominal de 10. Roca triturada con aspecto de suelo: <span class="math notranslate nohighlight">\(J_n=15\)</span>. La arcilla de falla impide el contacto entre paredes: <span class="math notranslate nohighlight">\(J_r=1{,}0\)</span>. Roca desintegrada con arcilla: <span class="math notranslate nohighlight">\(J_a=8{,}0\)</span>. Hay afluencia grande por la zona: <span class="math notranslate nohighlight">\(J_w=0{,}5\)</span>. Una zona de debilidad con arcilla a más de 50 m de profundidad: <span class="math notranslate nohighlight">\(SRF=2{,}5\)</span>.
+<span class="math notranslate nohighlight">\(Q_B=(10/15)(1{,}0/8{,}0)(0{,}5/2{,}5)=0{,}017\)</span>, calidad extremadamente mala.</p>
+<p><strong>Soporte.</strong> Para un túnel carretero menor, <span class="math notranslate nohighlight">\(ESR=1{,}3\)</span> y <span class="math notranslate nohighlight">\(D_e=9/1{,}3=6{,}9\)</span>. La luz máxima sin soporte es <span class="math notranslate nohighlight">\(2\times1{,}3\times2{,}9^{0{,}4}\approx4{,}0\)</span> m en el esquisto y <span class="math notranslate nohighlight">\(2\times1{,}3\times0{,}017^{0{,}4}\approx0{,}5\)</span> m en la falla, ambas menores que 9 m. En el ábaco (<a class="reference internal" href="#fig-q-soporte"><span class="std std-numref">Figura 45</span></a>), el esquisto cae en las categorías 4 y 5 (pernos sistemáticos y concreto lanzado, con fibras si el espesor es de 50 mm o más), y la zona de falla en las categorías 8 y 9 (concreto lanzado reforzado con nervios o revestimiento de concreto vaciado). La longitud de los pernos es <span class="math notranslate nohighlight">\(L=2+0{,}15\times9/1{,}3\approx3{,}0\)</span> m.</p>
+<p><strong>Criterio del geólogo.</strong> Q varía en escala logarítmica: entre ambas zonas hay un factor de 170, y por eso un valor promedio no tiene sentido. Se califica con la foliación como familia crítica porque es continua, lisa y recubierta de minerales micáceos, aunque el resto de las diaclasas sea más rugoso. Q no incluye la orientación de la foliación respecto del eje del túnel: si la foliación buza en el sentido del avance con un ángulo bajo, se espera sobreexcavación en la clave, y eso exige un análisis de cuñas adicional. La zona de falla debe anticiparse con sondeos de avance (longitud y ubicación por confirmar con la geofísica), porque el cambio de Q es abrupto y obliga a avanzar con pre-soporte (paraguas de tubos) y drenaje previo al frente. También debe verificarse que <span class="math notranslate nohighlight">\(J_a\)</span> refleje la mineralogía real de la arcilla: si el núcleo contiene arcillas expansivas, <span class="math notranslate nohighlight">\(J_a\)</span> y SRF sube.</p>
+</div>
+</section>
+</section>
+<section id="geological-strength-index-gsi">
+<h2>Geological Strength Index (GSI)<a class="headerlink" href="#geological-strength-index-gsi" title="Link to this heading">#</a></h2>
+<p>El GSI, propuesto por Hoek (1994) y <span class="bibtex-citation" id="id12">Hoek <em>et al.</em> [<a class="reference internal" href="referencias.html#id23" title="Evert Hoek, P. K. Kaiser, and W. F. Bawden. Support of Underground Excavations in Hard Rock. Balkema, Rotterdam, 1995.">1995</a>]</span>, estima la calidad del macizo a partir de una observación geológica directa. Es el sistema más cercano al lenguaje del geólogo porque no requiere ensayos sino una buena descripción de afloramientos, y su función principal es alimentar el criterio de falla de Hoek y Brown para el macizo rocoso, que se estudia en el capítulo <a class="reference internal" href="12_resistencia_rocas.html#cap-resistencia-rocas"><span class="std std-ref">Resistencia de las rocas y de los macizos rocosos</span></a>.</p>
+<section id="los-dos-factores-del-gsi">
+<h3>Los dos factores del GSI<a class="headerlink" href="#los-dos-factores-del-gsi" title="Link to this heading">#</a></h3>
+<p>El ábaco tiene dos ejes. El eje vertical describe la <strong>estructura del macizo</strong>: el grado de fracturación y la trabazón de los bloques. El eje horizontal describe la <strong>condición de las superficies de las discontinuidades</strong>: su rugosidad, su meteorización y su relleno. El GSI se lee en la intersección de ambos (<a class="reference internal" href="#tab-gsi-estructura"><span class="std std-numref">Tabla 31</span></a> y <a class="reference internal" href="#tab-gsi-superficie"><span class="std std-numref">Tabla 32</span></a>).</p>
+<div class="pst-scrollable-table-container"><table class="table" id="tab-gsi-estructura">
+<caption><span class="caption-number">Tabla 31 </span><span class="caption-text">Estructura del macizo en el ábaco del GSI (eje vertical).</span><a class="headerlink" href="#tab-gsi-estructura" title="Link to this table">#</a></caption>
+<colgroup>
+<col style="width: 28.0%" />
+<col style="width: 72.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Estructura</p></th>
+<th class="head"><p>Descripción</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Intacta o masiva</p></td>
+<td><p>Roca intacta o roca masiva <em>in situ</em> con pocas discontinuidades muy separadas</p></td>
+</tr>
+<tr class="row-odd"><td><p>En bloques</p></td>
+<td><p>Macizo poco perturbado, con bloques cúbicos bien trabados formados por tres familias de discontinuidades ortogonales</p></td>
+</tr>
+<tr class="row-even"><td><p>Muy fracturada en bloques</p></td>
+<td><p>Macizo parcialmente perturbado, con bloques angulosos de varias caras formados por cuatro o más familias</p></td>
+</tr>
+<tr class="row-odd"><td><p>Fracturada y perturbada, con estratificación</p></td>
+<td><p>Macizo plegado y fallado, con bloques angulares formados por la intersección de muchas familias, y planos de estratificación o esquistosidad continuos</p></td>
+</tr>
+<tr class="row-even"><td><p>Desintegrada</p></td>
+<td><p>Macizo muy fracturado, con mezcla de fragmentos angulares y redondeados, mal trabado</p></td>
+</tr>
+<tr class="row-odd"><td><p>Laminada o cizallada</p></td>
+<td><p>Falta de bloques por el espaciado muy pequeño de la foliación o de las zonas de cizalla</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="pst-scrollable-table-container"><table class="table" id="tab-gsi-superficie">
+<caption><span class="caption-number">Tabla 32 </span><span class="caption-text">Condición de las superficies de las discontinuidades en el ábaco del GSI (eje horizontal).</span><a class="headerlink" href="#tab-gsi-superficie" title="Link to this table">#</a></caption>
+<colgroup>
+<col style="width: 20.0%" />
+<col style="width: 80.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Condición</p></th>
+<th class="head"><p>Descripción</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Muy buena</p></td>
+<td><p>Superficies muy rugosas y frescas, sin meteorización</p></td>
+</tr>
+<tr class="row-odd"><td><p>Buena</p></td>
+<td><p>Superficies rugosas, ligeramente meteorizadas, con manchas de óxido</p></td>
+</tr>
+<tr class="row-even"><td><p>Regular</p></td>
+<td><p>Superficies lisas, moderadamente meteorizadas o alteradas</p></td>
+</tr>
+<tr class="row-odd"><td><p>Pobre</p></td>
+<td><p>Superficies pulidas, muy meteorizadas, con recubrimientos o rellenos compactos o fragmentos angulares</p></td>
+</tr>
+<tr class="row-even"><td><p>Muy pobre</p></td>
+<td><p>Superficies pulidas, muy meteorizadas, con rellenos de arcilla blanda</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<figure class="align-default" id="fig-gsi">
+<a class="reference internal image-reference" href="_images/s25_0412.webp"><img alt="_images/s25_0412.webp" src="_images/s25_0412.webp" style="width: 70%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figura 46 </span><span class="caption-text">Ábaco para la estimación del GSI a partir de la estructura del macizo y de la condición de las discontinuidades.</span><a class="headerlink" href="#fig-gsi" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+</section>
+<section id="valores-y-clases">
+<h3>Valores y clases<a class="headerlink" href="#valores-y-clases" title="Link to this heading">#</a></h3>
+<p>El GSI varía entre 0 y 100. Los intervalos más usados para clasificar el macizo son los de la <a class="reference internal" href="#tab-gsi-clases"><span class="std std-numref">Tabla 33</span></a>.</p>
+<div class="pst-scrollable-table-container"><table class="table" id="tab-gsi-clases">
+<caption><span class="caption-number">Tabla 33 </span><span class="caption-text">Clases de macizo rocoso según el GSI.</span><a class="headerlink" href="#tab-gsi-clases" title="Link to this table">#</a></caption>
+<colgroup>
+<col style="width: 50.0%" />
+<col style="width: 50.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Calidad del macizo</p></th>
+<th class="head"><p>GSI</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Muy buena</p></td>
+<td><p>80 a 100</p></td>
+</tr>
+<tr class="row-odd"><td><p>Buena</p></td>
+<td><p>60 a 80</p></td>
+</tr>
+<tr class="row-even"><td><p>Regular</p></td>
+<td><p>40 a 60</p></td>
+</tr>
+<tr class="row-odd"><td><p>Pobre</p></td>
+<td><p>20 a 40</p></td>
+</tr>
+<tr class="row-even"><td><p>Muy pobre</p></td>
+<td><p>Menos de 20</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="cuantificacion-del-gsi">
+<h3>Cuantificación del GSI<a class="headerlink" href="#cuantificacion-del-gsi" title="Link to this heading">#</a></h3>
+<p>Aunque el GSI se concibió como una estimación cualitativa, hay formas de cuantificarlo para reducir la subjetividad. <span class="bibtex-citation" id="id13">Sönmez and Ulusay [<a class="reference internal" href="referencias.html#id63" title="H. Sönmez and R. Ulusay. Modifications to the geological strength index (gsi) and their applicability to stability of slopes. International Journal of Rock Mechanics and Mining Sciences, 36(6):743–760, 1999.">1999</a>]</span> proponen estimarlo a partir de dos índices: la valoración de la estructura, <span class="math notranslate nohighlight">\(SR=-17{,}5\ln J_v+79{,}8\)</span>, y la valoración de la condición de las superficies, <span class="math notranslate nohighlight">\(SCR=R_r+R_w+R_f\)</span>, que suma las puntuaciones de rugosidad, meteorización y relleno (<a class="reference internal" href="#tab-scr"><span class="std std-numref">Tabla 34</span></a>). El GSI se lee en el gráfico a partir de ambos.</p>
+<figure class="align-default" id="fig-gsi-cuantitativo">
+<a class="reference internal image-reference" href="_images/s24_0411.webp"><img alt="_images/s24_0411.webp" src="_images/s24_0411.webp" style="width: 80%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figura 47 </span><span class="caption-text">Cuantificación del GSI con el índice volumétrico de diaclasas <span class="math notranslate nohighlight">\(J_v\)</span> y la condición de las superficies (SCR).</span><a class="headerlink" href="#fig-gsi-cuantitativo" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<div class="pst-scrollable-table-container"><table class="table" id="tab-scr">
+<caption><span class="caption-number">Tabla 34 </span><span class="caption-text">Puntuación de la condición de las superficies, <span class="math notranslate nohighlight">\(SCR=R_r+R_w+R_f\)</span> (Sönmez y Ulusay, 1999).</span><a class="headerlink" href="#tab-scr" title="Link to this table">#</a></caption>
+<colgroup>
+<col style="width: 22.0%" />
+<col style="width: 78.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Componente</p></th>
+<th class="head"><p>Puntuación según la clase</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Rugosidad <span class="math notranslate nohighlight">\(R_r\)</span></p></td>
+<td><p>Muy rugosa: 6; rugosa: 5; ligeramente rugosa: 3; lisa: 1; pulida o con espejo de falla: 0</p></td>
+</tr>
+<tr class="row-odd"><td><p>Meteorización <span class="math notranslate nohighlight">\(R_w\)</span></p></td>
+<td><p>Ninguna: 6; ligera: 5; moderada: 3; alta: 2; descompuesta: 1</p></td>
+</tr>
+<tr class="row-even"><td><p>Relleno <span class="math notranslate nohighlight">\(R_f\)</span></p></td>
+<td><p>Ninguno: 6; duro de menos de 5 mm: 4; duro de más de 5 mm: 2; blando de menos de 5 mm: 2; blando de más de 5 mm: 0</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>También se puede estimar con el RMR: para macizos de calidad media a buena, <span class="math notranslate nohighlight">\(GSI\approx RMR_{89}-5\)</span>. <span class="bibtex-citation" id="id14">Hoek <em>et al.</em> [<a class="reference internal" href="referencias.html#id64" title="E. Hoek, T. G. Carter, and M. S. Diederichs. Quantification of the geological strength index chart. In 47th US Rock Mechanics / Geomechanics Symposium. ARMA, 2013. ARMA 13-672.">2013</a>]</span> proponen una forma más directa que usa los mismos subparámetros del RMR:</p>
+<div class="math notranslate nohighlight">
+\[
+GSI = 1{,}5\,J_{Cond89}+\frac{RQD}{2}
+\]</div>
+<p>donde <span class="math notranslate nohighlight">\(J_{Cond89}\)</span> es la puntuación de la condición de las discontinuidades (A4) del RMR de 1989, con un máximo de 30 puntos para las condiciones muy buenas. El GSI no se aplica a macizos con comportamiento controlado por una sola estructura dominante, como un plano de estratificación desfavorable, ni a rocas muy anisótropas sin una estructura con aspecto de macizo isótropo.</p>
+<div class="note admonition">
+<p class="admonition-title">Ejemplo con criterio geológico: GSI en un macizo de lutitas y areniscas plegadas</p>
+<p><strong>Contexto geológico.</strong> Una ladera de la cordillera expone una secuencia de lutitas con intercalaciones delgadas de arenisca, plegada, con un corte vial reciente en la charnela de un pliegue. La estratificación es continua en decenas de metros y buza 55° hacia la vía. En la charnela hay además fracturas de plegamiento, que aumentan la fracturación. Los planos son lisos, con relleno de arcilla blanda de menos de 5 mm, y las lutitas están muy meteorizadas en los primeros 3 m de profundidad.</p>
+<p><strong>Paso 1: lectura cualitativa del ábaco.</strong> La estructura es fracturada y perturbada, con estratificación continua. Las superficies son pobres: lisas, muy meteorizadas y con relleno blando. En el ábaco (<a class="reference internal" href="#fig-gsi"><span class="std std-numref">Figura 46</span></a>), esa combinación cae entre 25 y 40.</p>
+<p><strong>Paso 2: cuantificación.</strong> Con <span class="math notranslate nohighlight">\(J_v=20\)</span> discontinuidades/m³, el RQD estimado es <span class="math notranslate nohighlight">\(115-3{,}3\times20=49\,\%\)</span>. La condición de las discontinuidades es <span class="math notranslate nohighlight">\(J_{Cond89}=0+4+1+2+1=8\)</span>: persistencia mayor de 20 m (0), abertura de 0,1 a 1 mm (4), lisas (1), relleno blando de menos de 5 mm (2) y muy meteorizadas (1). Con la expresión de Hoek y colaboradores, <span class="math notranslate nohighlight">\(GSI=1{,}5\times8+49/2=36{,}5\)</span>. Con el método de Sönmez y Ulusay, <span class="math notranslate nohighlight">\(SR=-17{,}5\ln20+79{,}8=27\)</span> y <span class="math notranslate nohighlight">\(SCR=1+2+2=5\)</span>, que también ubica el macizo cerca de 30.</p>
+<p><strong>Paso 3: valor adoptado y parámetros.</strong> Se adopta <span class="math notranslate nohighlight">\(GSI=35\)</span>, con un rango de 30 a 40. Con <span class="math notranslate nohighlight">\(m_i=6\)</span> (lutita) y <span class="math notranslate nohighlight">\(D=0\)</span> (excavación mecánica), <span class="math notranslate nohighlight">\(m_b=6\,e^{(35-100)/28}=0{,}59\)</span>, <span class="math notranslate nohighlight">\(s=e^{(35-100)/9}=7\times10^{-4}\)</span> y <span class="math notranslate nohighlight">\(a=0{,}52\)</span>, que se usan en el capítulo <a class="reference internal" href="12_resistencia_rocas.html#cap-resistencia-rocas"><span class="std std-ref">Resistencia de las rocas y de los macizos rocosos</span></a>.</p>
+<p><strong>Criterio del geólogo.</strong> El GSI debe estimarse sobre superficies frescas del macizo, no sobre la piel meteorizada del afloramiento: si el valor se leyera sobre el material alterado de la superficie se subestimaría la calidad de la roca más profunda, y por eso se anotan dos valores, uno para los 3 m superiores (GSI de 25 a 30) y otro para la roca más profunda (35 a 40). La charnela del pliegue está más fracturada que los flancos, y el valor no debe extrapolarse a toda la ladera sin mapear. Y como la estratificación es continua y buza hacia la vía, la anisotropía es dominante: el criterio de Hoek y Brown supone un macizo isótropo y solo se aplica aquí si las fracturas de plegamiento rompen la continuidad de los planos. De lo contrario, la estabilidad se controla con el plano de estratificación como discontinuidad individual. Por último, el valor de <span class="math notranslate nohighlight">\(D\)</span> depende de la forma de excavar: con voladura descontrolada <span class="math notranslate nohighlight">\(D\)</span> sería mayor y <span class="math notranslate nohighlight">\(m_b\)</span> y <span class="math notranslate nohighlight">\(s\)</span> menores.</p>
+</div>
+<div class="note admonition">
+<p class="admonition-title">Ejemplo integrado: RQD, RMR, Q y GSI</p>
+<p>En una perforación en un granitoide moderadamente meteorizado, un tramo de 1,50 m recuperó fragmentos de 25, 18, 6, 12, 4, 30, 8 y 17 cm, además de material fino. La resistencia a la compresión uniaxial de la roca es 80 MPa. Hay tres familias de diaclasas con espaciado entre 0,2 y 0,6 m, superficies ligeramente rugosas, abertura menor de 1 mm y paredes muy meteorizadas. El macizo está húmedo.</p>
+<p><strong>RQD.</strong> Solo cuentan los fragmentos de 10 cm o más: <span class="math notranslate nohighlight">\(25+18+12+30+17=102\)</span> cm, de modo que <span class="math notranslate nohighlight">\(RQD=102/150=68\,\%\)</span>, calidad regular (<a class="reference internal" href="#tab-rqd-clases"><span class="std std-numref">Tabla 15</span></a>).</p>
+<p><strong>RMR (Bieniawski, 1989).</strong> Resistencia de 80 MPa: 7 puntos (<a class="reference internal" href="#tab-rmr-a1"><span class="std std-numref">Tabla 16</span></a>). RQD de 68 %: 13. Espaciado de 0,2 a 0,6 m: 10. Condición de las discontinuidades: 20. Húmedo: 10. Sin ajuste por orientación, <span class="math notranslate nohighlight">\(RMR=7+13+10+20+10=60\)</span>, clase III (regular), en el límite con la clase II.</p>
+<p><strong>Q.</strong> Con <span class="math notranslate nohighlight">\(J_n=9\)</span> (tres familias), <span class="math notranslate nohighlight">\(J_r=1{,}5\)</span> (rugosa, plana), <span class="math notranslate nohighlight">\(J_a=2\)</span> (paredes ligeramente alteradas), <span class="math notranslate nohighlight">\(J_w=1\)</span> y <span class="math notranslate nohighlight">\(SRF=1\)</span>:
+<span class="math notranslate nohighlight">\(Q=(68/9)(1{,}5/2)(1/1)=5{,}7\)</span>, calidad media. La correlación <span class="math notranslate nohighlight">\(RMR\approx9\ln(5{,}7)+44=59{,}7\)</span> coincide con el valor calculado.</p>
+<p><strong>Soporte según Q.</strong> Para un túnel carretero mayor de 8 m de luz (categoría D, <span class="math notranslate nohighlight">\(ESR=1{,}0\)</span>), <span class="math notranslate nohighlight">\(D_e=8/1{,}0=8\)</span>. La luz máxima sin soporte es <span class="math notranslate nohighlight">\(2\times1{,}0\times5{,}7^{0{,}4}\approx4{,}0\)</span> m, menor que 8 m, de modo que hace falta soporte. La longitud de los pernos en la corona es <span class="math notranslate nohighlight">\(L=2+0{,}15\times8/1{,}0=3{,}2\)</span> m. En el ábaco (<a class="reference internal" href="#fig-q-soporte"><span class="std std-numref">Figura 45</span></a>), con <span class="math notranslate nohighlight">\(Q=5{,}7\)</span> y <span class="math notranslate nohighlight">\(D_e=8\)</span>, el punto cae en las categorías de pernos sistemáticos, con o sin concreto lanzado sin reforzar de 40 a 100 mm (categorías 3 y 4).</p>
+<p><strong>GSI.</strong> <span class="math notranslate nohighlight">\(GSI\approx60-5=55\)</span>, que corresponde a un macizo de bloques con superficies regulares a pobres en el ábaco.</p>
+</div>
+</section>
+</section>
+<section id="del-macizo-al-modelo-geotecnico">
+<h2>Del macizo al modelo geotécnico<a class="headerlink" href="#del-macizo-al-modelo-geotecnico" title="Link to this heading">#</a></h2>
+<p>Las clasificaciones son una herramienta de comunicación y de diseño preliminar, pero no sustituyen el modelo geológico. En un mismo talud, el RMR puede ser 60 en promedio y, sin embargo, una sola falla con relleno arcilloso orientada desfavorablemente controla la estabilidad. El modelo geotécnico de un macizo debe identificar las unidades de comportamiento homogéneo, las estructuras mayores (fallas y zonas de cizalla) que se tratan individualmente, las familias de discontinuidades con su orientación estadística, el perfil de meteorización y las condiciones hidrogeológicas. Las clasificaciones se aplican a cada unidad, y las estructuras mayores se analizan como superficies de debilidad con su propia resistencia.</p>
+<figure class="align-default" id="fig-modelo-roca">
+<a class="reference internal image-reference" href="_images/s27_0414.webp"><img alt="_images/s27_0414.webp" src="_images/s27_0414.webp" style="width: 80%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figura 48 </span><span class="caption-text">Modelo geotécnico de un macizo rocoso.</span><a class="headerlink" href="#fig-modelo-roca" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+</section>
+<section id="lecturas-recomendadas">
+<h2>Lecturas recomendadas<a class="headerlink" href="#lecturas-recomendadas" title="Link to this heading">#</a></h2>
+<ul class="simple">
+<li><p><span class="bibtex-citation" id="id15">González de Vallejo <em>et al.</em> [<a class="reference internal" href="referencias.html#id22" title="Luis I. González de Vallejo, Mercedes Ferrer, Luis Ortuño, and Carlos Oteo. Ingeniería geológica. Pearson Educación, Madrid, 2002.">2002</a>]</span>, capítulos 3 y 6.</p></li>
+<li><p><span class="bibtex-citation" id="id16">Hoek [<a class="reference internal" href="referencias.html#id27" title="Evert Hoek. Practical Rock Engineering. RocScience, 2007.">2007</a>]</span>, capítulos sobre clasificación de macizos y GSI.</p></li>
+<li><p><span class="bibtex-citation" id="id17">Bieniawski [<a class="reference internal" href="referencias.html#id9" title="Z. T. Bieniawski. Engineering Rock Mass Classifications. John Wiley &amp; Sons, New York, 1989.">1989</a>]</span>.</p></li>
+</ul>
+</section>
+<section id="ejercicios">
+<h2>Ejercicios<a class="headerlink" href="#ejercicios" title="Link to this heading">#</a></h2>
+<ol class="arabic simple">
+<li><p>Calcule el RQD de un tramo de 3 m en el que <span class="math notranslate nohighlight">\(J_v=12\)</span> discontinuidades por metro cúbico, y compárelo con un tramo con testigos de 15, 22, 9, 40, 11 y 35 cm.</p></li>
+<li><p>¿Por qué el RQD de un macizo con una sola familia de diaclasas paralelas al eje de la perforación puede sobrestimar su calidad?</p></li>
+<li><p>Con la <a class="reference internal" href="#tab-q-categorias"><span class="std std-numref">Tabla 30</span></a> y el ábaco de soporte, determine el soporte recomendado para un túnel de 12 m de luz (ESR = 1,3) en un macizo con <span class="math notranslate nohighlight">\(Q=0{,}8\)</span> y en otro con <span class="math notranslate nohighlight">\(Q=25\)</span>.</p></li>
+<li><p>Calcule el <span class="math notranslate nohighlight">\(J_v\)</span> de un afloramiento con tres familias de espaciado 0,3, 0,5 y 1,2 m, estime el RQD y clasifique el tamaño de los bloques con la <a class="reference internal" href="#tab-bloques"><span class="std std-numref">Tabla 14</span></a>.</p></li>
+<li><p>Describa en un afloramiento cercano las familias de discontinuidades con los parámetros ISRM y estime el GSI.</p></li>
+</ol>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./."
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="02_suelos.html"
+       title="página anterior">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">anterior</p>
+        <p class="prev-next-title">Mecánica de suelos: origen, descripción y clasificación</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="04_agua.html"
+       title="siguiente página">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">siguiente</p>
+        <p class="prev-next-title">El agua en el suelo y en el macizo rocoso</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contenido
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#roca-intacta-y-macizo-rocoso">Roca intacta y macizo rocoso</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#que-se-describe-en-cada-ambito">Qué se describe en cada ámbito</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#la-matriz-rocosa">La matriz rocosa</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#las-discontinuidades">Las discontinuidades</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#tipos-de-discontinuidades">Tipos de discontinuidades</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#parametros-isrm-y-como-se-cuantifican">Parámetros ISRM y cómo se cuantifican</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#orientacion">Orientación</a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#espaciado">Espaciado</a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#continuidad-o-persistencia">Continuidad o persistencia</a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#rugosidad">Rugosidad</a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#resistencia-de-las-paredes">Resistencia de las paredes</a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#abertura">Abertura</a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#relleno">Relleno</a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#filtraciones">Filtraciones</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#el-macizo-rocoso">El macizo rocoso</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#numero-de-familias">Número de familias</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#forma-y-tamano-de-los-bloques">Forma y tamaño de los bloques</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#intensidad-de-fracturacion">Intensidad de fracturación</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#rock-quality-designation-rqd">Rock Quality Designation (RQD)</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#como-se-mide">Cómo se mide</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#clasificacion">Clasificación</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#rock-mass-rating-rmr">Rock Mass Rating (RMR)</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#parametros-a1-a-a5">Parámetros A1 a A5</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#parametro-a6-ajuste-por-orientacion">Parámetro A6: ajuste por orientación</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#clases-y-recomendaciones">Clases y recomendaciones</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#indice-q">Índice Q</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#los-seis-factores">Los seis factores</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#clasificacion-del-macizo">Clasificación del macizo</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#soporte-recomendado-segun-q">Soporte recomendado según Q</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#geological-strength-index-gsi">Geological Strength Index (GSI)</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#los-dos-factores-del-gsi">Los dos factores del GSI</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#valores-y-clases">Valores y clases</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#cuantificacion-del-gsi">Cuantificación del GSI</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#del-macizo-al-modelo-geotecnico">Del macizo al modelo geotécnico</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#lecturas-recomendadas">Lecturas recomendadas</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ejercicios">Ejercicios</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+Por Edier V. Aristizábal G.
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2026.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+<div class="extra_footer">
+  <p>Desarrollado por <a href="https://github.com/edieraristizabal">Edier Aristizábal</a>, Facultad de Minas, Universidad Nacional de Colombia.
+<a href="https://edieraristizabal.github.io/Geotecnia/">Página del curso</a> ·
+<a href="https://edieraristizabal.github.io/Geotecnia/html/Geotecnia.html">Diapositivas</a></p>
+
+</div>
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>
