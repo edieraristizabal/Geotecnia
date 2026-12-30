@@ -181,3 +181,5 @@ Cada cambio al repositorio se anota aquí, el más reciente primero, con el form
 - Libro `05_esfuerzos.md`: dos cajas de ejemplo resuelto del círculo de Mohr con el método del polo (`mohr_ej_A`, `mohr_ej_B`, figuras propias equivalentes a los ejemplos 1 y 2 de la presentación, sin las imágenes escaneadas de Holtz y Kovacs); en la sección p-q, figuras `pq_serie` (círculos sucesivos a puntos) y `pq_casos` (tres trayectorias: carga con confinamiento constante, descarga lateral, terraplén).
 
 - Diapositiva `5:4` (Curvas esfuerzo-deformación): añadida la figura `curvas_esfuerzo_deformacion.webp` (`images/5/`) con las cuatro curvas: elástico, elastoplástico, elastoplástico con ablandamiento (F, R) y frágil; la lista pasa a la columna izquierda.
+
+- Libro `06_esfuerzos_efectivos.md`: nueva subsección "Flujo descendente" con la ecuación σ′ = zγ′ + izγw y un ejemplo resuelto de infiltración descendente (lámina de agua de 2 m sobre 5 m de arena limosa y grava drenante, Δh = 3 m, i = 0,6, σ′ = 75 kPa en la base frente a 45 kPa sin flujo), con la figura `flujo_descendente.webp` (`libro/images/5/`).

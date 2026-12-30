@@ -96,6 +96,38 @@ Una arena tiene $G_s=2{,}65$ y $e=0{,}60$. Calcule el gradiente crítico y el fa
 $i_{cr}=(2{,}65-1)/(1+0{,}60)=1{,}03$. El factor de seguridad es $FS=i_{cr}/i=1{,}03/0{,}45=2{,}3$. En excavaciones se suele exigir un valor mínimo entre 1,5 y 2 (en obras hidráulicas como pies de presa se exigen 3 a 5), porque el gradiente se concentra en los bordes de la excavación y porque la erosión interna puede comenzar con gradientes menores que el crítico. Aquí el valor de 2,3 cumple.
 :::
 
+### Flujo descendente
+
+Con flujo descendente ocurre lo contrario: la fuerza de filtración, $j=i\gamma_w$, se suma al peso sumergido del suelo y el esfuerzo efectivo aumenta,
+
+$$
+\sigma'=z\,\gamma'+i\,z\,\gamma_w
+$$
+
+Es el caso de la infiltración de la lluvia o de un embalse hacia un estrato permeable inferior, y del abatimiento del nivel freático por bombeo. El aumento del esfuerzo efectivo hace que el suelo se consolide, y en depósitos compresibles es una causa frecuente de subsidencia.
+
+::::{admonition} Ejemplo resuelto: infiltración descendente a través de un estrato de arena limosa
+:class: note
+Una lámina de agua de 2 m cubre un estrato de arena limosa de 5 m de espesor ($\gamma_{sat}=19$ kN/m³) que descansa sobre una grava drenante. Un piezómetro instalado en la grava indica una carga total de 4 m sobre la base de la arena (cota 0), mientras que la carga en la superficie del agua es 7 m. Use $\gamma_w=10$ kN/m³. Calcule el gradiente, y los esfuerzos total, de poros y efectivo en el centro y en la base del estrato, y compárelos con la condición sin flujo.
+
+**Gradiente:** $\Delta h=7-4=3$ m a través de $L=5$ m, de modo que $i=3/5=0{,}6$ hacia abajo. La fuerza de filtración es $j=i\gamma_w=6$ kN/m³, que se suma al peso sumergido $\gamma'=19-10=9$ kN/m³.
+
+**En la base ($z=5$ m):** $\sigma=2(10)+5(19)=115$ kPa. La presión de poros se obtiene de la carga medida: $u=\gamma_w(h-z_{elev})=10(4-0)=40$ kPa. Entonces $\sigma'=115-40=75$ kPa.
+
+**En el centro ($z=2{,}5$ m):** la carga varía linealmente de 7 a 4 m, de modo que $h=5{,}5$ m a la cota 2,5 m. Así $u=10(5{,}5-2{,}5)=30$ kPa, $\sigma=20+2{,}5(19)=67{,}5$ kPa y $\sigma'=37{,}5$ kPa.
+
+**Comprobación:** $\sigma'=z\gamma'+iz\gamma_w=5(9)+0{,}6(5)(10)=45+30=75$ kPa.
+
+**Sin flujo** (hidrostática), la presión de poros en la base sería $10(2+5)=70$ kPa y $\sigma'=45$ kPa. El flujo descendente reduce la presión de poros en 30 kPa y aumenta por esa misma cantidad el esfuerzo efectivo, un incremento de 67 %. Si debajo hubiera una arcilla blanda, ese incremento se transmitiría a ella y produciría asentamientos por consolidación. En este caso el flujo es estable: el gradiente descendente no genera riesgo de ebullición, que solo se presenta cuando el flujo es ascendente.
+
+```{figure} images/5/flujo_descendente.webp
+:width: 100%
+:name: fig-flujo-descendente
+
+Infiltración descendente a través de un estrato de arena limosa (izquierda) y perfiles de esfuerzos con y sin flujo (derecha).
+```
+::::
+
 ## Suelos parcialmente saturados
 
 En la zona no saturada el agua y el aire comparten los poros y el principio de Terzaghi no se aplica directamente. Bishop (1959) propuso una extensión:
