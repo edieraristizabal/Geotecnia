@@ -128,6 +128,48 @@ Planos del ejemplo en el terreno (izquierda) y su representación en el círculo
 ```
 ::::
 
+::::{admonition} Ejemplo resuelto: plano inclinado con el método del polo
+:class: note
+Un elemento de suelo soporta $\sigma_1=52$ kPa en dirección vertical y $\sigma_3=12$ kPa en dirección horizontal. Calcule los esfuerzos normal y cortante sobre un plano que forma $\alpha=35°$ con la horizontal.
+
+**Círculo:** $c=(52+12)/2=32$ kPa y $R=(52-12)/2=20$ kPa.
+
+**Polo:** el plano horizontal, sobre el que actúa $\sigma_1$, se representa por el punto $(52;\,0)$. La paralela a ese plano, una horizontal, vuelve a cortar el círculo en $(12;\,0)$: ese es el polo, que en este caso coincide con $\sigma_3$.
+
+**Plano a 35°:** desde el polo se traza una línea con 35° de inclinación respecto a la horizontal. Corta el círculo en $(38{,}8;\,18{,}8)$, es decir $\sigma=38{,}8$ kPa y $\tau=18{,}8$ kPa.
+
+**Comprobación:** $\sigma=\sigma_1\cos^2\alpha+\sigma_3\sin^2\alpha=52(0{,}671)+12(0{,}329)=38{,}8$ kPa y $\tau=\tfrac{\sigma_1-\sigma_3}{2}\sin2\alpha=20\sin70°=18{,}8$ kPa.
+
+```{figure} images/4/mohr_ej_A.webp
+:width: 100%
+:name: fig-mohr-ej-a
+
+Elemento con los esfuerzos principales vertical y horizontal (izquierda) y construcción con el polo (derecha).
+```
+::::
+
+::::{admonition} Ejemplo resuelto: elemento con los planos principales inclinados
+:class: note
+El mismo estado de esfuerzos ($\sigma_1=52$ kPa y $\sigma_3=12$ kPa) se presenta ahora en un elemento cuyo plano principal mayor está inclinado $20°$ respecto a la horizontal, descendiendo hacia la derecha. Encuentre el polo y los esfuerzos sobre los planos horizontal y vertical.
+
+**Círculo:** es el mismo del ejemplo anterior, porque depende solo de los esfuerzos principales: $c=32$ kPa y $R=20$ kPa.
+
+**Polo:** el plano de $\sigma_1$ tiene una dirección de $-20°$ y se representa por $(52;\,0)$. La paralela a esa dirección vuelve a cortar el círculo en $P=(16{,}7;\,12{,}9)$. Ahora el polo ya no está sobre el eje $\sigma$. El plano de $\sigma_3$ es la línea de $P$ a $(12;\,0)$, con una dirección de $70°$.
+
+**Plano horizontal:** la horizontal trazada desde $P$ corta el círculo en $(47{,}3;\,12{,}9)$, de modo que $\sigma=47{,}3$ kPa y $|\tau|=12{,}9$ kPa.
+
+**Plano vertical:** la vertical trazada desde $P$ corta el círculo en $(16{,}7;\,-12{,}9)$, de modo que $\sigma=16{,}7$ kPa y $|\tau|=12{,}9$ kPa.
+
+**Comprobación:** $47{,}3+16{,}7=64=\sigma_1+\sigma_3$, y analíticamente, para el plano horizontal, que forma $20°$ con el plano de $\sigma_1$: $\sigma=52\cos^220°+12\sin^220°=47{,}3$ kPa y $\tau=20\sin40°=12{,}9$ kPa.
+
+```{figure} images/4/mohr_ej_B.webp
+:width: 100%
+:name: fig-mohr-ej-b
+
+Elemento girado $20°$ (izquierda) y construcción con el polo fuera del eje $\sigma$ (derecha).
+```
+::::
+
 ## Estado de esfuerzos geostático
 
 En un terreno de superficie horizontal sin cargas externas, los planos horizontal y vertical son principales por simetría. El esfuerzo vertical se debe al peso del material suprayacente, $\sigma_v=\sum\gamma_i h_i$, y el horizontal se relaciona con él mediante el **coeficiente de presión de tierras en reposo**, $K_0=\sigma'_h/\sigma'_v$, definido en términos de esfuerzos efectivos (capítulo {ref}`cap-efectivos`). En un suelo normalmente consolidado $K_0<1$ y suele estimarse con la fórmula de Jaky, $K_0\approx1-\sin\phi'$. En suelos sobreconsolidados, en zonas sometidas a erosión intensa o en regiones tectónicamente activas, $K_0$ puede ser mayor que 1, con el esfuerzo horizontal como principal mayor. Esta situación es común en los macizos rocosos y tiene consecuencias importantes en túneles y excavaciones profundas.
@@ -140,7 +182,27 @@ $$
 p=\frac{\sigma_1+\sigma_3}{2}\qquad q=\frac{\sigma_1-\sigma_3}{2}
 $$
 
-La línea que une los puntos sucesivos se denomina **trayectoria de esfuerzos**. En el diagrama p-q la envolvente de falla de Mohr-Coulomb se transforma en la línea $K_f$, de ecuación $q=a+p\tan\alpha$, cuyos parámetros se relacionan con los de resistencia mediante $\sin\phi=\tan\alpha$ y $c=a/\cos\phi$. Las trayectorias muestran de un vistazo cómo se acerca cada elemento del terreno a la falla durante la construcción o la excavación, y son especialmente útiles para comparar condiciones drenadas y no drenadas (capítulo {ref}`cap-corte`).
+La línea que une los puntos sucesivos se denomina **trayectoria de esfuerzos**. El punto $(p,q)$ es el punto más alto del círculo de Mohr: $p$ es la abscisa de su centro y $q$ su radio. En la {numref}`fig-pq-serie` se muestran seis círculos de un ensayo en el que $\sigma_3'$ se mantiene constante y $\sigma_1'$ aumenta; cada círculo queda reducido a un punto y los puntos forman una recta de pendiente 1. Las figuras de esta sección usan esfuerzos efectivos ($p'$, $q$) y un ángulo de fricción $\phi'=30°$ sin cohesión.
+
+```{figure} images/4/pq_serie.webp
+:width: 95%
+:name: fig-pq-serie
+
+Círculos de Mohr sucesivos y su representación como trayectoria de esfuerzos en el diagrama $p'$-$q$.
+```
+
+En el diagrama p-q la envolvente de falla de Mohr-Coulomb se transforma en la línea $K_f$, de ecuación $q=a+p\tan\alpha$, cuyos parámetros se relacionan con los de resistencia mediante $\sin\phi=\tan\alpha$ y $c=a/\cos\phi$. En la figura anterior $a=0$ y $\tan\alpha=\sin30°=0{,}5$. El elemento falla cuando la trayectoria alcanza la línea $K_f$, o, de forma equivalente, cuando el círculo toca la envolvente.
+
+La forma de la trayectoria depende de cómo cambian los esfuerzos en la obra. La {numref}`fig-pq-casos` compara tres casos partiendo del mismo estado en reposo ($\sigma_v'=100$ kPa y $\sigma_h'=50$ kPa, es decir $K_0=0{,}5$). Cuando solo aumenta el esfuerzo vertical (carga con confinamiento constante) la trayectoria sube con pendiente $+1$, porque $p$ y $q$ aumentan lo mismo. Cuando el esfuerzo vertical se mantiene y el horizontal disminuye, como detrás de un muro que cede hacia afuera, $p$ disminuye mientras $q$ aumenta, y la pendiente es $-1$; la falla se alcanza en el estado activo, con $\sigma_h'=\sigma_v'/3$. Bajo un terraplén aumentan ambos esfuerzos, el vertical más que el horizontal, y la pendiente es intermedia.
+
+```{figure} images/4/pq_casos.webp
+:width: 100%
+:name: fig-pq-casos
+
+Círculos de Mohr (arriba) y trayectorias de esfuerzos p'-q (abajo) para tres casos: carga con confinamiento constante, descarga lateral y terraplén.
+```
+
+Las trayectorias muestran de un vistazo cómo se acerca cada elemento del terreno a la falla durante la construcción o la excavación, y son especialmente útiles para comparar condiciones drenadas y no drenadas (capítulo {ref}`cap-corte`). En condiciones no drenadas el exceso de presión de poros desplaza la trayectoria de esfuerzos efectivos horizontalmente respecto a la de esfuerzos totales, sin modificar $q$.
 
 ```{figure} images/4/s43_0501.webp
 :width: 70%

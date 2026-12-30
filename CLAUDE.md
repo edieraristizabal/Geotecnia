@@ -176,3 +176,8 @@ Cada cambio al repositorio se anota aquí, el más reciente primero, con el form
 ### 2026-12-30 (círculo de Mohr y polo)
 - Libro `05_esfuerzos.md`: el ejemplo resuelto de esfuerzos principales incluye ahora el círculo de Mohr y la definición del polo, con la figura `mohr_polo_libro.webp`.
 - Diapositivas `4:22b` y `4:22c`: nuevo ejemplo 5 para hallar el polo desde un plano inclinado con esfuerzo normal y cortante (no un plano principal), figura `mohr_polo_deck.webp`.
+
+### 2026-12-30 (ejemplos de Mohr y trayectorias p-q)
+- Libro `05_esfuerzos.md`: dos cajas de ejemplo resuelto del círculo de Mohr con el método del polo (`mohr_ej_A`, `mohr_ej_B`, figuras propias equivalentes a los ejemplos 1 y 2 de la presentación, sin las imágenes escaneadas de Holtz y Kovacs); en la sección p-q, figuras `pq_serie` (círculos sucesivos a puntos) y `pq_casos` (tres trayectorias: carga con confinamiento constante, descarga lateral, terraplén).
+
+- Diapositiva `5:4` (Curvas esfuerzo-deformación): añadida la figura `curvas_esfuerzo_deformacion.webp` (`images/5/`) con las cuatro curvas: elástico, elastoplástico, elastoplástico con ablandamiento (F, R) y frágil; la lista pasa a la columna izquierda.
