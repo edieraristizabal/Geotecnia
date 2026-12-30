@@ -198,3 +198,6 @@ Cada cambio al repositorio se anota aquí, el más reciente primero, con el form
 ### 2026-12-30 (otras geometrías y área irregular)
 - Deck, capítulo de distribución de esfuerzos: las diapositivas de carga lineal (`6:9`), franja (`6:11`), circular (`6:14`) y rectangular (`6:16`) ahora llevan sus ecuaciones en LaTeX; en `6:11` se quitó la imagen de la ecuación que quedaba repetida. Nuevas diapositivas `6:20b` y `6:20c`: ejemplo de losa en L por superposición de rectángulos (suma de dos y resta del traslape), figura `area_irregular.webp`.
 - Libro `07_distribucion.md`: "Otras geometrías de carga" se reorganizó en subsecciones (carga lineal, franja, área circular, área rectangular, áreas irregulares). Área circular con su ecuación propia (arreglo de una frase que había quedado incompleta), tabla de Δσz/q frente a z/R y figura; nuevo ejemplo resuelto de losa en L con la misma figura y datos que el deck (Δσz = 35,0 kPa a 4 m bajo la esquina exterior).
+
+### 2026-12-30 (ejemplo con la carta de Newmark)
+- Deck: nueva diapositiva `6:22b` con la solución numérica del ejemplo de la zapata 3×3 m / 660 kN (figura propia `newmark_ej.webp`, carta con la planta a escala AB = z; M ≈ 48, Δσz ≈ 17,6 kPa, comprobado con rectángulos de esquina). Libro `07_distribucion.md`: ejemplo resuelto con la misma figura en la sección de la carta de Newmark.

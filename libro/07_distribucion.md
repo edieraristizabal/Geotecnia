@@ -197,6 +197,30 @@ Newmark (1942) propuso un método gráfico para áreas de forma irregular. La ca
 Carta de influencia de Newmark.
 ```
 
+::::{admonition} Ejemplo resuelto: zapata cuadrada con la carta de Newmark
+:class: note
+Una zapata cuadrada de $3\times3$ m transmite una carga de 660 kN. Determine el incremento de esfuerzo vertical a $z=3$ m bajo el punto $A$, ubicado en la mitad de uno de los lados de la zapata.
+
+**Presión aplicada:** $q=660/(3\times3)=73{,}3$ kPa.
+
+**Planta a escala:** como $z=3$ m, el segmento AB de la carta equivale a 3 m, de modo que la zapata se dibuja con un lado igual a AB. La planta se coloca sobre la carta con el punto $A$ en el centro (figura).
+
+**Conteo:** la zapata cubre 38 elementos completos y 18 elementos parciales que, sumados por fracciones, equivalen a unos 10 elementos más, de modo que $M\approx48$.
+
+$$
+\Delta\sigma_z=IV\cdot M\cdot q=0{,}005\times48\times73{,}3\approx17{,}6\ \text{kPa}
+$$
+
+**Comprobación:** el punto $A$ está en el borde de la zapata, por lo que ésta se divide en dos rectángulos de $1{,}5\times3$ m con una esquina en $A$, cada uno con $m=0{,}5$ y $n=1{,}0$ (o $m=1{,}0$ y $n=0{,}5$) e $I=0{,}120$. Así, $\Delta\sigma_z=73{,}3\times2\times0{,}120=17{,}6$ kPa, igual al valor de la carta. La precisión de la carta depende del conteo de los elementos parciales, pero normalmente es suficiente para el predimensionamiento.
+
+```{figure} images/6/newmark_ej.webp
+:width: 70%
+:name: fig-newmark-ej
+
+Planta de la zapata a la escala $AB=z=3$ m sobre la carta de Newmark, con el punto $A$ en el centro. Los elementos cubiertos se resaltan: completos en naranja intenso y parciales en naranja claro.
+```
+::::
+
 ## Lecturas recomendadas
 
 - {cite:t}`das_fundamentos_2001`, capítulo 8.
